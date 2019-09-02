@@ -1,0 +1,25 @@
+Criteria for proton whitelisting:
+ - game does not need any kind of manual settings changes or other setup to work
+ - game starts successfully
+ - audio works
+ - game successfully exits back to Steam
+ - game does not crash
+ - game is playable (no gameplay breaking graphical glitches or bugs)
+ - game works with AMD graphics
+
+Additional criteria for gamerOS certification:
+ - game does not display any non-SteamOS dialogs or setup screens
+ - controller is recognized and button mapping is correct
+ - controller hints, if they exist, have Xbox 360 or Xbox one button hints
+ - in general: games that give you a console-like experience out of the box
+
+
+Certified games are added to the gamerOS curator (https://store.steampowered.com/curator/35483972-gamer-os).
+Games that failed the certification are listed below along with the reason for the failure.
+
+
+=====        =====                                 =====           =====                  =====
+App ID       Title                                 Proton Version  Proton Whitelisted     Reason
+238460       Battleblock Theatre                   -               -                      Crash on AMD
+207420       Wizorb                                -               -                      Doesn't start
+221640       Super Hexagon                         -               -                      Keyboard hints
