@@ -14,7 +14,9 @@ Additional criteria for gamerOS certification:
  - in general: games that give you a console-like experience out of the box
 
 
-Certified games are added to the gamerOS curator (https://store.steampowered.com/curator/35483972-gamer-os).
+Certified games are added to the gamerOS `curator
+<https://store.steampowered.com/curator/35483972-gamer-os>`_.
+
 Games that failed the certification are listed below along with the reason for the failure.
 
 
