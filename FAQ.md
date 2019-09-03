@@ -1,7 +1,7 @@
 ## What distro is gamerOS based on?
-gamerOS is based on [Arch Linux](https://www.archlinux.org). However, this is only relevant to gamerOS developers and no Arch Linux kmowledge is required to install or use gamerOS.
+gamerOS is based on [Arch Linux](https://www.archlinux.org). However, this is only relevant to gamerOS developers and no Arch Linux knowledge is required to install or use gamerOS.
 
-The key difference between Arch Linux and gamerOS is that gamerOS has a unique install and update mechanism called [frzr](https://github.com/gamer-os/frzr) and does not make use of Arch Linux's native package manager pacman. In a sense this makes gamerOS an independent distro.
+The key difference between Arch Linux and gamerOS is that gamerOS has a unique install and update mechanism called [frzr](https://github.com/gamer-os/frzr) and does not make use of Arch Linux's native package manager pacman.
 
 gamerOS does not deal with packages, instead the entire system is provided as a single downloadable image that is extracted to disk as a read-only volume upon each update.
 
