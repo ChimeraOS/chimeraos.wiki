@@ -5,7 +5,7 @@ The key difference between Arch Linux and gamerOS is that gamerOS has a unique i
 
 In fact, gamerOS does not deal with packages at all. Instead, the entire system is provided as a single downloadable image that is extracted to disk as a read-only volume upon each update.
 
-This allows automatic, safe, zero downtime updates that require no human interaction.
+This allows safe, automatic, zero downtime updates that require no human interaction.
 
 ## How can I install and use additional software?
 You can access the terminal and install additional software using flatpak. To use the software you need to add it to Steam by selecting "Add Library Shortcut" from the Settings menu.
