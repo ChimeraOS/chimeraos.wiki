@@ -5,6 +5,8 @@ gamerOS does not deal with packages, instead the entire system is provided as a 
 
 This allows automatic, safe, zero downtime updates that require no human interaction.
 
+The Arch Linux base is only relevant to gamerOS developers. No Arch Linux knowledge is required to install and use gamerOS.
+
 ## How can I install and use additional software?
 You can access the terminal and install additional software using flatpak. To use the software you need to add the software to Steam by selecting "Add Library Shortcut" from the Settings menu.
 
