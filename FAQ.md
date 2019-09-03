@@ -3,7 +3,7 @@ gamerOS is based on [Arch Linux](https://www.archlinux.org). However, this is on
 
 The key difference between Arch Linux and gamerOS is that gamerOS has a unique install and update mechanism called [frzr](https://github.com/gamer-os/frzr) and does not make use of Arch Linux's native package manager pacman.
 
-In fact, gamerOS does not deal with packages at all, instead the entire system is provided as a single downloadable image that is extracted to disk as a read-only volume upon each update.
+In fact, gamerOS does not deal with packages at all. Instead, the entire system is provided as a single downloadable image that is extracted to disk as a read-only volume upon each update.
 
 This allows automatic, safe, zero downtime updates that require no human interaction.
 
