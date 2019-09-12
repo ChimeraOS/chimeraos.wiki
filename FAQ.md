@@ -9,9 +9,10 @@ This allows safe, automatic, zero downtime updates that require no human interac
 
 ## How is gamerOS different than SteamOS?
  - gamerOS leverages Arch Linux for the latest drivers
- - gamerOS uses [steamos-compositor-plus](https://github.com/gamer-os/steamos-compositor-plus), an enhanced version of [steamos-compositor](https://github.com/ValveSoftware/steamos-compositor) with expanded game compatibility
+ - gamerOS uses [steamos-compositor-plus](https://github.com/gamer-os/steamos-compositor-plus), an enhanced version of [steamos-compositor](https://github.com/ValveSoftware/steamos-compositor) with expanded game compatibility and compatibility with flatpak apps
  - gamerOS leverages [steam-tweaks](https://github.com/gamer-os/steam-tweaks) for additional Proton game whitelisting, allowing more Windows games to be playable out of the box
  - gamerOS leverages [frzr](https://github.com/gamer-os/frzr) for safe, automatic, zero downtime updates and can support atomic rollback in the future
+ - gamerOS purposefully does not include a desktop since we are looking to replicate a console experience
 
 ## How can I install and use additional software?
 You can access the terminal and install additional software using flatpak. To use the software you need to add it to Steam by selecting "Add Library Shortcut" from the Settings menu.
