@@ -7,6 +7,12 @@ In fact, gamerOS does not deal with packages at all. Instead, the entire system 
 
 This allows safe, automatic, zero downtime updates that require no human interaction.
 
+## How is gamerOS different than SteamOS?
+ - gamerOS leverages Arch Linux for the latest drivers
+ - gamerOS uses `steamos-compositor-plus`, an enhanced version of `steamos-compositor` with expanded game compatibility
+ - gamerOS includes a Proton game whitelisting system, allowing more Windows games to be playable out of the box
+ - gamerOS leverages [frzr](https://github.com/gamer-os/frzr) for zero downtime updates
+
 ## How can I install and use additional software?
 You can access the terminal and install additional software using flatpak. To use the software you need to add it to Steam by selecting "Add Library Shortcut" from the Settings menu.
 
