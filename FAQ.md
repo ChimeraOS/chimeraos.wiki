@@ -12,7 +12,7 @@ This allows safe, automatic, zero downtime updates that require no human interac
  - gamerOS uses [steamos-compositor-plus](https://github.com/gamer-os/steamos-compositor-plus), an enhanced version of [steamos-compositor](https://github.com/ValveSoftware/steamos-compositor) with expanded game compatibility and compatibility with flatpak apps
  - gamerOS leverages [steam-tweaks](https://github.com/gamer-os/steam-tweaks) for additional Proton game whitelisting, allowing more Windows games to be playable out of the box
  - gamerOS leverages [frzr](https://github.com/gamer-os/frzr) for safe, automatic, zero downtime updates and can support atomic rollback in the future
- - gamerOS' system files are read-only
+ - gamerOS' system files are read-only due to the nature of the update mechanism
  - gamerOS purposefully does not include a desktop since the idea is to replicate a console experience and also to keep the system size down
 
 ## How can I install and use additional software?
