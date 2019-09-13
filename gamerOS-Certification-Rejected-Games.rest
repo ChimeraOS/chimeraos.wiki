@@ -23,6 +23,5 @@ Games that failed the certification are listed below along with the reason for t
 =======      ====================                  ==============  ==================     ===================
 App ID       Title                                 Proton Version  Proton Whitelisted     Reason
 238460       Battleblock Theatre                   n/a             n/a                    Crash on AMD
-207420       Wizorb                                n/a             n/a                    Doesn't start
 221640       Super Hexagon                         n/a             n/a                    Keyboard hints
 =======      ====================                  ==============  ==================     ===================
