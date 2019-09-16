@@ -6,7 +6,7 @@ Criteria for proton whitelisting:
  - game does not crash
  - game is playable (no gameplay breaking graphical glitches or bugs)
 
-Additional criteria for gamerOS certification:
+Additional criteria for GamerOS certification:
  - game does not display any non-SteamOS dialogs or setup screens
  - controller is recognized and button mapping is correct
  - controller hints, if they exist, have Xbox 360 or Xbox One button hints
@@ -14,7 +14,7 @@ Additional criteria for gamerOS certification:
  - in general: games that give you a console-like experience out of the box
 
 
-Certified games are added to the gamerOS `curator
+Certified games are added to the GamerOS `curator
 <https://store.steampowered.com/curator/35483972-gamer-os>`_.
 
 Games that failed the certification are listed below along with the reason for the failure.
