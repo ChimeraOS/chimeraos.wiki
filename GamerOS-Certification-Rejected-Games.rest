@@ -25,4 +25,5 @@ App ID       Title                                 Proton Version  Proton Whitel
 238460       Battleblock Theatre                   n/a             n/a                    Crash on AMD
 221640       Super Hexagon                         n/a             n/a                    Keyboard hints
 102600       Orcs Must Die!                        4.2-9           Yes                    First time setup displays windows dialogs
+91100        SkyDrift                              4.11            Yes                    Keyboard hints, displays windows dialog on startup
 =======      ====================                  ==============  ==================     ===================
