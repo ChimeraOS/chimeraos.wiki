@@ -24,4 +24,5 @@ Games that failed the certification are listed below along with the reason for t
 App ID       Title                                 Proton Version  Proton Whitelisted     Reason
 238460       Battleblock Theatre                   n/a             n/a                    Crash on AMD
 221640       Super Hexagon                         n/a             n/a                    Keyboard hints
+102600       Orcs Must Die!                        4.2-9           Yes                    First time setup displays windows dialogs
 =======      ====================                  ==============  ==================     ===================
