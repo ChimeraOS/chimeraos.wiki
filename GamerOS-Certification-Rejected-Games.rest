@@ -26,4 +26,5 @@ App ID       Title                                 Proton Version  Proton Whitel
 221640       Super Hexagon                         n/a             n/a                    Keyboard hints
 102600       Orcs Must Die!                        4.2-9           Yes                    First time setup displays windows dialogs
 91100        SkyDrift                              4.11            Yes                    Keyboard hints, displays windows dialog on startup
+24740        Burnout Paradise: The Ultimate Box    4.2-9           Yes                    Sometimes displays keyboard hints
 =======      ====================                  ==============  ==================     ===================
