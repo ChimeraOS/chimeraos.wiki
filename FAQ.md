@@ -8,7 +8,7 @@ In fact, GamerOS does not deal with packages at all. Instead, the entire system 
 This allows safe, automatic, zero downtime updates that require no human interaction.
 
 ## How is GamerOS different than SteamOS?
- - GamerOS leverages Arch Linux for the latest drivers
+ - being based on a rolling release distro (Arch Linux) makes GamerOS a lot more sustainable while always providing up to date drivers and software
  - GamerOS uses [steamos-compositor-plus](https://github.com/gamer-os/steamos-compositor-plus), an enhanced version of [steamos-compositor](https://github.com/ValveSoftware/steamos-compositor) with expanded game compatibility, compatibility with flatpak apps, and out of the box 4k resolution support
  - GamerOS leverages [steam-tweaks](https://github.com/gamer-os/steam-tweaks) for additional Proton game whitelisting, allowing more Windows games to be playable out of the box
  - GamerOS leverages [frzr](https://github.com/gamer-os/frzr) for safe, automatic, zero downtime updates and can support atomic rollback in the future
