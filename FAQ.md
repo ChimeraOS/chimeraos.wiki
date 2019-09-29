@@ -18,7 +18,7 @@ This allows safe, automatic, zero downtime updates that require no human interac
 ## How can I install and use additional software?
 You can access the terminal and install additional software using flatpak. To use the software you need to add it to Steam by selecting "Add Library Shortcut" from the Settings menu.
 
-Keep in mind, that most desktop applications will be difficult if not impossible to use with the SteamOS compositor. Only games or other similar software will work.
+Keep in mind that most desktop applications will be difficult if not impossible to use with the SteamOS compositor. Only games or other similar software will work.
 
 ## How can I access the terminal?
 Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer/gamer. To switch back to the UI, press ctrl-alt-f7.
