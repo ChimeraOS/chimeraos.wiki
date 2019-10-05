@@ -28,4 +28,5 @@ App ID       Title                                 Proton Version  Proton Whitel
 91100        SkyDrift                              4.11            Yes                    Keyboard hints, displays windows dialog on startup
 24740        Burnout Paradise: The Ultimate Box    4.2-9           Yes                    Sometimes displays keyboard hints
 47870        Need for Speed: Hot Pursuit           4.11            Yes                    Requires mouse to get past one-time setup screen
+996580       Spyro Reignited Trilogy               4.11            Yes                    Cutscenes do not play
 =======      ==================================    ==============  ==================     ==========================================================================================
