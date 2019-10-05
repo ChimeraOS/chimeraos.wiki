@@ -8,6 +8,7 @@ In fact, GamerOS does not deal with packages at all. Instead, the entire system 
 This allows safe, automatic, zero downtime updates that require no human interaction.
 
 ## How is GamerOS different than SteamOS?
+ - installing GamerOS is much simpler
  - being based on a rolling release distro (Arch Linux) makes GamerOS a lot more sustainable while always providing up to date drivers and software
  - GamerOS is updated roughly once a month, although there is no set release schedule
  - GamerOS uses [steamos-compositor-plus](https://github.com/gamer-os/steamos-compositor-plus), an enhanced version of [steamos-compositor](https://github.com/ValveSoftware/steamos-compositor) with expanded game compatibility, compatibility with flatpak apps, and out of the box 4k resolution support
