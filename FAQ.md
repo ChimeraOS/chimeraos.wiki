@@ -29,7 +29,7 @@ Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer
 If you want to help test, you can switch to the `test` channel. Be aware that this is a much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
 
 If you still want to participate, you can switch to the `test` channel like so:
-1. [open a terminal](#how-can-i-access-the-terminal)
+1. [access the terminal](#how-can-i-access-the-terminal)
 2. open the channel file with `sudo vim /frzr-root/channel`
 3. change the last part of the URL from `default` to `test` and save
 4. run the command `sudo frzr-deploy` to update the system (NOTE: there may not be an update if there is no test version currently available)
