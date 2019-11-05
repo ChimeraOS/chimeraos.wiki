@@ -24,3 +24,13 @@ Keep in mind that most desktop applications will be difficult if not impossible 
 
 ## How can I access the terminal?
 Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer/gamer. To switch back to the UI, press ctrl-alt-f7.
+
+## How can I help test GamerOS?
+If you want to help test, you can switch to the `test` channel. Be aware that this is a much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
+
+If you still want to participate, you can switch to the `test` channel like so:
+1. [open a terminal](#how-can-i-access-the-terminal)
+2. open the channel file with `vim /frzr-root/channel`
+3. change the last part of the URL from `default` to `test` and save
+4. run the command `sudo frzr-deploy` to update the system (NOTE: there may not be an update if there is no test version currently available)
+5. restart the system once the update is complete
