@@ -19,7 +19,7 @@ This allows safe, automatic, zero downtime updates that require no human interac
  - GamerOS includes [steam-buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) for remotely uploading ROMs and installing games from Flathub
 
 ## How can I install and use additional software?
-You can access the terminal and install additional software using flatpak. To use the software you need to add it to Steam by selecting "Add Library Shortcut" from the Settings menu.
+You can use [steam-buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) or access the terminal and install additional software manually using flatpak. To then use the manually installed software you need to add it to Steam by selecting "Add Library Shortcut" from the Settings menu. Software installed through [steam-buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) will automatically appear in the Big Picture UI after a restart.
 
 Keep in mind that most desktop applications will be difficult if not impossible to use with the SteamOS compositor. Only games or other similar software will work.
 
