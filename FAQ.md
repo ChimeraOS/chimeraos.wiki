@@ -16,6 +16,7 @@ This allows safe, automatic, zero downtime updates that require no human interac
  - GamerOS leverages [frzr](https://github.com/gamer-os/frzr) for safe, automatic, zero downtime updates
  - the GamerOS system files are read-only due to the nature of the update mechanism
  - GamerOS purposefully does not include a desktop because the goal is to replicate a console experience as well as to keep the system size down
+ - GamerOS includes [steam-buddy](https://github.com/gamer-os/steam-buddy) for remotely uploading ROMs and installing games from Flathub
 
 ## How can I install and use additional software?
 You can access the terminal and install additional software using flatpak. To use the software you need to add it to Steam by selecting "Add Library Shortcut" from the Settings menu.
