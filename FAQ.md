@@ -12,7 +12,7 @@ This allows safe, automatic, zero downtime updates that require no human interac
  - the GamerOS release model makes it easy to maintain and thus much more sustainable, all while providing up to date drivers and software
  - GamerOS is updated roughly once a month, although there is no set release schedule
  - GamerOS uses [steamos-compositor-plus](https://github.com/gamer-os/steamos-compositor-plus), an enhanced version of [steamos-compositor](https://github.com/ValveSoftware/steamos-compositor) with expanded game compatibility, compatibility with flatpak apps, and out of the box 4k resolution support
- - GamerOS includes [steam-tweaks](https://github.com/gamer-os/steam-tweaks) for improved out of the box compatibility with native and Proton based games, Steam grid image caching for offline mode, and Steam shortcut management
+ - GamerOS includes [steam-tweaks](https://github.com/gamer-os/steam-tweaks) for improved out of the box compatibility with native and Proton based games, Steam grid image caching for offline mode, and bulk Steam shortcut management
  - GamerOS leverages [frzr](https://github.com/gamer-os/frzr) for safe, automatic, zero downtime updates
  - the GamerOS system files are read-only due to the nature of the update mechanism
  - GamerOS purposefully does not include a desktop because the goal is to replicate a console experience as well as to keep the system size down
