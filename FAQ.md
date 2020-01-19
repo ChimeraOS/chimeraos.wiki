@@ -37,7 +37,5 @@ If you want to help test, you can switch to the `test` channel. Be aware that th
 
 If you still want to participate, you can switch to the `test` channel like so:
 1. [access the terminal](#how-can-i-access-the-terminal)
-2. open the channel file with `sudo vim /frzr-root/channel`
-3. change the last part of the URL from `default` to `test` and save
-4. run the command `sudo frzr-deploy` to update the system (NOTE: there may not be an update if there is no test version currently available)
-5. restart the system once the update is complete
+2. run the command `sudo frzr-deploy https://gamer-os.github.io/gamer-os/repos/test` to switch to the `test` channel and update the system (NOTE: there may not be an update if there is no test version currently available)
+3. restart the system once the update is complete
