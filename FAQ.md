@@ -19,15 +19,15 @@ This allows safe, automatic, zero downtime updates that require no human interac
  - GamerOS includes [steam-buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) for remotely uploading ROMs and installing games from Flathub
 
 ## How can I install and use additional software?
-You can use [steam-buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) or access the terminal and install additional software manually using flatpak.
+You can use [Steam Buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) or access the terminal and install additional software manually using flatpak.
 
-To use the manually installed software you need to add it to Steam by selecting "Add Library Shortcut" from the Settings screen.
+You must create a shortcut yaml file which will allow you to specify a banner image, tags, and a specific launch command. See [Steam Tweaks](https://github.com/gamer-os/steam-tweaks/blob/master/README.md) for details.
 
-Alternatively you can create a shortcut yaml file which will allow you to specify a banner image, tags, and a specific launch command. See [steam-tweaks](https://github.com/gamer-os/steam-tweaks/blob/master/README.md) for details.
-
-Software installed through [steam-buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) will automatically appear in the Big Picture UI after a restart.
+Software installed through [Steam Buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) will automatically appear in the Big Picture UI after a restart.
 
 Keep in mind that most desktop applications will be difficult if not impossible to use with the SteamOS compositor. Only games or other similar software will work.
+
+Adding shortcuts through the "Add Library Shortcut" from the Settings screen will not work if you have installed any games/shortcuts through [Steam Buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) or have manually created a yaml shortcut file as these methods override any existing shortcuts.
 
 ## How can I access the terminal?
 Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer/gamer. To switch back to the UI, press ctrl-alt-f7.
