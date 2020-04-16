@@ -32,7 +32,7 @@ Adding shortcuts through the "Add Library Shortcut" from the Settings screen wil
 ## How can I set up and run VR games?
 You will need a compatible VR headset (HTC Vive or Valve Index).
 
-For the initial setup you will need:
+For the initial setup you will also need:
  - a mouse and keyboard
  - a second device with a browser (computer or phone)
 
