@@ -29,6 +29,37 @@ Keep in mind that most desktop applications will be difficult if not impossible 
 
 Adding shortcuts through the "Add Library Shortcut" from the Settings screen will not work if you have installed any games/shortcuts through [Steam Buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) or have manually created a yaml shortcut file as these methods override any existing shortcuts.
 
+## How can I set up and run VR games?
+You will need a compatible VR headset (HTC Vive or Valve Index).
+
+For the initial setup you will need:
+ - a mouse and keyboard
+ - a second device with a browser (computer or phone)
+
+Setup instructions:
+1. start GamerOS
+2. connect a mouse and keyboard
+3. navigate to the Steam store
+4. search for and install "SteamVR"
+5. select the SteamVR tool and in the menus under "Manage Tool" choose "Select Beta...", select "SteamVR Beta Update" and click "OK" without entering a passcode
+6. log into Steam Buddy from a browser on another device (the address is `gameros.local` or the IP address of your GamerOS machine)
+7. in Steam Buddy, tap/click on the cog icon and select "Toggle Compositor"
+8. plug in your headset and turn on your lighthouses but DO NOT turn on your controllers yet
+9. launch SteamVR
+10. click "Yes" on the prompt that pops up
+11. follow the instructions to setup VR
+12. once setup is complete select "Quit" from the SteamVR menu
+13. exiting from SteamVR may not work correctly, so tap/click on the cog icon in Steam Buddy and select "Restart Steam" to restart Steam and force exit SteamVR; sometimes not even this is enough to kill VR and you may have to restart the system
+14. download and start a VR game
+
+Limitations:
+ - starting SteamVR manually looks ugly and does not work well with the SteamOS compositor, I recommend starting a VR game directly from Big Picture mode, then switching games within the VR menu
+ - once you start a VR game, SteamVR starts in the background and blocks the Big Picture UI
+ - exiting SteamVR from the SteamVR menu doesn't work (this appears to be a bug in SteamVR)
+ - SteamVR seems to randomly change the audio output on startup to use the VR headset and sometimes the output remains on the TV/monitor; the only current workaround is to ssh into your GamerOS machine and use the included ponymix or pulsemixer command-line tools to change audio output to your desired device
+
+The end result is that currently, once you start a VR game, you have to physically turn off/restart or ssh into your computer and turn it off before you can go back to Big Picture and non-VR games.
+
 ## How can I access the terminal?
 Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer/gamer. To switch back to the UI, press ctrl-alt-f7.
 
