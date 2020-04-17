@@ -54,6 +54,7 @@ Setup instructions:
 
 Limitations:
  - starting SteamVR manually looks ugly and does not work well with the SteamOS compositor, I recommend starting a VR game directly from Big Picture mode, then switching games within the VR menu
+ - turning on your controllers will automatically start SteamVR; I recommend turning on the controllers only AFTER you have first launched a VR game
  - once you start a VR game, SteamVR starts in the background and blocks the Big Picture UI
  - exiting SteamVR from the SteamVR menu doesn't work (this appears to be a bug in SteamVR)
  - SteamVR seems to randomly change the audio output on startup to use the VR headset and sometimes the output remains on the TV/monitor; the only current workaround is to ssh into your GamerOS machine and use the included ponymix or pulsemixer command-line tools to change audio output to your desired device
