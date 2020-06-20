@@ -78,7 +78,9 @@ Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer
 ## How can I help test GamerOS?
 If you want to help test, you can switch to the `test` channel. Be aware that this is a much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
 
-If you still want to participate, you can switch to the `test` channel like so:
+If you still want to participate, you can switch to the `testing` channel like so:
 1. [access the terminal](#how-can-i-access-the-terminal)
-2. run the command `sudo frzr-deploy https://gamer-os.github.io/gamer-os/repos/test` to switch to the `test` channel and update the system (NOTE: there may not be an update if there is no test version currently available)
+2. run the command `sudo frzr-deploy gamer-os/gamer-os:testing` to switch to the `testing` channel and update the system (NOTE: there may not be an update if there is no test version currently available)
 3. restart the system once the update is complete
+
+To go back to the stable channel, run: `sudo frzr-deploy gamer-os/gamer-os:stable`.
