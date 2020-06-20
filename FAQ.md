@@ -18,12 +18,11 @@ This allows safe, automatic, zero downtime updates that require no human interac
  - GamerOS purposefully does not include a desktop because the goal is to replicate a console experience as well as to keep the system size down
  - GamerOS includes [steam-buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) for remotely uploading ROMs and installing games from Flathub
 
-## How can I dual boot?
+## How can I dual boot with other operating systems?
 GamerOS does not support dual booting with other operating systems on the same drive.
 
 If you install GamerOS on a separate drive, you can dual boot with other operating systems by using your BIOS to select a boot drive.
 
-## Why can't I dual boot?
 In order to achieve true automatic updates, GamerOS uses a unique update system called `frzr` that requires full control of the boot loader. On every update, GamerOS downloads an entirely new version of itself to disk and rewrites the boot loader configuration to point to the newly downloaded system. This precludes using the same boot loader with multiple operating systems.
 
 You can technically dual boot with GamerOS on the same drive, but only with other operating systems that support `frzr`. However, there are currently no such operating systems in existence.
