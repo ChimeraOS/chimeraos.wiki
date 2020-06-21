@@ -27,7 +27,7 @@ In order to achieve true automatic updates, GamerOS uses a unique update system 
 
 You can technically dual boot with GamerOS on the same drive, but only with other operating systems that support `frzr`. However, there are currently no such operating systems in existence.
 
-GamerOS also has a specific boot loader configuration for a clean boot experience. GamerOS is meant to be a similar experience to a game console operating system. Support for dual booting is incompatible with the goal of a streamlined, easy to use, gamepad operated couch gaming operating system.
+GamerOS also has a specific boot loader configuration for a clean boot experience. GamerOS is meant to be a similar experience to a game console operating system and can be thought of as firmware. Support for dual booting is incompatible with the goal of a streamlined, easy to use, gamepad operated couch gaming operating system.
 
 ## How can I install and use additional software?
 You can use [Steam Buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) or access the terminal and install additional software manually using flatpak.
