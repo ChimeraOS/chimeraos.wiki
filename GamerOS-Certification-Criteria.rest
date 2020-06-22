@@ -1,10 +1,10 @@
 Criteria for proton whitelisting:
- - game does not need any kind of manual settings changes or other setup to work
- - game starts successfully
+ - the game does not need any kind of manual settings changes or other setup to work
+ - the game starts successfully
  - audio works
- - game successfully exits back to Steam
- - game does not crash
- - game is playable (no gameplay breaking graphical glitches or bugs)
+ - the game successfully exits back to Steam
+ - the game is playable (no gameplay breaking graphical glitches or bugs)
+ - the game is stable and does not crash often
 
 Additional criteria for full GamerOS certification:
  - video/cutscene playback works
