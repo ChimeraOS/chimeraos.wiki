@@ -13,7 +13,7 @@ Additional criteria for full GamerOS certification:
  - the game does not display any unsightly dialogs (Windows popups etc.) - except when initiated by player during optional keyboard interactions
  - Xbox One controllers connected via a dongle are recognized and the button mappings are correct
  - controller hints, if they exist, are for Xbox 360 or Xbox One controllers - prompts on title screens may refer to keyboard keys
- - the game works with AMD and Nvidia GPUs
+ - the game works with supported AMD and Nvidia GPUs
 
 Certified games are added to the GamerOS `curator
 <https://store.steampowered.com/curator/35483972-gamer-os>`_.
