@@ -12,7 +12,7 @@ Additional criteria for full GamerOS certification:
  - the game does not utilize analog sticks to control the mouse
  - the game does not display any unsightly dialogs (Windows popups etc.), or dialogs that are not intuitively controllable with a gamepad - except when initiated by the player during optional keyboard interactions
  - Xbox One controllers connected via an official Xbox wireless adapter are recognized and the button mappings are correct
- - controller hints, if they exist, are for Xbox 360 or Xbox One controllers - prompts on title screens may refer to keyboard keys
+ - controller hints, if they exist, are for Xbox 360 or Xbox One controllers by default - prompts on title screens may refer to keyboard keys
  - the game works with supported AMD and Nvidia GPUs
 
 Certified games are added to the GamerOS `curator
