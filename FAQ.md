@@ -76,11 +76,11 @@ The end result is that currently, once you start a VR game, you have to physical
 Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer/gamer. To switch back to the UI, press ctrl-alt-f7.
 
 ## How can I help test GamerOS?
-If you want to help test, you can switch to the `test` channel. Be aware that this is a much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
+If you want to help test, you can switch to the `testing` channel. Be aware that this is a much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
 
 If you still want to participate, you can switch to the `testing` channel like so:
 1. [access the terminal](#how-can-i-access-the-terminal)
-2. run the command `sudo frzr-deploy gamer-os/gamer-os:testing` to switch to the `testing` channel and update the system (NOTE: there may not be an update if there is no test version currently available)
+2. run the command `sudo frzr-deploy gamer-os/gamer-os:testing` to switch to the `testing` channel and update the system (NOTE: there may not be an update if there is no testing version currently available)
 3. restart the system once the update is complete
 
 To go back to the stable channel, run: `sudo frzr-deploy gamer-os/gamer-os:stable`.
