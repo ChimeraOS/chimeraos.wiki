@@ -1,3 +1,15 @@
+## Why does GamerOS exist?
+I enjoy a console experience, but I do not accept the limitations of consoles.
+Why can't I play Nintendo games on PlayStation? Why do I need dozens of different consoles hooked up to my TV to play all the games I would like to play?
+
+I don't accept that I can't have a streamlined gaming experience just because of arbitrary business reasons. This doesn't mean I support piracy, in fact I am vehemently against it. I love retro gaming and I own a copy of every retro game I play on GamerOS, I just keep the physical copies stored safely away. I strongly encourage everyone to set the same example and only play games that you actually own.
+
+I have also heavily invested in Steam. I love gaming on my desktop computer, but sometimes I also want to relax on the couch. Some games are better played with a gamepad on the TV. Why should I have to invest in an entirely different ecosystem to play games on the TV? The ecosystem I am most heavily invested in and that I trust most is Steam. Valve has been historically very good about being open and driving gaming forward with new technology. I trust their leadership and vision which more often than not has overlapped with my own.
+
+SteamOS would have been the answer, and it was for a time. But it looks like Valve wasn't ready to commit to it yet and it became outdated. Using newer versions of emulators became impossible and even Steam game compatibility faltered due to outdated drivers. Even when SteamOS comes back, and I don't doubt it will, GamerOS has features that SteamOS will likely never be able to replicate, again, due to limitations which are not technological, but political.
+
+GamerOS doesn't replace a desktop OS. I continue to game on my desktop for games that are more comfortably played with a mouse and keyboard. But I am lazy and I don't want to maintain yet another computer. GamerOS lets you enjoy a streamlined and maintenance free console gaming experience in addition to any other setup you might have. I hope GamerOS helps you enjoy your couch gaming as much as it has for me.
+
 ## What distro is GamerOS based on?
 GamerOS is based on [Arch Linux](https://www.archlinux.org). However, this is only relevant to GamerOS developers and no Arch Linux knowledge is required to install or use GamerOS.
 
