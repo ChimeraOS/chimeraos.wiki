@@ -56,7 +56,7 @@ terminal. When you're finished, to switch back to the GUI, hit `CTRL+ALT+F7`.
 When launching an emulator game, for example
 _Super Mario 64_, you get a message similar to the following :
 
-image::https://i.imgur.com/PU6V9fD.png[Retroarch controller warning, 500]
+image::retroarch-controller_not_configured.png[Retroarch controller warning, 500]
 
 ==== Cause
 
