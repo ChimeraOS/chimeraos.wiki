@@ -1,0 +1,90 @@
+= GamerOS Troubleshooting
+:homepage: https://gamer-os.github.io/
+:imagesdir: assets/images
+:toc: left
+
+
+:steam-buddy-github: https://github.com/gamer-os/steam-buddy
+:retroarch-autoconfig-github: https://github.com/libretro/retroarch-joypad-autoconfig
+:retroarch-autoconfig-pr-instructions: https://github.com/libretro/retroarch-joypad-autoconfig#uploading-your-own-autoconfig-file
+:retroarch-autoconfig-website: https://www.retroarch.com/index.php?page=joypad-autoconfig
+:retroarch-download: https://www.retroarch.com/?page=platforms
+:ssh-generate-key: https://confluence.atlassian.com/bitbucketserver/creating-ssh-keys-776639788.html
+
+
+[abstract]
+This page is a knowledge base on how to solve common problems in GamerOS.
+If you wish to add to it, please contact us.
+
+
+== GamerOS system maintenance
+
+=== How can I access a shell ?
+
+To get access to a bash shell, there are two options :
+
+==== [[ssh]] Option 1 (Recommended)
+
+Using https://github.com/gamer-os/steam-buddy[Steam Buddy], you can configure
+SSH access from another computer :
+
+. On your computer, {ssh-generate-key}[generate a public SSH key] and copy the
+whole file content to the clipboard
+. In Steam Buddy's web interface, click the top-right cog wheel icon, then
+_Settings_
+. Under the _SSH_ section, paste your clipboard's content in the _Add public key_
+field, then hit _Save_.
+
+You can now access your GamerOS box from this computer using SSH with the
+following default credentials :
+
+* User : `gamer`
+* Password : `gamer`
+
+==== Option 2 (Not recommended)
+
+If you can't use another computer to SSH into your GamerOS box, the other option
+is to plug a keyboard, and hit `CTRL+ALT+F2` to switch from the GUI to a TTY
+terminal. When you're finished, to switch back to the GUI, hit `CTRL+ALT+F7`.
+
+== Emulators
+
+=== My gamepad is not working in emulators
+
+==== Issue
+
+When launching an emulator game, for example
+_Super Mario 64_, you get a message similar to the following :
+
+image::retroarch-controller_not_configured.png[Retroarch controller warning]
+
+==== Cause
+
+Your controller is not supported out-of-the-box by Retroarch, despite their
+{retroarch-autoconfig-github}[very large list] of
+supported controllers.
+
+==== Workaround
+
+Try another controller instead. You can try to find one that suits you in
+their {retroarch-autoconfig-github}[compatibility list]. Otherwise the
+following controllers are well supported in most situations on PC :
+
+* Playstation 3 (or later) gamepad
+* Xbox 360 (or later) gamepad
+* Steam controller
+
+==== Solution
+
+The solution is to generate the config file for your controller on a computer
+running {retroarch-download}[Retroarch] :
+
+. Generate the autoconfig file on your computer by following
+{retroarch-autoconfig-website}[these steps]
+. Upload the file using <<ssh,SSH>> to your GamerOS box at
+`/usr/share/libretro/autoconfig/udev/`
+. Launch the game and test again
+
+If it works properly, {retroarch-autoconfig-pr-instructions}[submit
+a pull request] to contribute your file so that other GamerOS or Retroarch users
+who have the same controller can benefit from it.
