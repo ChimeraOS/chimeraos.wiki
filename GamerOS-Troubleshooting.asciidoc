@@ -81,10 +81,12 @@ running {retroarch-download}[Retroarch] :
 
 . Generate the autoconfig file on your computer by following
 {retroarch-autoconfig-website}[these steps]
-. Upload the file using <<ssh,SSH>> to your GamerOS box at
-`/usr/share/libretro/autoconfig/udev/`
+. Using <<ssh,SSH>>, unlock the root filesystem of your GamerOS box by running
+`$ sudo frzr-unlock`
+. Upload the file to your GamerOS box at `/usr/share/libretro/autoconfig/udev/`
 . Launch the game and test again
 
-If it works properly, {retroarch-autoconfig-pr-instructions}[submit
-a pull request] to contribute your file so that other GamerOS or Retroarch users
-who have the same controller can benefit from it.
+If it works properly, {retroarch-autoconfig-pr-instructions}[submit a pull request]
+to contribute your file so that other GamerOS or Retroarch users who have the same
+controller can benefit from it. It will also prevent the file from being overwritten
+on the next update of GamerOS.
