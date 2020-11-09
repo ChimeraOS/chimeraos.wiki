@@ -10,7 +10,10 @@
 :retroarch-autoconfig-website: https://www.retroarch.com/index.php?page=joypad-autoconfig
 :retroarch-download: https://www.retroarch.com/?page=platforms
 :ssh-generate-key: https://confluence.atlassian.com/bitbucketserver/creating-ssh-keys-776639788.html
-
+:mdns-wikipedia: https://en.wikipedia.org/wiki/Multicast_DNS
+:mdns-android-feature-request: https://issuetracker.google.com/issues/140786115
+:mdns-bonjour: https://support.apple.com/kb/dl999
+:mdns-systemd-resolved: https://wiki.archlinux.org/index.php/Systemd-resolved#mDNS
 
 [abstract]
 This page is a knowledge base on how to solve common problems in GamerOS.
@@ -38,8 +41,10 @@ field, then hit _Save_.
 You can now access your GamerOS box from this computer using SSH with the
 following default credentials :
 
-* User : `gamer`
+* Command : `$ ssh gamer@gameros.local`
 * Password : `gamer`
+
+WARNING: If you can't access your GamerOS box through `gameros.local`, see <<mdns>>
 
 ==== Option 2 (Not recommended)
 
@@ -90,3 +95,34 @@ If it works properly, {retroarch-autoconfig-pr-instructions}[submit a pull reque
 to contribute your file so that other GamerOS or Retroarch users who have the same
 controller can benefit from it. It will also prevent the file from being overwritten
 on the next update of GamerOS.
+
+== Steam Buddy
+
+=== [[mdns]] I can't access Steam Buddy through `gameros.local`
+
+==== Issue
+
+When trying to open the Steam Buddy interface in a Web browser using the `http://gameros.local` URL, it fails to load.
+
+==== Possible causes
+
+* The device you are using is not on the same network as your GamerOS box
+* The OS you are using does not support {mdns-wikipedia}[mDNS resolution]. This is especially the case for {mdns-android-feature-request}[Android].
+
+==== Solution
+
+===== Android
+
+If you are trying to access from Android, there is no solution. However, there is a <<mdns-workaround,workaround>>.
+
+===== Windows
+
+Windows 10 supports mDNS resolution out-of-the-box : check your updates if it still does not work. If you are using an earlier version, you may need to install {mdns-bonjour}[Bonjour Print Services] or another mDNS implementation. Otherwise, use the <<mdns-workaround,workaround>>.
+
+===== Linux
+
+Some Linux distribution disable mDNS by default, please refer to your distribution's documentation for instructions. For example on Arch Linux, you may need to activate it in {mdns-systemd-resolved}[systemd-resolved].
+
+==== [[mdns-workaround]] Workaround
+
+Instead of using the `http://gameros.local` URL, you can replace `gameros.local` by the LAN IP address of your GamerOS box. To find it out, go into the settings menu in Steam. Example : `http://192.168.0.16`
