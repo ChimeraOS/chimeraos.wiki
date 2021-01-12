@@ -28,7 +28,7 @@ This allows safe, automatic, zero downtime updates that require no human interac
  - GamerOS leverages [frzr](https://github.com/gamer-os/frzr) for safe, automatic, zero downtime updates
  - the GamerOS system files are read-only due to the nature of the update mechanism
  - GamerOS purposefully does not include a desktop because the goal is to replicate a console experience as well as to keep the system size down
- - GamerOS includes [steam-buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) for remotely uploading ROMs and installing games from Flathub
+ - GamerOS includes [steam-buddy](https://github.com/gamer-os/steam-buddy/blob/master/README.md) for remotely uploading ROMs and installing games from Flathub, Epic Games Store, and GOG
 
 ## How can I dual boot with other operating systems?
 GamerOS does not support dual booting with other operating systems on the same drive.
