@@ -91,8 +91,7 @@ running {retroarch-download}[Retroarch] :
 
 If it works properly, {retroarch-autoconfig-pr-instructions}[submit a pull request]
 to contribute your file so that other GamerOS or Retroarch users who have the same
-controller can benefit from it. It will also prevent the file from being overwritten
-on the next update of GamerOS.
+controller can benefit from it.
 
 == Steam Buddy
 
