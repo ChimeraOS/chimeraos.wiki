@@ -86,9 +86,7 @@ running {retroarch-download}[Retroarch] :
 
 . Generate the autoconfig file on your computer by following
 {retroarch-autoconfig-website}[these steps]
-. Using <<ssh,SSH>>, unlock the root filesystem of your GamerOS box by running
-`$ sudo frzr-unlock`
-. Upload the file to your GamerOS box at `/usr/share/libretro/autoconfig/udev/`
+. Using <<ssh,SSH>> or <<ftp,FTP>>, upload the file to your GamerOS box at `/home/gamer/.config/retroarch/autoconfig/udev/`
 . Launch the game and test again
 
 If it works properly, {retroarch-autoconfig-pr-instructions}[submit a pull request]
