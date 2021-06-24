@@ -86,8 +86,14 @@ running {retroarch-download}[Retroarch] :
 
 . Generate the autoconfig file on your computer by following
 {retroarch-autoconfig-website}[these steps]
-. Using <<ssh,SSH>> or FTP, upload the file to your GamerOS box at `/home/gamer/.config/retroarch/autoconfig/udev/`
+. Using <<ssh,SSH>>, login to your GamerOS box
+. Delete the symlink with: `rm /home/gamer/.config/retroarch/autoconfig` to 
+. Create the necessary directories with: `mkdir -p /home/gamer/.config/retroarch/autoconfig/udev`
+. Upload the autoconfig file to your GamerOS box and place it under `/home/gamer/.config/retroarch/autoconfig/udev/`
 . Launch the game and test again
+. Restore the original content:
+    * `rm -rf /home/gamer/.config/retroarch/autoconfig`
+    * `ln -s /usr/share/libretro/autoconfig /home/gamer/.config/retroarch/autoconfig`
 
 If it works properly, {retroarch-autoconfig-pr-instructions}[submit a pull request]
 to contribute your file so that other GamerOS or Retroarch users who have the same
