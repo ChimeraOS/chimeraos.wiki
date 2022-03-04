@@ -1,4 +1,4 @@
-= GamerOS Troubleshooting
+= ChimeraOS Troubleshooting
 :homepage: https://gamer-os.github.io/
 :imagesdir: assets/images
 :toc: left
@@ -16,11 +16,11 @@
 :mdns-systemd-resolved: https://wiki.archlinux.org/index.php/Systemd-resolved#mDNS
 
 [abstract]
-This page is a knowledge base on how to solve common problems in GamerOS.
+This page is a knowledge base on how to solve common problems in ChimeraOS.
 If you wish to add to it, please contact us.
 
 
-== GamerOS system maintenance
+== ChimeraOS system maintenance
 
 === How can I access a shell ?
 
@@ -38,19 +38,28 @@ _Settings_
 . Under the _SSH_ section, paste your clipboard's content in the _Add public key_
 field, then hit _Save_.
 
-You can now access your GamerOS box from this computer using SSH with the
+You can now access your ChimeraOS box from this computer using SSH with the
 following default credentials :
 
-* Command : `$ ssh gamer@gameros.local`
+* Command : `$ ssh gamer@chimeraos.local`
 * Password : `gamer`
 
-WARNING: If you can't access your GamerOS box through `gameros.local`, see <<mdns>>
+WARNING: If you can't access your ChimeraOS box through `chimeraos.local`, see <<mdns>>
 
 ==== Option 2 (Not recommended)
 
-If you can't use another computer to SSH into your GamerOS box, the other option
+If you can't use another computer to SSH into your ChimeraOS box, the other option
 is to plug a keyboard, and hit `CTRL+ALT+F2` to switch from the GUI to a TTY
 terminal. When you're finished, to switch back to the GUI, hit `CTRL+ALT+F7`.
+
+=== After Steam logs me in, I get a blank blue screen
+
+In the past, this seemed to happen to people messing with multiple screens. But then there were a few people who reported the issue that were only using a single screen. To resolve this, you'll need to reset your VDF and log back into Steam by removing it over SSH or a TTY session:
+```
+rm ~/.local/share/Steam/config/config.vdf
+```
+
+Restart Steam and log back in.
 
 == Emulators
 
@@ -86,30 +95,30 @@ running {retroarch-download}[Retroarch] :
 
 . Generate the autoconfig file on your computer by following
 {retroarch-autoconfig-website}[these steps]
-. Using <<ssh,SSH>>, login to your GamerOS box
+. Using <<ssh,SSH>>, login to your ChimeraOS box
 . Delete the symlink with: `rm /home/gamer/.config/retroarch/autoconfig` to 
 . Create the necessary directories with: `mkdir -p /home/gamer/.config/retroarch/autoconfig/udev`
-. Upload the autoconfig file to your GamerOS box and place it under `/home/gamer/.config/retroarch/autoconfig/udev/`
+. Upload the autoconfig file to your ChimeraOS box and place it under `/home/gamer/.config/retroarch/autoconfig/udev/`
 . Launch the game and test again
 . Restore the original content:
     * `rm -rf /home/gamer/.config/retroarch/autoconfig`
     * `ln -s /usr/share/libretro/autoconfig /home/gamer/.config/retroarch/autoconfig`
 
 If it works properly, {retroarch-autoconfig-pr-instructions}[submit a pull request]
-to contribute your file so that other GamerOS or Retroarch users who have the same
+to contribute your file so that other ChimeraOS or Retroarch users who have the same
 controller can benefit from it.
 
 == Steam Buddy
 
-=== [[mdns]] I can't access Steam Buddy through `gameros.local`
+=== [[mdns]] I can't access Steam Buddy through `chimeraos.local`
 
 ==== Issue
 
-When trying to open the Steam Buddy interface in a Web browser using the `http://gameros.local` URL, it fails to load.
+When trying to open the Steam Buddy interface in a Web browser using the `http://chimeraos.local` URL, it fails to load.
 
 ==== Possible causes
 
-* The device you are using is not on the same network as your GamerOS box
+* The device you are using is not on the same network as your ChimeraOS box
 * The OS you are using does not support {mdns-wikipedia}[mDNS resolution]. This is especially the case for {mdns-android-feature-request}[Android].
 
 ==== Solution
@@ -128,4 +137,4 @@ Some Linux distribution disable mDNS by default, please refer to your distributi
 
 ==== [[mdns-workaround]] Workaround
 
-Instead of using the `http://gameros.local` URL, you can replace `gameros.local` by the LAN IP address of your GamerOS box. To find it out, go into the settings menu in Steam. Example : `http://192.168.0.16`
+Instead of using the `http://chimeraos.local` URL, you can replace `chimeraos.local` by the LAN IP address of your ChimeraOS box. To find it out, go into the settings menu in Steam. Example : `http://192.168.0.16`
