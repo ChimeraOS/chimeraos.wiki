@@ -4,7 +4,7 @@
 :toc: left
 
 == About
-This parent page is for holding development documentation and how to get involved
+This page is for holding development documentation and how to get involved
 
 == Resources
 
