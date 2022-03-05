@@ -6,11 +6,28 @@
 == About
 This page is for holding development documentation and how to get involved
 
+== Resources
+The main set of repositories can be found https://github.com/orgs/ChimeraOS/repositories[here].
+
+* https://github.com/ChimeraOS/chimeraos[chimeraos]: Primary repository for the operating system.
+* https://github.com/ChimeraOS/chimera-data[chimera-data]:  
+* https://github.com/ChimeraOS/chimeraos.github.io[chimeraos.github.io]: Web page content
+* https://github.com/ChimeraOS/chimera[chimera]: The ChimeraOS web interface. Formally known as "Steam Buddy".
+* https://github.com/ChimeraOS/steamos-compositor-plus[steamos-compositor-plus]:  A fork of the steamos compositor with some game compatibility fixes
+* https://github.com/ChimeraOS/install-media[install-media]: ChimeraOS install media
+* https://github.com/ChimeraOS/frzr[frzr]:  A deployment and automatic update mechanism for operating systems 
+ 
+=== Repositories
+
+=== Packages
+
+=== Videos
+* https://www.youtube.com/watch?v=5a-PI6IeykM&t=1077s[ArchConf 2020 talk]
+
 == Sprint/Kanban Board
 The current list of backlog and current task can be found https://github.com/orgs/ChimeraOS/projects/1[here].
 
-== Resources
+== ChimeraOS Technical Overview
 
-* https://www.youtube.com/watch?v=5a-PI6IeykM&t=1077s[ArchConf 2020 talk]
 
 
