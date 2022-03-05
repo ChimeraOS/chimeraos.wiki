@@ -1,0 +1,13 @@
+= ChimeraOS Development
+:homepage: https://gamer-os.github.io/
+:imagesdir: assets/images
+:toc: left
+
+== About
+This parent page is for holding development documentation and how to get involved
+
+== Resources
+
+* https://www.youtube.com/watch?v=5a-PI6IeykM&t=1077s[ArchConf 2020 talk]
+
+
