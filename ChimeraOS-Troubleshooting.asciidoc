@@ -55,6 +55,8 @@ terminal. When you're finished, to switch back to the GUI, hit `CTRL+ALT+F7`.
 === After Steam logs me in, I get a blank blue screen
 
 In the past, this seemed to happen to people messing with multiple screens. But then there were a few people who reported the issue that were only using a single screen. To resolve this, you'll need to reset your VDF and log back into Steam by removing it over SSH or a TTY session:
+
+WARNING: This will clear your login credentials and general configs, so you will need to adjust your preferences again after doing this.
 ```
 rm ~/.local/share/Steam/config/config.vdf
 ```
