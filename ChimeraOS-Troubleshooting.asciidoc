@@ -19,6 +19,14 @@
 This page is a knowledge base on how to solve common problems in ChimeraOS.
 If you wish to add to it, please contact us.
 
+== Logs
+
+=== Steam Client Logs
+Steam client log can be found at:
+
+```
+${HOME}/.steam-stdout.log
+```
 
 == ChimeraOS system maintenance
 
