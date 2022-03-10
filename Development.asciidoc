@@ -40,9 +40,33 @@ Below is a list of packages/repositories and how they fit together
 === chimeraos
 This repository houses the main underpinnings of how the OS comes together.
 
-* repos: These are not used anymore, just there in case anyone still has an old version and needs to upgrade. We can probably remove that file.
-* rootfs: 
-  * ...
+```
+├── BUILDING.md: Basic instructions on building ChimeraOS yourself  
+├── build.sh: Main build script for the OS  
+├── Dockerfile: Dockerfile build recipe for the OS.  
+├── index.html
+├── LICENSE
+├── manifest
+├── README.md
+├── repos: Artifact of an old build process, not used anymore.
+└── rootfs
+    ├── etc
+    │   ├── bluetooth
+    │   ├── initcpio
+    │   ├── locale.conf
+    │   ├── locale.gen
+    │   ├── mkinitcpio.conf
+    │   ├── modprobe.d
+    │   ├── modules-load.d: Contains system tweaks
+    │   ├── polkit-1: Rules for polkit (controlls system-wide privileges)
+    │   ├── resolv.conf
+    │   ├── sudoers.d: Sudo rule files
+    │   ├── suspend-modules.conf
+    │   ├── systemd
+    │   └── udev: Device rules
+    ├── extra_certs
+    └── usr: User files
+```
 
 === frzr
 
@@ -111,7 +135,7 @@ See: https://github.com/ValveSoftware/Proton
 
 == Setting Up a Development System
 
-TODO...
+* See https://github.com/ChimeraOS/chimeraos/blob/master/BUILDING.md
 
 === Contributing
 
