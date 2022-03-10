@@ -113,8 +113,12 @@ See: https://github.com/ValveSoftware/Proton
 
 TODO...
 
-== Contributing
+=== Contributing
 
 === Pull Request
 
 === Major Feature work
+
+== Collaboration
+
+Most musing and technical chit chat on current/future ongoings takes place on the discord channel: https://discord.gg/e3Crvnew
