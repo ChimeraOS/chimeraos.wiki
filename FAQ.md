@@ -84,8 +84,44 @@ Limitations:
 
 The end result is that currently, once you start a VR game, you have to physically turn off/restart or ssh into your computer and turn it off before you can go back to Big Picture and non-VR games.
 
-## How can I access the terminal?
+## How can I access the terminal from ChimeraOS?
 Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer/gamer. To switch back to the UI, press ctrl-alt-f7.
+
+## How do I connect via SSH?
+
+### Windows/Mac/Linux
+To connect to ChimeraOS via SSH:
+
+1. Open up the terminal (Use Powershell on Windows) application on the host you want to use to connect. 
+2. If you have not generated a public SSH key before this, you can do so with the below command. Using a password is optional.
+   ```
+   ssh-keygen
+   ```
+3. Now, display the key by using the path from the above command, typically:
+   ```
+   cat ~/.ssh/id_rsa.pub
+   ```
+4. Next, go to http://chimeraos.local and after logging in (pw on TV or your password), go to system and paste this output in, click save.
+
+### Android
+
+#### JuiceSSH
+
+1. Create an identity with the following:
+    1. Nickname: gamer
+    1. Username: gamer
+    1. Password: "gamer" (no quotes, this is the default password)
+    1. Private key: Click set, then OK.
+    1. Click "Generate snippet" and click the checkmark to save the entire identity.
+    1. Press and hold on the name of the identity back on the list of them and choose "Export public key".
+2. Next, go to http://chimeraos.local and after logging in (pw on TV or your password), go to system and paste this output in, click save.
+1. Back in JuiceSSH, create a connection with the following:
+    1. Nickname: anything (e.g. ChimeraOS)
+    1. Type: SSH
+    1. Address: chimeraos.local
+    1. Identity: chooser the gamer identity
+
+You should now be able to connect via JuiceSSH on Android.
 
 ## How can I help test GamerOS?
 If you want to help test, you can switch to the `testing` channel. Be aware that this is a much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
