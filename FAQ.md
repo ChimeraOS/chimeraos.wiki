@@ -102,6 +102,10 @@ To connect to ChimeraOS via SSH:
    cat ~/.ssh/id_rsa.pub
    ```
 4. Next, go to http://chimeraos.local and after logging in (pw on TV or your password), go to system and paste this output in, click save.
+5. On the terminal application you used, connect with 
+   ```
+   ssh gamer@chimeraos.local
+   ```
 
 ### Android
 
