@@ -56,7 +56,7 @@ Adding shortcuts through the "Add Library Shortcut" from the Settings screen wil
 
 ### Where to find GOG install files
 
-These files are located under `${HOME}/.local/share/chimera/content/gog`
+These files are located under `${HOME}/.local/share/chimera/content/gog`. The game will be inside a numerical ID that corresponds to the title seen at [GOGDB.org](https://gogdb.org), as well as in the Chimera app page for the installed game.
 
 ## How can I set up and run VR games?
 You will need a compatible VR headset (HTC Vive or Valve Index).
