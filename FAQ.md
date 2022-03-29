@@ -28,7 +28,7 @@ This allows safe, automatic, zero downtime updates that require no human interac
  - ChimeraOS leverages [frzr](https://github.com/ChimeraOS/frzr) for safe, automatic, zero downtime updates
  - the ChimeraOS system files are read-only due to the nature of the update mechanism
  - ChimeraOS purposefully does not include a desktop because the goal is to replicate a console experience as well as to keep the system size down
- - ChimeraOS includes [steam-buddy](https://github.com/ChimeraOS/steam-buddy/blob/master/README.md) for remotely uploading ROMs and installing games from Flathub, Epic Games Store, and GOG
+ - ChimeraOS includes [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) for remotely uploading ROMs and installing games from Flathub, Epic Games Store, and GOG
 
 ## How can I dual boot with other operating systems?
 ChimeraOS does not support dual booting with other operating systems on the same drive.
