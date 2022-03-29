@@ -42,15 +42,21 @@ You can technically dual boot with ChimeraOS on the same drive, but only with ot
 ChimeraOS also has a specific boot loader configuration for a clean boot experience. ChimeraOS is meant to be a similar experience to a game console operating system and can be thought of as firmware. Support for dual booting is incompatible with the goal of a streamlined, easy to use, gamepad operated couch gaming operating system.
 
 ## How can I install and use additional software?
-You can use [Steam Buddy](https://github.com/ChimeraOS/steam-buddy/blob/master/README.md) or access the terminal and install additional software manually using flatpak.
+You can use [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) or access the terminal and install additional software manually using flatpak.
 
 You must create a shortcut yaml file which will allow you to specify a banner image, tags, and a specific launch command. See [Steam Tweaks](https://github.com/ChimeraOS/steam-tweaks/blob/master/README.md) for details.
 
-Software installed through [Steam Buddy](https://github.com/ChimeraOS/steam-buddy/blob/master/README.md) will automatically appear in the Big Picture UI after a restart.
+Software installed through [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) will automatically appear in the Big Picture UI after a restart.
 
 Keep in mind that most desktop applications will be difficult if not impossible to use with the SteamOS compositor. Only games or other similar software will work.
 
-Adding shortcuts through the "Add Library Shortcut" from the Settings screen will not work if you have installed any games/shortcuts through [Steam Buddy](https://github.com/ChimeraOS/steam-buddy/blob/master/README.md) or have manually created a yaml shortcut file as these methods override any existing shortcuts.
+Adding shortcuts through the "Add Library Shortcut" from the Settings screen will not work if you have installed any games/shortcuts through [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) or have manually created a YAML shortcut file as these methods override any existing shortcuts.
+
+## Where are the installation files from games installed via the Chimera app?
+
+### Where to find GOG install files
+
+These files are located under `${HOME}/.local/share/chimera/content/gog`
 
 ## How can I set up and run VR games?
 You will need a compatible VR headset (HTC Vive or Valve Index).
