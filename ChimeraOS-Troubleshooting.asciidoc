@@ -72,6 +72,9 @@ rm ~/.local/share/Steam/config/config.vdf
 
 Restart Steam and log back in.
 
+
+You can also run `steam-runtime --reset` on the command line.
+
 == Emulators
 
 === My gamepad is not working in emulators
