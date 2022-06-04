@@ -140,6 +140,7 @@ See: https://github.com/ValveSoftware/Proton
 === Contributing
 
 There are three channels that are available with ChimeraOS images. Two of them are used for testing and development. Be aware that these are much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
+
 - stable, contains the most recent release revision available. Fully tested software.
 - testing, contains release candidate software. Partially tested software undergoing validation.
 - unstable, contains untested development software. This branch is only recommended for developers testing new features.
