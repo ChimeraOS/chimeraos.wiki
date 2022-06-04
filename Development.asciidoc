@@ -146,6 +146,7 @@ There are three channels that are available with ChimeraOS images. Two of them a
 - additionally, previous versions can be manually set. This is useful if a major bug or regression made it to stable release, or for testing upgrade paths. 
 
 If you still want to participate, you can switch to the `testing` channel like so:
+
 1. [access the terminal](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-terminal-from-chimeraos)
 2. run the command `sudo frzr-deploy ChimeraOS/chimeraos:testing` to switch to the `testing` channel and update the system (NOTE: there may not be an update if there is no testing version currently available)
 3. restart the system once the update is complete
