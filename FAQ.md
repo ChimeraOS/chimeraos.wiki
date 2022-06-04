@@ -1,4 +1,5 @@
 ## Why does ChimeraOS exist?
+
 I enjoy a console experience, but I do not accept the limitations of consoles.
 Why can't I play Nintendo games on PlayStation? Why do I need dozens of different consoles hooked up to my TV to play all the games I would like to play?
 
@@ -11,6 +12,7 @@ SteamOS would have been the answer, and it was for a time. But it looks like Val
 ChimeraOS doesn't replace a desktop OS. I continue to game on my desktop for games that are more comfortably played with a mouse and keyboard. But I am lazy and I don't want to maintain yet another computer. ChimeraOS lets you enjoy a streamlined and maintenance free console gaming experience in addition to any other setup you might have. I hope ChimeraOS helps you enjoy your couch gaming as much as it has for me.
 
 ## What distro is ChimeraOS based on?
+
 ChimeraOS is based on [Arch Linux](https://www.archlinux.org). However, this is only relevant to ChimeraOS developers and no Arch Linux knowledge is required to install or use ChimeraOS.
 
 The key difference between Arch Linux and ChimeraOS is that ChimeraOS has a unique install and update mechanism called [frzr](https://github.com/ChimeraOS/frzr) and does not make use of Arch Linux's native package manager pacman.
@@ -20,6 +22,7 @@ In fact, ChimeraOS does not deal with packages at all. Instead, the entire syste
 This allows safe, automatic, zero downtime updates that require no human interaction.
 
 ## How is ChimeraOS different than SteamOS?
+
  - installing ChimeraOS is much simpler and faster
  - the ChimeraOS release model makes it easy to maintain and thus much more sustainable, all while providing up to date drivers and software
  - ChimeraOS is updated roughly once a month, although there is no set release schedule
@@ -31,6 +34,7 @@ This allows safe, automatic, zero downtime updates that require no human interac
  - ChimeraOS includes [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) for remotely uploading ROMs and installing games from Flathub, Epic Games Store, and GOG
 
 ## How can I dual boot with other operating systems?
+
 ChimeraOS does not support dual booting with other operating systems on the same drive.
 
 If you install ChimeraOS on a separate drive, you can dual boot with other operating systems by using your BIOS to select a boot drive.
@@ -42,6 +46,7 @@ You can technically dual boot with ChimeraOS on the same drive, but only with ot
 ChimeraOS also has a specific boot loader configuration for a clean boot experience. ChimeraOS is meant to be a similar experience to a game console operating system and can be thought of as firmware. Support for dual booting is incompatible with the goal of a streamlined, easy to use, gamepad operated couch gaming operating system.
 
 ## How can I install and use additional software?
+
 You can use [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) or access the terminal and install additional software manually using flatpak.
 
 You must create a shortcut yaml file which will allow you to specify a banner image, tags, and a specific launch command. See [Steam Tweaks](https://github.com/ChimeraOS/steam-tweaks/blob/master/README.md) for details.
@@ -59,6 +64,7 @@ Adding shortcuts through the "Add Library Shortcut" from the Settings screen wil
 These files are located under `${HOME}/.local/share/chimera/content/gog`. The game will be inside a numerical ID that corresponds to the title seen at [GOGDB.org](https://gogdb.org), as well as in the Chimera app page for the installed game.
 
 ## How can I set up and run VR games?
+
 You will need a compatible VR headset (HTC Vive or Valve Index).
 
 For the initial setup you will also need:
@@ -91,11 +97,13 @@ Limitations:
 The end result is that currently, once you start a VR game, you have to physically turn off/restart or ssh into your computer and turn it off before you can go back to Big Picture and non-VR games.
 
 ## How can I access the terminal from ChimeraOS?
+
 Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer/gamer. To switch back to the UI, press ctrl-alt-f7.
 
 ## How do I connect via SSH?
 
 ### Windows/Mac/Linux
+
 To connect to ChimeraOS via SSH:
 
 1. Open up the terminal (Use Powershell on Windows) application on the host you want to use to connect. 
@@ -133,7 +141,57 @@ To connect to ChimeraOS via SSH:
 
 You should now be able to connect via JuiceSSH on Android.
 
+
+## I have more than one hard drive or solid state disk, how can I use that for steam games?
+
+Adding additional steam libraries can be done through some simple commands in a TTY. You can access a TTH either by pressing ```ctrl+alt+f2``` or by setting up SSH as specified above.
+
+### Supported media types.
+
+- sdX devices: Traditional SATA and USB portable drives.
+- mmcblkX devices: SD/microSD cards.
+- nmveXnY devices: NVME drives that plug into an M.2 slot on the motherboard or PCI-E slot.
+
+Additionally, only EXT4 filesystem partitions are currently supported.
+
+### Identify available drives.
+
+use ```lsblk``` to identify all drives on the system, their sizes, and mount points
+```
+[gamer@chimeraos media]$ lsblk
+NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+sda           8:0    1  57.8G  0 disk 
+├─sda1        8:1    1 707.1M  0 part 
+├─sda2        8:2    1   195M  0 part 
+└─sda3        8:3    1   300K  0 part 
+sdb           8:16   0   3.6T  0 disk 
+├─sdb1        8:17   0   242M  0 part 
+├─sdb2        8:18   0  22.1G  0 part 
+└─sdb3        8:19   0   3.6T  0 part 
+nvme0n1     259:0    0 953.9G  0 disk 
+├─nvme0n1p1 259:1    0   511M  0 part /boot
+└─nvme0n1p2 259:2    0 953.4G  0 part /var
+                                      /home
+                                      /frzr_root
+                                      /
+```
+In this case there is a 64GB USB Flash drive (sda) and a 4TB USB hard drive, each with three partitions, that are not mounted. There is also an NVME device that is used as the ChimeraOS install drive. Only sda or sdb are available for use as removable libraries.
+
+### Formating an entire drive.
+
+Once a device has been identified, run the following command: ```sudo /usr/lib/media-support/format-media.sh sda```
+This will format the entire sda drive as EXT4, mount it, and initialize it as a steam library.
+
+### Adding a single partition
+
+If you have an existing EXT partition you wish to add as a steam library, or a drive you initialized on another ChimeraOS install that you would like to move over, that is also possible. Using our previous example, partition sda3 has 3.6TB of free space we can use as a library without affecting the other partitions.
+```/usr/lib/media-support/init-media.sh sdb3```
+This is mount the partition and initialize it as a steam library
+- Note: If you wish to use an existing library the ```steamapps``` folder but be at the root level of the partition you wish to use.
+
+
 ## How can I help test ChimeraOS?
+
 If you want to help test, you can switch to the `testing` channel. Be aware that this is a much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
 
 If you still want to participate, you can switch to the `testing` channel like so:
