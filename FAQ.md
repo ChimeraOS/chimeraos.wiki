@@ -3,7 +3,7 @@
 
 ChimeraOS is a Linux-based PC operating system designed for a game console experience.
 
-It runs Steam Big Picture Mode, allowing you to play most of your Steam library, but also allows you to install and play many non-Steam games through the built-in Chimera web app. There is also the option of running the new [Steam Deck UI](). 
+It runs Steam Big Picture Mode, allowing you to play most of your Steam library, but also allows you to install and play many non-Steam games through the built-in Chimera web app. There is also the option of running the new [Steam Deck UI](#how-can-i-access-the-new-steam-deck-ui-or-the-desktop). 
 
 ## What distro is ChimeraOS based on?
 
@@ -260,3 +260,7 @@ To return to the original big picture mode run ```chimera-session bigpicture``` 
 ## How can I help test ChimeraOS?
 
 Please see our [contributing page]() for more details.
+
+## I'm having some trouble, how can I get help?
+
+See our [Troubleshooting Guide](https://github.com/ChimeraOS/chimeraos/wiki/ChimeraOS-Troubleshooting) or join our [Discord help channel]( https://discord.gg/e3Crvnew)
