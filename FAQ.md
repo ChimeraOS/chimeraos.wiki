@@ -144,7 +144,7 @@ You should now be able to connect via JuiceSSH on Android.
 
 ## I have more than one hard drive or solid state disk, how can I use that for steam games?
 
-Adding additional steam libraries can be done through some simple commands in a TTY. You can access a TTH either by pressing ```ctrl+alt+f2``` or by setting up SSH as specified above.
+Adding additional steam libraries can be done through some simple commands in a TTY. You can access a TTY either by pressing ```ctrl+alt+f2``` or by setting up SSH as specified above.
 
 ### Supported media types.
 
@@ -156,7 +156,7 @@ Additionally, only EXT4 filesystem partitions are currently supported.
 
 ### Identify available drives.
 
-use ```lsblk``` to identify all drives on the system, their sizes, and mount points
+use ```lsblk``` to identify all drives on the system, their sizes, and mount points.
 ```
 [gamer@chimeraos media]$ lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
@@ -175,9 +175,9 @@ nvme0n1     259:0    0 953.9G  0 disk
                                       /frzr_root
                                       /
 ```
-In this case there is a 64GB USB Flash drive (sda) and a 4TB USB hard drive, each with three partitions, that are not mounted. There is also an NVME device that is used as the ChimeraOS install drive. Only sda or sdb are available for use as removable libraries.
+In this case there is a 64GB USB Flash drive (sda) and a 4TB USB hard drive (sdb), each with three partitions, that are not mounted. There is also an NVME device (nvme0n1) that is used as the ChimeraOS install drive. Only sda or sdb are available for use as removable libraries.
 
-### Formating an entire drive.
+### Formatting an entire drive.
 
 Once a device has been identified, run the following command: ```sudo /usr/lib/media-support/format-media.sh sda```
 This will format the entire sda drive as EXT4, mount it, and initialize it as a steam library.
@@ -186,7 +186,7 @@ This will format the entire sda drive as EXT4, mount it, and initialize it as a 
 
 If you have an existing EXT partition you wish to add as a steam library, or a drive you initialized on another ChimeraOS install that you would like to move over, that is also possible. Using our previous example, partition sda3 has 3.6TB of free space we can use as a library without affecting the other partitions.
 ```/usr/lib/media-support/init-media.sh sdb3```
-This is mount the partition and initialize it as a steam library
+This will mount the partition and initialize it as a steam library
 - Note: If you wish to use an existing library the ```steamapps``` folder but be at the root level of the partition you wish to use.
 
 
