@@ -1,15 +1,9 @@
-## Why does ChimeraOS exist?
 
-I enjoy a console experience, but I do not accept the limitations of consoles.
-Why can't I play Nintendo games on PlayStation? Why do I need dozens of different consoles hooked up to my TV to play all the games I would like to play?
+## What is ChimeraOS?
 
-I don't accept that I can't have a streamlined gaming experience just because of arbitrary business reasons. This doesn't mean I support piracy, in fact I am vehemently against it. I love retro gaming and I own a copy of every retro game I play on ChimeraOS, I just keep the physical copies stored safely away. I strongly encourage everyone to set the same example and only play games that you actually own.
+ChimeraOS is a Linux-based PC operating system designed for a game console experience.
 
-I have also heavily invested in Steam. I love gaming on my desktop computer, but sometimes I also want to relax on the couch. Some games are better played with a gamepad on the TV. Why should I have to invest in an entirely different ecosystem to play games on the TV? The ecosystem I am most heavily invested in and that I trust most is Steam. Valve has been historically very good about being open and driving gaming forward with new technology. I trust their leadership and vision which more often than not has overlapped with my own.
-
-SteamOS would have been the answer, and it was for a time. But it looks like Valve wasn't ready to commit to it yet and it became outdated. Using newer versions of emulators became impossible and even Steam game compatibility faltered due to outdated drivers. Even when SteamOS comes back, and I don't doubt it will, ChimeraOS has features that SteamOS will likely never be able to replicate, again, due to limitations which are not technological, but political.
-
-ChimeraOS doesn't replace a desktop OS. I continue to game on my desktop for games that are more comfortably played with a mouse and keyboard. But I am lazy and I don't want to maintain yet another computer. ChimeraOS lets you enjoy a streamlined and maintenance free console gaming experience in addition to any other setup you might have. I hope ChimeraOS helps you enjoy your couch gaming as much as it has for me.
+It runs Steam Big Picture Mode, allowing you to play most of your Steam library, but also allows you to install and play many non-Steam games through the built-in Chimera web app. There is also the option of running the new [Steam Deck UI](). 
 
 ## What distro is ChimeraOS based on?
 
@@ -32,6 +26,14 @@ This allows safe, automatic, zero downtime updates that require no human interac
  - the ChimeraOS system files are read-only due to the nature of the update mechanism
  - ChimeraOS purposefully does not include a desktop because the goal is to replicate a console experience as well as to keep the system size down
  - ChimeraOS includes [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) for remotely uploading ROMs and installing games from Flathub, Epic Games Store, and GOG
+
+## Is ChimeraOS for me?
+
+The main goal of ChimeraOS is to provide an out of the box console gaming experience that is usable by anyone, even those with no Linux experience.
+
+ChimeraOS is for you if:
+- you want a zero maintenance console gaming experience on PC hardware
+- you are willing to sacrifice some game compatibility and customizability
 
 ## How can I dual boot with other operating systems?
 
@@ -56,6 +58,10 @@ Software installed through [Chimera](https://github.com/ChimeraOS/chimera/blob/m
 Keep in mind that most desktop applications will be difficult if not impossible to use with the SteamOS compositor. Only games or other similar software will work.
 
 Adding shortcuts through the "Add Library Shortcut" from the Settings screen will not work if you have installed any games/shortcuts through [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) or have manually created a YAML shortcut file as these methods override any existing shortcuts.
+
+## How can I access the Chimera app?
+
+The Chimera app can be accessed from a web browser on another device by navigating to chimeraos.local or the IP address of your ChimeraOS machine. You can obtain the IP address of your ChimeraOS machine by navigating to Settings->Network in the Steam Big Picture interface. 
 
 ## Where are the installation files from games installed via the Chimera app?
 
@@ -95,6 +101,54 @@ Limitations:
  - SteamVR seems to randomly change the audio output on startup to use the VR headset and sometimes the output remains on the TV/monitor; the only current workaround is to ssh into your ChimeraOS machine and use the included ponymix or pulsemixer command-line tools to change audio output to your desired device
 
 The end result is that currently, once you start a VR game, you have to physically turn off/restart or ssh into your computer and turn it off before you can go back to Big Picture and non-VR games.
+
+## What emulated console platforms does the Chimera app support?
+
+    32X *
+    3DO *
+    Arcade
+    Atari 2600
+    Dreamcast
+    Game Boy
+    Game Boy Advance
+    Game Boy Color
+    GameCube
+    Game Gear
+    Genesis/Mega Drive
+    Jaguar
+    Master System
+    Neo Geo *
+    Nintendo
+    Nintendo 64
+    PlayStation *
+    PlayStation 2
+    PlayStation Portable
+    Saturn *
+    Sega/Mega CD *
+    Super Nintendo
+    TurboGrafx-16/PC Engine
+
+* requires BIOS file to function
+
+## What third party stores does the Chimera app support?
+
+- Epic Games Store
+- Flathub
+- GOG
+
+## Why doesn't ChimeraOS/Chimera support Origin/Battle.net/Ubisoft Connect?
+
+These stores are not compatible with a game console experience and are thus not supported and likely never will be.
+
+Only stores that allow running and installing games without having to use desktop client software can be used with ChimeraOS/Chimera. 
+
+## How do I install non-Steam games?
+
+Non-Steam games can be installed from the Library page of the Chimera app.
+
+## Why don't games added through the Chimera app show up in Steam?
+
+Steam must be restarted to pick up the new games. You can do that through the Actions page in the Chimera app or by restarting the computer. 
 
 ## How can I access the terminal from ChimeraOS?
 
@@ -189,14 +243,20 @@ If you have an existing EXT partition you wish to add as a steam library, or a d
 This will mount the partition and initialize it as a steam library
 - Note: If you wish to use an existing library the ```steamapps``` folder but be at the root level of the partition you wish to use.
 
+## Why is the Steam Deck UI not default in ChimeraOS?
+
+ChimeraOS has support for a broad range of devices and manufacturers. To ensure continued stability, we only release new features when we are able to support them across as many devices as possible. While it can technically launch with the old SteamOS Compositor, the new Steam Deck UI is only fully supported with the gamescope compositor. Currently only AMD hardware is able to fully leverage gamescope without limitations. Intel has some support, but it is on a case by case basis. Nvidia is missing some required features in their Linux driver to enable the use of gamescope at all. Additionally, gamescope and the Steam Deck UI are still undergoing frequent development changes that can and have broken functionality for some devices. Only once all major hardware vendors are able to support gamescope and development is stable will ChimeraOS be able to support setting the Steam Deck UI as default.
+
+## How can I access the new Steam Deck UI or the desktop?
+
+ChimeraOS comes with a session switching script that allows for simple transitions to the different interfaces. Switching interfaces will persist until you run the chimera-session script again. 
+
+To access the new Steam Deck UI it is recommended that you have an AMD GPU or APU. Intel has some limitations and only works on some hardware, while Nvidia is not currently supported at all. Run ```chimera-session gamepadui``` from a terminal to switch. 
+
+ChimeraOS is meant to replicate a game console experience and therefore does not have a full traditional desktop included. However, there is a limited esktop session included that enables some simple tasks. Run ```chimera-session desktop``` from a terminal.
+
+To return to the original big picture mode run ```chimera-session bigpicture``` from a terminal.
 
 ## How can I help test ChimeraOS?
 
-If you want to help test, you can switch to the `testing` channel. Be aware that this is a much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
-
-If you still want to participate, you can switch to the `testing` channel like so:
-1. [access the terminal](#how-can-i-access-the-terminal)
-2. run the command `sudo frzr-deploy ChimeraOS/chimeraos:testing` to switch to the `testing` channel and update the system (NOTE: there may not be an update if there is no testing version currently available)
-3. restart the system once the update is complete
-
-To go back to the stable channel, run: `sudo frzr-deploy ChimeraOS/chimeraos:stable`.
+Please see our [contributing page]() for more details.
