@@ -259,7 +259,7 @@ To return to the original big picture mode run ```chimera-session bigpicture``` 
 
 ## How can I help test ChimeraOS?
 
-Please see our [contributing page]() for more details.
+Please see our [contributing page](https://github.com/ChimeraOS/chimeraos/wiki/Development#contributing) for more details.
 
 ## I'm having some trouble, how can I get help?
 
