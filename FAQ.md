@@ -83,7 +83,7 @@ These files are located under `${HOME}/.local/share/chimera/content/gog`. The ga
     Super Nintendo
     TurboGrafx-16/PC Engine
 
-* requires BIOS file to function
+    * requires BIOS file to function
 
 ## What third party stores does the Chimera app support?
 
