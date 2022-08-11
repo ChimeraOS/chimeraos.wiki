@@ -15,18 +15,6 @@ In fact, ChimeraOS does not deal with packages at all. Instead, the entire syste
 
 This allows safe, automatic, zero downtime updates that require no human interaction.
 
-## How is ChimeraOS different than SteamOS?
-
- - installing ChimeraOS is much simpler and faster
- - the ChimeraOS release model makes it easy to maintain and thus much more sustainable, all while providing up to date drivers and software
- - ChimeraOS is updated roughly once a month, although there is no set release schedule
- - ChimeraOS uses [steamos-compositor-plus](https://github.com/ChimeraOS/steamos-compositor-plus), an enhanced version of [steamos-compositor](https://github.com/ValveSoftware/steamos-compositor) with expanded game compatibility, compatibility with flatpak apps, and out of the box 4k resolution support
- - ChimeraOS includes [steam-tweaks](https://github.com/ChimeraOS/steam-tweaks) for improved out of the box compatibility with native and Proton based games and bulk Steam shortcut management
- - ChimeraOS leverages [frzr](https://github.com/ChimeraOS/frzr) for safe, automatic, zero downtime updates
- - the ChimeraOS system files are read-only due to the nature of the update mechanism
- - ChimeraOS purposefully does not include a desktop because the goal is to replicate a console experience as well as to keep the system size down
- - ChimeraOS includes [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) for remotely uploading ROMs and installing games from Flathub, Epic Games Store, and GOG
-
 ## Is ChimeraOS for me?
 
 The main goal of ChimeraOS is to provide an out of the box console gaming experience that is usable by anyone, even those with no Linux experience.
@@ -68,39 +56,6 @@ The Chimera app can be accessed from a web browser on another device by navigati
 ### Where to find GOG install files
 
 These files are located under `${HOME}/.local/share/chimera/content/gog`. The game will be inside a numerical ID that corresponds to the title seen at [GOGDB.org](https://gogdb.org), as well as in the Chimera app page for the installed game.
-
-## How can I set up and run VR games?
-
-You will need a compatible VR headset (HTC Vive or Valve Index).
-
-For the initial setup you will also need:
- - a mouse and keyboard
- - a second device with a browser (computer or phone)
-
-Setup instructions:
-1. start ChimeraOS
-2. connect a mouse and keyboard
-3. navigate to the Steam store
-4. search for and install "SteamVR"
-5. select the SteamVR tool and in the menus under "Manage Tool" choose "Select Beta...", select "SteamVR Beta Update" and click "OK" without entering a passcode
-6. log into Steam Buddy from a browser on another device (the address is `ChimeraOS.local` or the IP address of your ChimeraOS machine)
-7. in Steam Buddy, tap/click on the cog icon and select "Toggle Compositor"
-8. plug in your headset and turn on your lighthouses but DO NOT turn on your controllers yet
-9. launch SteamVR
-10. click "Yes" on the prompt that pops up
-11. follow the instructions to setup VR
-12. once setup is complete select "Quit" from the SteamVR menu
-13. exiting from SteamVR may not work correctly, so tap/click on the cog icon in Steam Buddy and select "Restart Steam" to restart Steam and force exit SteamVR; sometimes not even this is enough to kill VR and you may have to restart the system
-14. download and start a VR game
-
-Limitations:
- - starting SteamVR manually looks ugly and does not work well with the SteamOS compositor, I recommend starting a VR game directly from Big Picture mode, then switching games within the VR menu
- - turning on your controllers will automatically start SteamVR; I recommend turning on the controllers only AFTER you have first launched a VR game
- - once you start a VR game, SteamVR starts in the background and blocks the Big Picture UI
- - exiting SteamVR from the SteamVR menu doesn't work (this appears to be a bug in SteamVR)
- - SteamVR seems to randomly change the audio output on startup to use the VR headset and sometimes the output remains on the TV/monitor; the only current workaround is to ssh into your ChimeraOS machine and use the included ponymix or pulsemixer command-line tools to change audio output to your desired device
-
-The end result is that currently, once you start a VR game, you have to physically turn off/restart or ssh into your computer and turn it off before you can go back to Big Picture and non-VR games.
 
 ## What emulated console platforms does the Chimera app support?
 
