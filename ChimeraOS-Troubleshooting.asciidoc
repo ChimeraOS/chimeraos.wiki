@@ -1,10 +1,10 @@
 = ChimeraOS Troubleshooting
-:homepage: https://gamer-os.github.io/
+:homepage: https://chimeraos.org
 :imagesdir: assets/images
 :toc: left
 
 
-:steam-buddy-github: https://github.com/gamer-os/steam-buddy
+:chimera-github: https://github.com/chimeraos/chimera
 :retroarch-autoconfig-github: https://github.com/libretro/retroarch-joypad-autoconfig
 :retroarch-autoconfig-pr-instructions: https://github.com/libretro/retroarch-joypad-autoconfig#uploading-your-own-autoconfig-file
 :retroarch-autoconfig-website: https://www.retroarch.com/index.php?page=joypad-autoconfig
@@ -36,13 +36,13 @@ To get access to a bash shell, there are two options :
 
 ==== [[ssh]] Option 1 (Recommended)
 
-Using https://github.com/gamer-os/steam-buddy[Steam Buddy], you can configure
+Using the https://github.com/chimeraos/chimera[Chimera web app], you can configure
 SSH access from another computer :
 
 . On your computer, {ssh-generate-key}[generate a public SSH key] and copy the
 whole file content to the clipboard
-. In Steam Buddy's web interface, click the top-right cog wheel icon, then
-_Settings_
+. In the web interface, click the top-right cog wheel icon, then
+_System_
 . Under the _SSH_ section, paste your clipboard's content in the _Add public key_
 field, then hit _Save_.
 
@@ -122,13 +122,13 @@ If it works properly, {retroarch-autoconfig-pr-instructions}[submit a pull reque
 to contribute your file so that other ChimeraOS or Retroarch users who have the same
 controller can benefit from it.
 
-== Steam Buddy
+== Chimera app
 
-=== [[mdns]] I can't access Steam Buddy through `chimeraos.local`
+=== [[mdns]] I can't access the Chimera web app through `chimeraos.local`
 
 ==== Issue
 
-When trying to open the Steam Buddy interface in a Web browser using the `http://chimeraos.local` URL, it fails to load.
+When trying to open the Chimera web interface in a Web browser using the `http://chimeraos.local` URL, it fails to load.
 
 ==== Possible causes
 
