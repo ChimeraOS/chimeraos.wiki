@@ -1,1 +1,1 @@
-Welcome to the gamer-os wiki!
+Welcome to the ChimeraOS wiki!
