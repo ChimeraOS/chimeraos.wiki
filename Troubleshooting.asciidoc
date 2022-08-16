@@ -30,7 +30,7 @@ ${HOME}/.steam-stdout.log
 
 == ChimeraOS system maintenance
 
-=== [shell] How can I access a shell?
+=== [[shell]] How can I access a shell?
 
 To get access to a bash shell, there are two options :
 
