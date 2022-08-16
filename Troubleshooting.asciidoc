@@ -1,4 +1,4 @@
-= ChimeraOS Troubleshooting
+= Troubleshooting
 :homepage: https://chimeraos.org
 :imagesdir: assets/images
 :toc: left
