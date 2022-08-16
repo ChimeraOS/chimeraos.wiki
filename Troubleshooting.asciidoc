@@ -30,7 +30,7 @@ ${HOME}/.steam-stdout.log
 
 == ChimeraOS system maintenance
 
-=== How can I access a shell ?
+=== [[shell]] How can I access a shell?
 
 To get access to a bash shell, there are two options :
 
@@ -50,7 +50,6 @@ You can now access your ChimeraOS box from this computer using SSH with the
 following default credentials :
 
 * Command : `$ ssh gamer@chimeraos.local`
-* Password : `gamer`
 
 WARNING: If you can't access your ChimeraOS box through `chimeraos.local`, see <<mdns>>
 
@@ -60,20 +59,26 @@ If you can't use another computer to SSH into your ChimeraOS box, the other opti
 is to plug a keyboard, and hit `CTRL+ALT+F2` to switch from the GUI to a TTY
 terminal. When you're finished, to switch back to the GUI, hit `CTRL+ALT+F7`.
 
+The default username/password is `gamer`/`gamer`.
+
+
 === After Steam logs me in, I get a blank blue screen
 
-In the past, this seemed to happen to people messing with multiple screens. But then there were a few people who reported the issue that were only using a single screen. To resolve this, you'll need to reset your VDF and log back into Steam by removing it over SSH or a TTY session:
+First, try waiting at least a few minutes. This can be the result of Steam waiting for an internet connection and may resolve itself after a short time.
 
-WARNING: This will clear your login credentials and general configs, so you will need to adjust your preferences again after doing this.
+If you are still unable to see the Steam UI, access a shell (<<shell>>) and run the following command:
+```
+steam-runtime --reset
+```
 
+If that still doesn't work, try this command:
 ```
 rm ~/.local/share/Steam/config/config.vdf
 ```
 
-Restart Steam and log back in.
+WARNING: This will clear your login credentials and general configs, so you will need to adjust your preferences again after doing this.
 
 
-You can also run `steam-runtime --reset` on the command line.
 
 == Emulators
 
