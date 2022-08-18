@@ -47,6 +47,12 @@ Keep in mind that most desktop applications will be difficult if not impossible 
 
 Adding shortcuts through the "Add Library Shortcut" from the Settings screen will not work if you have installed any games/shortcuts through [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) or have manually created a YAML shortcut file as these methods override any existing shortcuts.
 
+## What is the Chimera app?
+
+The Chimera web app allows you to install and manage non-Steam games, including your ROM collection and games from third party stores.
+
+It also functions as a handy remote control for your ChimeraOS box when used from your phone.
+
 ## How can I access the Chimera app?
 
 The Chimera app can be accessed from a web browser on another device by navigating to chimeraos.local or the IP address of your ChimeraOS machine. You can obtain the IP address of your ChimeraOS machine by navigating to Settings->Network in the Steam Big Picture interface. 
