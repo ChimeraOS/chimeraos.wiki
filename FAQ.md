@@ -111,6 +111,10 @@ Non-Steam games can be installed from the Library page of the Chimera app.
 
 Steam must be restarted to pick up the new games. You can do that through the Actions page in the Chimera app or by restarting the computer. 
 
+## How can I update my ChimeraOS system?
+
+System updates are automatically downloaded in the background. A system notification will appear when an update has completed downloading. You can restart your system at any time to apply the update.
+
 ## How can I access the terminal from ChimeraOS?
 
 Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer/gamer. To switch back to the UI, press ctrl-alt-f7.
