@@ -55,7 +55,7 @@ It also functions as a handy remote control for your ChimeraOS box when used fro
 
 ## How can I access the Chimera app?
 
-The Chimera app can be accessed from a web browser on another device by navigating to chimeraos.local or the IP address of your ChimeraOS machine. You can obtain the IP address of your ChimeraOS machine by navigating to Settings->Network in the Steam Big Picture interface. 
+The Chimera app can be accessed from a web browser on another device by navigating to http://chimeraos.local or the IP address of your ChimeraOS machine. You can obtain the IP address of your ChimeraOS machine by navigating to Settings -> Network in the Steam Big Picture interface. 
 
 ## Where are the installation files from games installed via the Chimera app?
 
