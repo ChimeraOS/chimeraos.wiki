@@ -1,3 +1,19 @@
+# ChimeraOS 35 (Upcoming)
+
+### Changelog
+* Added Gnome desktop
+* Worked around Steam disabling bluetooth by automatically enabling bluetooth in Steam's config file
+* Fixed a bug in the Chimera app where the progress display for game installation/uninstallation could become stuck
+* Aya Neo Air support
+   * Fixed screen orientation in Big Picture Mode
+* OneXPlayer Mini support
+  * Fixed screen orientation in Gamepad/Deck UI
+* Switch to pipewire for audio
+* Improved wifi performance for some devices
+* Removed many previously installed packages to free up space, including many emulators that were included as a convenience but were never officially supported - installing additional software can be done via the Chimera app or via the Gnome Software application from the desktop
+* Fixed setting hostname and timezone via Gamepad/Deck UI
+
+
 # ChimeraOS 34 (2022-08-09)
 
 ### Key components
