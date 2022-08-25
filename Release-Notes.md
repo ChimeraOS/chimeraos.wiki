@@ -4,8 +4,9 @@
 * Worked around Steam disabling bluetooth by automatically enabling bluetooth in Steam's config file
 * Fixed a bug in the Chimera app where the progress display for game installation/uninstallation could become stuck
 * Aya Neo Air support
-   * Fixed screen orientation in Big Picture Mode
-* OneXPlayer Mini support
+  * Fixed screen orientation in Big Picture Mode
+  * Fixed screen orientation in Gamepad/Deck UI
+* OneXPlayer Mini AMD support
   * Fixed screen orientation in Gamepad/Deck UI
 * Switched to pipewire for audio
 * Improved wifi performance for some devices
