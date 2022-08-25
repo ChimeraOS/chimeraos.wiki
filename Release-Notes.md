@@ -7,7 +7,7 @@
    * Fixed screen orientation in Big Picture Mode
 * OneXPlayer Mini support
   * Fixed screen orientation in Gamepad/Deck UI
-* Switch to pipewire for audio
+* Switched to pipewire for audio
 * Improved wifi performance for some devices
 * Removed many previously installed packages to free up space, including many emulators that were included as a convenience but were never officially supported - installing additional software can be done via the Chimera app or via the Gnome Software application from the desktop
 * Fixed setting hostname and timezone via Gamepad/Deck UI
