@@ -1,5 +1,4 @@
-# ChimeraOS 34
-2022-08-09
+# ChimeraOS 34 (2022-08-09)
 
 Key components:
 * linux 5.18.14
