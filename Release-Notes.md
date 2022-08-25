@@ -1,6 +1,6 @@
 # ChimeraOS 34 (2022-08-09)
 
-Key components:
+### Key components
 * linux 5.18.14
 * mesa 22.1.4
 * nvidia 515.57
@@ -8,7 +8,7 @@ Key components:
 * steamos-compositor-plus 1.10.1
 * RetroArch 1.10.3
 
-Changelog:
+### Changelog
 * re-enabled Proton for all non-Linux titles
 * fixed games not launching when pre-configured to run with Proton
 * fixed bluetooth service failing to start due to a missing directory
@@ -22,7 +22,7 @@ Changelog:
 * added ChimeraOS Verified and Playable games to collections in gamepad UI
 * implemented an initial Chimera app UI for formatting external drives
 
-Notes:
+### Notes
 * there are still reports of some bluetooth issues
 * the Big Picture Mode session is now using the Steam Deck client, this means that
     * switching between gamepad/deck UI and BPM will be smoother and not require Steam client updates
