@@ -27,7 +27,7 @@
 * implemented collections for non-Steam shortcuts in gamepad UI
 * added ChimeraOS Verified and Playable games to collections in gamepad UI
 * implemented an initial Chimera app UI for formatting external drives
-* the Big Picture Mode session is now using the Steam Deck client, this means that
+* the Big Picture Mode session is now using the Steam Deck client, which means that
     * switching between gamepad/deck UI and BPM will be smoother and not require Steam client updates
     * problems relating to launching Proton and non-Steam games are fixed
     * games will use their Steam Deck specific code paths if they have one; in some cases this fixes games, in others it breaks them
