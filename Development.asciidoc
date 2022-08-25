@@ -138,9 +138,13 @@ See: https://github.com/ValveSoftware/Proton
 === Building an image
 
 Clone chimeraos repo: https://github.com/ChimeraOS/chimeraos
+
 Build a docker image to build chimeraos image
+
 `$ docker build --no-cache -t image-builder:latest .`
+
 Build the image:
+
 `$ docker run --rm -v $(pwd):/workdir -v $(pwd)/output:/output --privileged=true image-builder:latest local_version`
 
 === Contributing
