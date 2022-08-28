@@ -15,6 +15,8 @@
 * Fixed steam-removable-media appearing to fail when exiting.
 * steam-removable-media will now automatically detect steam libraries on internal and external memory devices.
 * Improved WiFi download speeds and connectivity for some WiFi modules.
+* Added system update notification support for Gamepad/Deck UI
+* Added CPU microcode to kernel parameters
 
 
 # ChimeraOS 34 (2022-08-09)
