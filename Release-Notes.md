@@ -3,19 +3,20 @@
 * Added Gnome desktop
 * Worked around Steam disabling bluetooth by automatically enabling bluetooth in Steam's config file
 * Fixed a bug in the Chimera app where the progress display for game installation/uninstallation could become stuck
+* Worked around non-ascii characters in Steam collection names causing failure to apply custom banner images
+* Fixed Epic Games Store login
 * Aya Neo Air support
   * Fixed screen orientation in Big Picture Mode
   * Fixed screen orientation in Gamepad/Deck UI
 * OneXPlayer Mini AMD support
   * Fixed screen orientation in Gamepad/Deck UI
-* Switched to pipewire for audio
-* Improved wifi performance for some devices
+* Switched to PipeWire for audio
+* Improved download speeds and connectivity for some WiFi modules
 * Removed many previously installed packages to free up space, including many emulators that were included as a convenience but were never officially supported - installing additional software can be done via the Chimera app or via the Gnome Software application from the desktop
 * Fixed setting hostname and timezone via Gamepad/Deck UI
-* Fixed steam-removable-media appearing to fail when exiting.
-* steam-removable-media will now automatically detect steam libraries on internal and external memory devices.
-* Improved WiFi download speeds and connectivity for some WiFi modules.
-* Added system update notification support for Gamepad/Deck UI
+* Fixed steam-removable-media appearing to fail when exiting
+* steam-removable-media will now automatically detect steam libraries on internal and external memory devices
+* Added basic system update notification support for Gamepad/Deck UI - further improvements to come
 * Added CPU microcode to kernel parameters
 
 
