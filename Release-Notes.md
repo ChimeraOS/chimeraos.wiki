@@ -14,8 +14,8 @@
 * Improved download speeds and connectivity for some WiFi modules
 * Removed many previously installed packages to free up space, including many emulators that were included as a convenience but were never officially supported - installing additional software can be done via the Chimera app or via the Gnome Software application from the desktop
 * Fixed setting hostname and timezone via Gamepad/Deck UI
-* Fixed steam-removable-media appearing to fail when exiting
-* steam-removable-media will now automatically detect steam libraries on internal and external memory devices
+* Fixed spurious removable media related error messages
+* Automatically detect Steam libraries on internal and external memory devices
 * Added basic system update notification support for Gamepad/Deck UI - further improvements to come
 * Added CPU microcode to kernel parameters
 
