@@ -17,7 +17,7 @@
 * Fixed spurious removable media related error messages
 * Automatically detect Steam libraries on internal and external memory devices
 * Added basic system update notification support for Gamepad/Deck UI - further improvements to come
-* Added CPU microcode to kernel parameters
+* Added CPU microcode to boot parameters
 
 
 # ChimeraOS 34 (2022-08-09)
