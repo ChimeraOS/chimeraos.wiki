@@ -66,6 +66,8 @@ The default username/password is `gamer`/`gamer`.
 
 First, try waiting at least a few minutes. This can be the result of Steam waiting for an internet connection and may resolve itself after a short time.
 
+Connect your controller and try pressing some buttons. The 'B' button can bring you back to the home screen sometimes.
+
 If you are still unable to see the Steam UI, access a shell (<<shell>>) and run the following command:
 ```
 steam-runtime --reset
