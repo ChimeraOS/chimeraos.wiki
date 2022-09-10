@@ -140,9 +140,7 @@ To connect to ChimeraOS via SSH:
    ssh gamer@chimeraos.local
    ```
 
-### Android
-
-#### JuiceSSH
+**Android with JuiceSSH**
 
 1. Create an identity with the following:
     1. Nickname: gamer
