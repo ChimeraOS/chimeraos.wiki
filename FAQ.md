@@ -59,7 +59,7 @@ The Chimera app can be accessed from a web browser on another device by navigati
 
 ## Where are the installation files from games installed via the Chimera app?
 
-### Where to find GOG install files
+**Where to find GOG install files**
 
 These files are located under `${HOME}/.local/share/chimera/content/gog`. The game will be inside a numerical ID that corresponds to the title seen at [GOGDB.org](https://gogdb.org), as well as in the Chimera app page for the installed game.
 
