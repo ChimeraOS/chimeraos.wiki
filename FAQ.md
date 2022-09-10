@@ -121,7 +121,7 @@ Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer
 
 ## How do I connect via SSH?
 
-### Windows/Mac/Linux
+**Windows/Mac/Linux**
 
 To connect to ChimeraOS via SSH:
 
