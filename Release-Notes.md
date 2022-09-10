@@ -1,6 +1,6 @@
 # ChimeraOS 35 (Upcoming)
 
-* Added Gnome desktop
+* Added Gnome desktop accessible via Gamepad/Deck UI or from the command line with `chimera-session desktop`, not currently accessible from Big Picture Mode
 * Worked around Steam disabling bluetooth by automatically enabling bluetooth in Steam's config file
 * Fixed a bug in the Chimera app where the progress display for game installation/uninstallation could become stuck
 * Worked around non-ascii characters in Steam collection names causing failure to apply custom banner images
