@@ -216,7 +216,7 @@ ChimeraOS comes with a session switching script that allows for simple transitio
 
 To access the new Steam Deck UI it is recommended that you have an AMD GPU or APU. Intel has some limitations and only works on some hardware, while Nvidia is not currently supported at all. Run ```chimera-session gamepadui``` from a terminal to switch. 
 
-ChimeraOS is meant to replicate a game console experience and therefore does not have a full traditional desktop included. However, there is a limited esktop session included that enables some simple tasks. Run ```chimera-session desktop``` from a terminal.
+ChimeraOS is meant to replicate a game console experience and therefore does not have a full traditional desktop included. However, there is a limited desktop session included that enables some simple tasks. Run ```chimera-session desktop``` from a terminal.
 
 To return to the original big picture mode run ```chimera-session bigpicture``` from a terminal.
 
