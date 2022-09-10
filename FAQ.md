@@ -39,7 +39,7 @@ ChimeraOS also has a specific boot loader configuration for a clean boot experie
 
 The installation media is not outdated, it simply follows a different release cycle than the operating system itself.
 
-ChimeraOS works very differently compared to traditional operating systems. It is distributed as a single self contained file which is extracted to the disk during install. This process doesn't change from release to release and thus there is no need to update the installation media.
+ChimeraOS works very differently compared to traditional operating systems. The installer downloads and installs the latest system image file through a simple process that doesn't change from release to release. Therefore there is usually no need to update the installation media.
 
 The installation media is occasionally updated with new hardware support, bug fixes, or other minor changes. These releases don't necessarily coincide with releases of the operating system.
 
