@@ -35,6 +35,14 @@ You can technically dual boot with ChimeraOS on the same drive, but only with ot
 
 ChimeraOS also has a specific boot loader configuration for a clean boot experience. ChimeraOS is meant to be a similar experience to a game console operating system and can be thought of as firmware. Support for dual booting is incompatible with the goal of a streamlined, easy to use, gamepad operated couch gaming operating system.
 
+## Why is the installation media outdated?
+
+The installation media is not outdated, it simply follows a different release cycle than the operating system itself.
+
+ChimeraOS works very differently compared to traditional operating systems. It is distributed as a single self contained file which is extracted to the disk during install. This process doesn't change from release to release and thus there is no need to update the installation media.
+
+The installation media is occasionally updated with new hardware support, bug fixes, or other minor changes. These releases don't necessarily coincide with releases of the operating system.
+
 ## How can I install and use additional software?
 
 You can use [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) or access the terminal and install additional software manually using flatpak.
