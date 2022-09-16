@@ -10,6 +10,7 @@
   * Fixed screen orientation in Gamepad/Deck UI
 * OneXPlayer Mini AMD support
   * Fixed screen orientation in Gamepad/Deck UI
+  * Added screen frequency change support
 * Improved download speeds and connectivity for some WiFi modules
 * Removed many previously installed packages to free up space, including many emulators that were included as a convenience but were never officially supported
   * NOTE: Installing additional software can be done via the Chimera app or via the Gnome Software application from the desktop
