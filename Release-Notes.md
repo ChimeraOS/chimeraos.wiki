@@ -4,7 +4,7 @@
 * Worked around Steam disabling bluetooth by automatically enabling bluetooth in Steam's config file
 * Fixed a bug in the Chimera app where the progress display for game installation/uninstallation could become stuck
 * Worked around non-ascii characters in Steam collection names causing failure to apply custom banner images
-* Fixed Epic Games Store login
+* Fixed Epic Games Store login and game installation
 * Aya Neo Air support
   * Fixed screen orientation in Big Picture Mode
   * Fixed screen orientation in Gamepad/Deck UI
