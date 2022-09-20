@@ -1,4 +1,4 @@
-# ChimeraOS 35 (Upcoming)
+# ChimeraOS 35 (2022-09-20)
 
 * Added Gnome desktop accessible via Gamepad/Deck UI or from the command line with `chimera-session desktop`, not currently accessible from Big Picture Mode
 * Worked around Steam disabling bluetooth by automatically enabling bluetooth in Steam's config file
