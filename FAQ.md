@@ -51,7 +51,7 @@ You must create a shortcut yaml file which will allow you to specify a banner im
 
 Software installed through [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) will automatically appear in the Big Picture UI after a restart.
 
-Keep in mind that most desktop applications will be difficult if not impossible to use with the SteamOS compositor. Only games or other similar software will work.
+Keep in mind that most desktop applications will be difficult if not impossible to use in Big Picture Mode. Only games or other similar software will work. Desktop applications work better in the Steam Deck UI and the desktop mode.
 
 Adding shortcuts through the "Add Library Shortcut" from the Settings screen will not work if you have installed any games/shortcuts through [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) or have manually created a YAML shortcut file as these methods override any existing shortcuts.
 
