@@ -1,3 +1,8 @@
+# ChimeraOS 36 (Upcoming)
+* Added Wii as a supported platform (only works with a real Wiimote)
+* Added ability to set additional artwork on emulated games for Gamepad/Deck UI
+* Fixed missing Text Editor shortcut in desktop
+
 # ChimeraOS 35 (2022-09-20)
 
 * Added Gnome desktop accessible via Gamepad/Deck UI or from the command line with `chimera-session desktop`, not currently accessible from Big Picture Mode
