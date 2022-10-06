@@ -1,7 +1,6 @@
 # Download & Installation
 
-See this page for download and installation instructions:
-https://chimeraos.org/download
+See [our download page](https://chimeraos.org/download) to see the system requirements, installation instructions, and to download the installation media.
 
 
 # First boot
