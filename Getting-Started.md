@@ -29,7 +29,7 @@ ChimeraOS supports installing games and apps from Epic Games Store, GOG, Flathub
 
 This is done through a web app that allows you to connect to your ChimeraOS computer remotely.
 
-[You can connect](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) to the Chimera web app via any browser on a phone or another computer.
+You can [connect to the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) via any browser on a phone or another computer.
 
 Navigate to 'Library' and select the platform for which you want to install games. Epic Games Store and GOG require you to login to the respective stores. Follow the instructions presented on screen to do so.
 
