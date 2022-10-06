@@ -20,7 +20,7 @@ Gamepad UI is currently very buggy on Nvidia and Intel GPUs and is not recommend
 
 # Steam games
 
-You can install any Steam game, but not all games will work. You can check out https://chimeraos.org/games for a limited set of games that have been tested specifically on ChimeraOS. For more general Linux game compatibility information, see https://www.protondb.com .
+You can install any Steam game, but not all games will work. You can check out our [game compatibility page](https://chimeraos.org/games) for a limited set of games that have been tested specifically on ChimeraOS. For more general Linux game compatibility information, see [ProtonDB](https://www.protondb.com).
 
 
 # Additional software
