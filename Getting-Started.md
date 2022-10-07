@@ -19,20 +19,76 @@ Gamepad UI is currently very buggy on Nvidia and Intel GPUs and is not recommend
 
 # Steam games
 
-You can install any Steam game, but not all games will work. You can check out our [game compatibility page](https://chimeraos.org/games) for a limited set of games that have been tested specifically on ChimeraOS. For more general Linux game compatibility information, see [ProtonDB](https://www.protondb.com).
+You can install any Steam game, but not all games will work. You can check out our [compatibility page](https://chimeraos.org/games) for a limited set of games that have been tested specifically on ChimeraOS. For more general Linux game compatibility information, see [ProtonDB](https://www.protondb.com).
 
 
-# Additional software
+# Non-Steam software
 
-ChimeraOS supports installing games and apps from Epic Games Store, GOG, Flathub and even allows you to upload ROMs for many retro console platforms out of the box.
+ChimeraOS supports installing software from Epic Games Store, GOG, Flathub and even allows you to install ROMs for many retro console platforms out of the box.
 
-This is done through a web app that allows you to connect to your ChimeraOS computer remotely.
+This is all done through a web app that allows you to connect and install software onto your ChimeraOS computer remotely.
 
 You can [connect to the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) via any browser on a phone or another computer.
 
-Navigate to 'Library' and select the platform for which you want to install games. Epic Games Store and GOG require you to login to the respective stores. Follow the instructions presented on screen to do so.
+Navigate to the 'Library' screen and select the platform for which you want to install software.
 
-All games installed through the Chimera web app will be automatically added to Steam. However, Steam needs to be restarted before the new games will appear. The easiest way to do that is to restart the computer.
+All games installed through the Chimera web app will be automatically added to Steam. However, Steam needs to be restarted before the new software will appear. The easiest way to do that is to restart the computer.
+
+
+# Epic Games Store & GOG
+
+Epic Games Store and GOG require you to first login to their respective stores. Follow the instructions presented on screen to do so.
+
+After logging in, you can install any game in your Epic Games Store or GOG library. Not all games will work. Consult our [compatibility page](https://chimeraos.org/games) for details on how well specific games are expected to work.
+
+
+# App store (Flathub)
+
+Flathub is the app store used by ChimeraOS and many other Linux based operating systems. There are nearly 2000 free applications and games available for installation.
+
+Consult our [compatibility page](https://chimeraos.org/games) for details on how well specific software is expected to work.
+
+Note that many desktop applications will only work in Desktop mode or with Gamepad/Deck UI. Big Picture Mode has some severe limitations and bugs when it comes to handling multiple windows and using the mouse in non-fullscreen applications.
+
+
+# Emulation
+
+Emulation is handled by [RetroArch](https://www.retroarch.com).
+
+The Chimera web app makes it easy to add your retro games collection. Simply upload your ROM files and restart your computer. The games will appear in Steam automatically.
+
+Emulators for the following retro consoles are included and supported out of the box:
+ - 32X
+ - 3DO
+ - Arcade
+ - Atari 2600
+ - Dreamcast
+ - Game Boy
+ - Game Boy Advance
+ - Game Boy Color
+ - GameCube
+ - Game Gear
+ - Genesis/Mega Drive
+ - Jaguar
+ - Master System
+ - Neo Geo
+ - Nintendo
+ - Nintendo 64
+ - PlayStation
+ - PlayStation 2
+ - PlayStation Portable
+ - Saturn
+ - Sega/Mega CD
+ - Super Nintendo
+ - TurboGrafx-16/PC Engine
+
+
+ROMs can be uploaded from the platform specific section of the Chimera web app's Library page.
+Click the large blue '+' button to add a new game. Fill out the game name, upload your ROM file, and select your preferred artwork.
+
+ROM files should be in the correct format as expected by the respective emulator. Zip files are supported transparently as long as the ROM file is the only file inside the zip file.
+
+For Dreamcast, PlayStation, Saturn, and Sega/Mega CD ROMs, the CHD format is highly recommended. It is a single-file format which allows easy uploading of ROMs through the Chimera web interface. Cue/Bin formatted ROMs are not supported.
 
 
 # Emulation BIOS files
