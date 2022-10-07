@@ -1,11 +1,11 @@
 # Download & Installation
 
-See [our download page](https://chimeraos.org/download) for system requirements, installation instructions, and to download the installation media.
+See [our download page](https://chimeraos.org/download) for system requirements, installation instructions, and to download installation media.
 
 
 # First boot
 
-Once installation is complete and the computer is restarted, you will be presented with some basic setup screens after which you will need to login to Steam.
+Once installation is complete and the computer is restarted, you will be presented with some basic setup screens after which you will need to log in to Steam.
 
 Once logged in to Steam, you will be presented with Big Picture Mode.
 
@@ -19,32 +19,32 @@ Gamepad UI is currently very buggy on Nvidia and Intel GPUs and is not recommend
 
 # Steam games
 
-You can install any Steam game, but not all games will work. You can check out our [compatibility page](https://chimeraos.org/games) for a limited set of games that have been tested specifically on ChimeraOS. For more general Linux game compatibility information, see [ProtonDB](https://www.protondb.com).
+You can install any Steam game, but not all games will work. You can check out our [compatibility page](https://chimeraos.org/games) for a limited set of games tested specifically on ChimeraOS. For more general Linux game compatibility information, see [ProtonDB](https://www.protondb.com).
 
 
 # Non-Steam software
 
-ChimeraOS supports installing software from Epic Games Store, GOG, Flathub and even allows you to install ROMs for many retro console platforms out of the box.
+Out of the box, ChimeraOS supports installing software from Epic Games Store, GOG, Flathub, and even allows you to install ROMs for many retro console platforms.
 
 This is all done through a web app that allows you to connect and install software onto your ChimeraOS computer remotely.
 
 You can [connect to the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) via any browser on a phone or another computer.
 
-Navigate to the 'Library' screen and select the platform for which you want to install software.
+Navigate to the Library screen and select the platform for which you want to install software.
 
 All games installed through the Chimera web app will be automatically added to Steam. However, Steam needs to be restarted before the new software will appear. The easiest way to do that is to restart the computer.
 
 
 # Epic Games Store & GOG
 
-Epic Games Store and GOG require you to first login to their respective stores. Follow the instructions presented on screen to do so.
+Epic Games Store and GOG require you to first log in to their respective stores. Follow the instructions presented on-screen to do so.
 
 After logging in, you can install any game in your Epic Games Store or GOG library. Not all games will work. Consult our [compatibility page](https://chimeraos.org/games) for details on how well specific games are expected to work.
 
 
 # App store (Flathub)
 
-Flathub is the app store used by ChimeraOS and many other Linux based operating systems. There are nearly 2000 free applications and games available for installation.
+Flathub is the app store used by ChimeraOS and many other Linux-based operating systems. There are nearly 2000 free applications and games available for installation.
 
 Consult our [compatibility page](https://chimeraos.org/games) for details on how well specific software is expected to work.
 
@@ -83,7 +83,7 @@ Emulators for the following retro consoles are included and supported out of the
  - TurboGrafx-16/PC Engine
 
 
-ROMs can be uploaded from the platform specific section of the Chimera web app's Library page.
+ROMs can be uploaded from the platform-specific section of the Chimera web app's Library page.
 Click the large blue '+' button to add a new game. Fill out the game name, upload your ROM file, and select your preferred artwork.
 
 ROM files should be in the correct format as expected by the respective emulator. Zip files are supported transparently as long as the ROM file is the only file inside the zip file.
