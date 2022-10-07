@@ -1,4 +1,5 @@
 # ChimeraOS
+ - Arch Linux based.
  - Uses an A/B atomic update system for stable updates.
  - Works on almost any PC and has specific support for many handhelds.
  - All ChimeraOS code is available in our GitHub repositories.
@@ -13,6 +14,7 @@
 
 
 # SteamOS 3.x
+ - Arch Linux based.
  - Uses an A/B atomic update system for stable updates (just differs in the underlying implementation).
  - Currently only works on the Steam Deck.
  - Many components are hosted only on internal Valve repositories.
