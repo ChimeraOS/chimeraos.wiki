@@ -4,9 +4,9 @@
  - Works on almost any PC and has specific support for many handhelds.
  - Uses Gnome for desktop mode.
  - Monthly releases that always use the latest vanilla Arch Linux packages.
+ - Includes the ability to remotely install software without needing to resort to using desktop mode and manually adding Steam shortcuts.
  - Includes out of the box support for Epic Games Store and GOG.
  - Includes many pre-installed emulators.
- - Includes the ability to remotely install software without needing to resort to using desktop mode and manually adding Steam shortcuts.
  - Includes automatically applied game tweaks for additional game compatibility.
  - Includes functionality to automatically download missing artwork for Steam games in Gamepad UI mode.
  - Includes GE Proton out of the box.
@@ -20,9 +20,9 @@
  - Currently only works on the Steam Deck.
  - Uses KDE Plasma for desktop mode.
  - Often includes stale software with many patches to base Arch Linux packages.
+ - Additional software must be installed from desktop mode and added to Steam manually.
  - No out of the box support for Epic Games Store and GOG.
  - No pre-installed emulators.
- - Additional software must be installed from desktop mode and added to Steam manually.
  - Missing Chimera provided game tweaks.
  - Has missing artwork for many Steam games in Gamepad UI mode.
  - No GE Proton included.
