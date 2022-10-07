@@ -5,7 +5,7 @@
  - All ChimeraOS code is available in our GitHub repositories.
  - Includes many pre-installed emulators.
  - Includes the Chimera web app and tools for:
-    - remotely installing software without needing to resort to using desktop mode
+    - remotely installing software without needing to resort to using desktop mode and manually adding shortcuts
     - automatically applying game tweaks
     - automatically downloading missing artwork for Steam games
  - Uses Gnome for desktop mode.
