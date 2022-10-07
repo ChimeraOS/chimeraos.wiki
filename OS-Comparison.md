@@ -12,13 +12,13 @@
  - Includes automatically applied game tweaks for additional game compatibility.
  - Includes functionality to automatically download missing artwork for Steam games in Gamepad UI mode.
  - Includes GE Proton out of the box.
- - All ChimeraOS code is available in our GitHub repositories.
- - All ChimeraOS infrastructure is automated and hosted on GitHub making it trivial to fork, build and install a custom version of ChimeraOS.
+ - All code is available in the GitHub repositories.
+ - All infrastructure is automated and hosted on GitHub making it trivial to fork, build and install a custom version of ChimeraOS.
 
 
 # SteamOS 3.x
  - Arch Linux based.
- - Defaults to Gamepad/Deck UI.
+ - Defaults to Gamepad/Deck UI with no option for Big Picture Mode.
  - Uses an A/B atomic update system for stable updates (differs in the underlying implementation).
  - Uses a read-only file system with an option to temporarily switch to read-write mode via a terminal command.
  - Currently only works on the Steam Deck.
@@ -30,5 +30,20 @@
  - Missing Chimera provided game tweaks.
  - Has missing artwork for many Steam games in Gamepad UI mode.
  - No GE Proton included.
- - Many components are hosted only on internal Valve repositories.
- - Requires additional infrastructure and your own build system if you want to fork or customize.
+ - Source code for many components does not appear to be hosted on any public repositories.
+ - May require additional infrastructure to fork or customize, including your own build system and hosted Arch Linux package repositories.
+
+
+# [HoloISO](https://github.com/theVakhovskeIsTaken/holoiso)
+ - SteamOS 3.x/Arch Linux based.
+ - Defaults to Gamepad/Deck UI.
+ - Does not use an A/B atomic update system. This can lead to issues when Arch Linux updates require manual intervention.
+ - Does not use a read-only file system, giving full access to install software from the Arch Linux repositories.
+ - Works on almost any PC with an AMD GPU.
+ - Uses KDE Plasma for desktop mode.
+ - Additional software must be installed from desktop mode and added to Steam manually.
+ - Missing Chimera provided game tweaks.
+ - Has missing artwork for many Steam games in Gamepad UI mode.
+ - No GE Proton included.
+ - Source code for many components does not appear to be hosted on any public repositories.
+ - May require additional infrastructure to fork or customize, including hosted Arch Linux package repositories.
