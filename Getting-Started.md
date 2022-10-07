@@ -10,9 +10,9 @@ Once installation is complete and the computer is restarted, you will be present
 Once logged in to Steam, you will be presented with Big Picture Mode.
 
 
-# Switching to Gamepad/Deck UI
+# Steam Deck experience
 
-For those who have an AMD GPU and want to have the Steam Deck experience instead of the default Big Picture Mode, you will have to [get to a console](https://github.com/ChimeraOS/chimeraos/wiki/Troubleshooting#-how-can-i-access-a-shell) and run `chimera-session gamepadui`. Once this is done, the Gamepad UI will be used even after a reboot.
+For those who have an AMD GPU and want to have the Steam Deck experience instead of the default Big Picture Mode, you will have to [get to a console](https://github.com/ChimeraOS/chimeraos/wiki/Troubleshooting#-how-can-i-access-a-shell) and run `chimera-session gamepadui`. Once this is done, the Gamepad/Deck UI will be used even after a reboot.
 
 Gamepad UI is currently very buggy on Nvidia and Intel GPUs and is not recommended for use. Once this situation improves, Gamepad UI will become the default user interface in ChimeraOS.
 
