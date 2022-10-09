@@ -2,7 +2,7 @@
 
 With ChimeraOS there is no need to wait at frustrating OS update screens.
 
-When updating, a new version of the operating system is installed to a completely separate location while the current version continues to operate uninterrupted.
+When updating, a new version of the operating system is installed in a completely separate location while the current version continues to operate uninterrupted.
 
 Once you reboot your system, a fresh new version of the operating system will be activated and the old version will be deleted.
 
@@ -30,7 +30,7 @@ This is a work in progress and game artwork is not downloaded for all games yet.
 
 # GE Proton
 
-GE Proton is a community version of Proton with bleeding edge features and enhanced game support.
+GE Proton is a community version of Proton with bleeding-edge features and enhanced game support.
 GE Proton is not included in Steam out of the box, but ChimeraOS makes it completely seamless: just select GE Proton from the list of compatibility options in Steam, just like regular Proton. You can learn more about how this works by [reading our article on this topic](https://github.com/ChimeraOS/chimeraos/wiki/Articles#how-the-seamless-ge-proton-support-works-in-chimeraos).
 
 Also, thanks to our automatic game fixes feature, games that we know require GE Proton to work will automatically download and use it when the game is launched.
@@ -39,7 +39,7 @@ Also, thanks to our automatic game fixes feature, games that we know require GE 
 
 ChimeraOS includes the Chimera web app which among other features, allows you to control your system from another computer or even your phone.
 
-You can install or uninstall non-Steam games, change volume, activate the Steam overlay, control some emulator functionality, and even power off your system.
+You can install or uninstall non-Steam games, change the volume, activate the Steam overlay, control some emulator functionality, and even power off your system.
 
 # Emulation support
 
@@ -51,6 +51,6 @@ Games can be uploaded to your ChimeraOS system through the Chimera web app and a
 # Non-Steam store support
 
 ChimeraOS is built around Steam and Steam games, but our goal is to make as many games as possible playable out of the box.
-To further that goal, ChimeraOS supports third party PC game stores where possible.
+To further that goal, ChimeraOS supports third-party PC game stores where possible.
 
 Currently, games and apps from GOG, Epic Game Store, and Flathub can all be installed via the included Chimera web app.
