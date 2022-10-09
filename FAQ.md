@@ -17,7 +17,7 @@ This allows safe, automatic, zero downtime updates that require no human interac
 
 ## Is ChimeraOS for me?
 
-The main goal of ChimeraOS is to provide an out of the box console gaming experience that is usable by anyone, even those with no Linux experience.
+The main goal of ChimeraOS is to provide an out-of-the-box console gaming experience that is usable by anyone, even those with no Linux experience.
 
 ChimeraOS is for you if:
 - you want a zero maintenance console gaming experience on PC hardware
@@ -29,11 +29,11 @@ ChimeraOS does not support dual booting with other operating systems on the same
 
 If you install ChimeraOS on a separate drive, you can dual boot with other operating systems by using your BIOS to select a boot drive.
 
-In order to achieve true automatic updates, ChimeraOS uses a unique update system called `frzr` that requires full control of the boot loader. On every update, ChimeraOS downloads an entirely new version of itself to disk and rewrites the boot loader configuration to point to the newly downloaded system. This precludes using the same boot loader with multiple operating systems.
+In order to achieve true automatic updates, ChimeraOS uses a unique update system called `frzr` that requires full control of the boot loader. On every update, ChimeraOS downloads an entirely new version of itself to disk and rewrites the boot loader configuration to point to the newly downloaded system. This precludes using the same bootloader with multiple operating systems.
 
 You can technically dual boot with ChimeraOS on the same drive, but only with other operating systems that support `frzr`. However, there are currently no such operating systems in existence.
 
-ChimeraOS also has a specific boot loader configuration for a clean boot experience. ChimeraOS is meant to be a similar experience to a game console operating system and can be thought of as firmware. Support for dual booting is incompatible with the goal of a streamlined, easy to use, gamepad operated couch gaming operating system.
+ChimeraOS also has a specific boot loader configuration for a clean boot experience. ChimeraOS is meant to be a similar experience to a game console operating system and can be thought of as firmware. Support for dual booting is incompatible with the goal of a streamlined, easy-to-use, gamepad-operated couch gaming operating system.
 
 ## Why is the installation media outdated?
 
@@ -47,7 +47,7 @@ The installation media is occasionally updated with new hardware support, bug fi
 
 You can use [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) or access the terminal and install additional software manually using flatpak.
 
-You must create a shortcut yaml file which will allow you to specify a banner image, tags, and a specific launch command. See [Steam Tweaks](https://github.com/ChimeraOS/steam-tweaks/blob/master/README.md) for details.
+You must create a shortcut YAML file which will allow you to specify a banner image, tags, and a specific launch command. See [Steam Tweaks](https://github.com/ChimeraOS/steam-tweaks/blob/master/README.md) for details.
 
 Software installed through [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) will automatically appear in the Big Picture UI after a restart.
 
@@ -57,7 +57,7 @@ Adding shortcuts through the "Add Library Shortcut" from the Settings screen wil
 
 ## What is the Chimera app?
 
-The Chimera web app allows you to install and manage non-Steam games, including your ROM collection and games from third party stores.
+The Chimera web app allows you to install and manage non-Steam games, including your ROM collection and games from third-party stores.
 
 It also functions as a handy remote control for your ChimeraOS box when used from your phone.
 
@@ -69,7 +69,7 @@ The Chimera app can be accessed from a web browser on another device by navigati
 
 **Where to find GOG install files**
 
-These files are located under `${HOME}/.local/share/chimera/content/gog`. The game will be inside a numerical ID that corresponds to the title seen at [GOGDB.org](https://gogdb.org), as well as in the Chimera app page for the installed game.
+These files are located under `${HOME}/.local/share/chimera/content/gog`. The game will be inside a folder with a numerical ID that corresponds to the title seen at [GOGDB.org](https://gogdb.org), as well as on the Chimera app page for the installed game.
 
 ## What emulated console platforms does the Chimera app support?
 
@@ -99,7 +99,7 @@ These files are located under `${HOME}/.local/share/chimera/content/gog`. The ga
 
     * requires BIOS file to function
 
-## What third party stores does the Chimera app support?
+## What third-party stores does the Chimera app support?
 
 - Epic Games Store
 - Flathub
@@ -142,7 +142,7 @@ To connect to ChimeraOS via SSH:
    ```
    cat ~/.ssh/id_rsa.pub
    ```
-4. Next, go to http://chimeraos.local and after logging in (pw on TV or your password), go to system and paste this output in, click save.
+4. Next, go to http://chimeraos.local and after logging in, go to system and paste this output in, click save.
 5. On the terminal application you used, connect with 
    ```
    ssh gamer@chimeraos.local
@@ -157,17 +157,17 @@ To connect to ChimeraOS via SSH:
     1. Private key: Click set, then OK.
     1. Click "Generate snippet" and click the checkmark to save the entire identity.
     1. Press and hold on the name of the identity back on the list of them and choose "Export public key".
-2. Next, go to http://chimeraos.local and after logging in (pw on TV or your password), go to system and paste this output in, click save.
+2. Next, go to http://chimeraos.local and after logging in, go to system and paste this output in, click save.
 1. Back in JuiceSSH, create a connection with the following:
     1. Nickname: anything (e.g. ChimeraOS)
     1. Type: SSH
     1. Address: chimeraos.local
-    1. Identity: chooser the gamer identity
+    1. Identity: choose the `gamer` identity
 
 You should now be able to connect via JuiceSSH on Android.
 
 
-## I have more than one hard drive or solid state disk, how can I use that for steam games?
+## I have more than one hard drive or solid-state disk, how can I use that for steam games?
 
 Adding additional steam libraries can be done through some simple commands in a TTY. You can access a TTY either by pressing ```ctrl+alt+f2``` or by setting up SSH as specified above.
 
@@ -200,7 +200,7 @@ nvme0n1     259:0    0 953.9G  0 disk
                                       /frzr_root
                                       /
 ```
-In this case there is a 64GB USB Flash drive (sda) and a 4TB USB hard drive (sdb), each with three partitions, that are not mounted. There is also an NVME device (nvme0n1) that is used as the ChimeraOS install drive. Only sda or sdb are available for use as removable libraries.
+In this case, there is a 64GB USB Flash drive (sda) and a 4TB USB hard drive (sdb), each with three partitions, that are not mounted. There is also an NVME device (nvme0n1) that is used as the ChimeraOS install drive. Only sda or sdb are available for use as removable libraries.
 
 **Formatting an entire drive**
 
@@ -214,13 +214,13 @@ If you have an existing EXT partition you wish to add as a steam library, or a d
 This will mount the partition and initialize it as a steam library
 - Note: If you wish to use an existing library the ```steamapps``` folder but be at the root level of the partition you wish to use.
 
-## Why is the Steam Deck UI not default in ChimeraOS?
+## Why is the Steam Deck UI not the default in ChimeraOS?
 
-ChimeraOS has support for a broad range of devices and manufacturers. To ensure continued stability, we only release new features when we are able to support them across as many devices as possible. While it can technically launch with the old SteamOS Compositor, the new Steam Deck UI is only fully supported with the gamescope compositor. Currently only AMD hardware is able to fully leverage gamescope without limitations. Intel has some support, but it is on a case by case basis. Nvidia is missing some required features in their Linux driver to enable the use of gamescope at all. Additionally, gamescope and the Steam Deck UI are still undergoing frequent development changes that can and have broken functionality for some devices. Only once all major hardware vendors are able to support gamescope and development is stable will ChimeraOS be able to support setting the Steam Deck UI as default.
+ChimeraOS has support for a broad range of devices and manufacturers. To ensure continued stability, we only release new features when we are able to support them across as many devices as possible. While it can technically launch with the old SteamOS Compositor, the new Steam Deck UI is only fully supported with the gamescope compositor. Currently, only AMD hardware is able to fully leverage gamescope without limitations. Intel has some support, but it is on a case-by-case basis. Nvidia is missing some required features in their Linux driver to enable the use of gamescope at all. Additionally, gamescope and the Steam Deck UI are still undergoing frequent development changes that can and have broken functionality for some devices. Only once all major hardware vendors are able to support gamescope and development is stable will ChimeraOS be able to support setting the Steam Deck UI as default.
 
 ## How can I access the new Steam Deck UI or the desktop?
 
-ChimeraOS comes with a session switching script that allows for simple transitions to the different interfaces. Switching interfaces will persist until you run the chimera-session script again. 
+ChimeraOS comes with a session-switching script that allows for simple transitions to the different interfaces. Switching interfaces will persist until you run the chimera-session script again. 
 
 To access the new Steam Deck UI it is recommended that you have an AMD GPU or APU. Intel has some limitations and only works on some hardware, while Nvidia is not currently supported at all. Run ```chimera-session gamepadui``` from a terminal to switch. 
 
