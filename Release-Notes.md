@@ -1,14 +1,16 @@
 # ChimeraOS 36 (Upcoming)
 * Added Wii as a supported platform (only works with a real Wiimote)
-* Added ability to set additional artwork on emulated games for Gamepad/Deck UI
-* Fixed missing Text Editor shortcut in desktop
+* Added ability to select additional artwork on emulated games for Gamepad/Deck UI
+* Fixed missing Text Editor shortcut in desktop mode
+* Fixed artwork selection for emulated games
+* Fixed additional artwork for Steam games not downloading or applying under certain conditions
 
 # ChimeraOS 35 (2022-09-20)
 
 * Added Gnome desktop accessible via Gamepad/Deck UI or from the command line with `chimera-session desktop`, not currently accessible from Big Picture Mode
-* Worked around Steam disabling bluetooth by automatically enabling bluetooth in Steam's config file
+* Worked around Steam disabling Bluetooth by automatically enabling Bluetooth in Steam's config file
 * Fixed a bug in the Chimera app where the progress display for game installation/uninstallation could become stuck
-* Worked around non-ascii characters in Steam collection names causing failure to apply custom banner images
+* Worked around non-ASCII characters in Steam collection names causing failure to apply custom banner images
 * Fixed Epic Games Store login and game installation
 * Aya Neo Air support
   * Fixed screen orientation in Big Picture Mode
@@ -20,7 +22,7 @@
 * Removed many previously installed packages to free up space, including many emulators that were included as a convenience but were never officially supported
   * NOTE: Installing additional software can be done via the Chimera app or via the Gnome Software application from the desktop
 * Fixed setting hostname and timezone via Gamepad/Deck UI
-* Fixed spurious removable media related error messages
+* Fixed spurious removable media-related error messages
 * Automatically detect Steam libraries on internal and external storage devices
 * Added basic system update notification support for Gamepad/Deck UI - further improvements to come
 * Added CPU microcode to boot parameters
@@ -30,12 +32,12 @@
 
 * re-enabled Proton for all non-Linux titles
 * fixed games not launching when pre-configured to run with Proton
-* fixed bluetooth service failing to start due to a missing directory
-* fixed boot failure when ChimeraOS was installed to external drives
+* fixed Bluetooth service failing to start due to a missing directory
+* fixed boot failure when ChimeraOS was installed on external drives
 * fixed Steam VR crashing
 * added HandyGCCS for improved handheld device controls support
 * improved reliability of session switcher script
-* fixed constant update notifications in gamepad UI
+* fixed constant update notifications in Gamepad UI
 * fixed Chimera app password prompt not appearing in gamepad UI
 * implemented collections for non-Steam shortcuts in gamepad UI
 * added ChimeraOS Verified and Playable games to collections in gamepad UI
