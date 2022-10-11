@@ -15,7 +15,7 @@
 | Additional game tweaks            | :heavy_check_mark: | :x:                | :x:                    |
 | Additional artwork                | :heavy_check_mark: | :x:                | :x:                    |
 | Built-in GE Proton                | :heavy_check_mark: | :x:                | :x:                    |
-| Fully hosted source code          | :heavy_check_mark: | :x:                | :x:                    |
+| Full source publicly hosted       | :heavy_check_mark: | :x:                | :x:                    |
 | Forkable infrastructure           | :heavy_check_mark: | :x:                | :x:                    |
 
 
