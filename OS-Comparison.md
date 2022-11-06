@@ -61,8 +61,8 @@
  - SteamOS 3.x/Arch Linux based.
  - Defaults to Gamepad/Deck UI.
  - Uses KDE Plasma for desktop mode.
- - Does not use an A/B atomic update system. This can lead to issues when Arch Linux updates require manual intervention.
- - Does not use a read-only file system, giving full access to install software from the Arch Linux repositories.
+ - Does not use an A/B atomic update system. This could potentially lead to a broken system in the future if there is an update that cannot be applied automatically. This problem is exacerbated when using any packages from the Arch Linux repos.
+ - Does not use a read-only file system, allowing for the potential use of the Arch Linux repos. However, doing so comes with a high risk of breaking your system.
  - Works on almost any PC with an AMD GPU.
  - Often includes stale software with many patches to base Arch Linux packages.
  - Additional software must be installed from desktop mode and added to Steam manually.
