@@ -4,7 +4,7 @@
 * Fixed missing Text Editor shortcut in desktop mode
 * Fixed artwork selection for emulated games
 * Fixed additional artwork for Steam games not downloading or applying under certain conditions
-* Fixed external monitor not working on Gamepad/Deck UI.
+* Fixed external monitor not working on Gamepad/Deck UI
 
 # ChimeraOS 35 (2022-09-20)
 
