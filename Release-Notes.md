@@ -1,4 +1,4 @@
-# ChimeraOS 36 (Upcoming)
+# ChimeraOS 36 (2022-11-11)
 * Added Wii as a supported platform (only works with a real Wiimote)
 * Added ability to select additional artwork on emulated games for Gamepad/Deck UI
 * Fixed missing Text Editor shortcut in desktop mode
