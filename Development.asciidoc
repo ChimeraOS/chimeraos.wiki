@@ -175,3 +175,53 @@ To go to a previous release, use the version number you want: `sudo frzr-deploy 
 == Collaboration
 
 Most musing and technical chit chat on current/future ongoings takes place on the discord channel: https://discord.gg/e3Crvnew
+
+
+== Forking
+
+ChimeraOS is actually ideal as a base for other purpose-built operating systems because it is very easy to customize and fork.
+This section describes how to create and use your own customized ChimeraOS-based operating system.
+
+The process is as follows:
+ 1. Fork the main GitHub repository
+ 2. Enable GitHub Actions to allow system images to be built automatically for you
+ 3. Make your desired changes/customizations
+ 4. Wait for GitHub to build your new system image
+ 5. Point an existing ChimeraOS install to your repository
+
+Note that GitHub has an individual file size limit of 2GB. Be mindful of this when adding packages or files to the system image.
+
+
+=== Fork the GitHub repository
+Go to https://github.com/chimeraos/chimeraos and click the "Fork" button on the top right of the screen.
+On the "Create a new fork" page that appears, customize the values as needed and click "Create fork".
+
+This repository is what builds the operating system image.
+
+
+=== Enable GitHub Actions
+Open your forked repository in GitHub and click on the "Actions" tab.
+Click on the "I understand my workflows, go ahead and enable them" button.
+Now, whenever you push a commit to the repository, GitHub will automatically build a new system image.
+
+=== Customize
+The main file you will want to customize is `manifest`. This has variables for determining the name and version of the OS as well as what packages and services to install and run.
+
+There is also a `rootfs` directory that contains any additional files that need to be installed as part of the OS.
+
+You may also find the need to make changes to `build.sh` which controls the system image build process.
+
+=== Install your custom version
+You first need to install ChimeraOS.
+
+Then from a terminal, run `sudo frzr-deploy MY_GITHUB_USER/MY_FORK:RELEASE_CHANNEL`.
+Make sure to replace "MY_GITHUB_USER" and "MY_FORK" with the name of your GitHub user and the project name of your fork.
+"RELEASE_CHANNEL" should be replaced with the desired channel to download releases from. See the section below for details.
+
+=== Release channels
+ChimeraOS has three release channels: `unstable`, `testing`, `stable`.
+Any of these three options can be used with the `frzr-deploy` command.
+
+New builds will automatically be put on the `unstable` channel.
+To move a release form `unstable` to `testing`, simply remove the "[UNSTABLE]" text from the release name.
+To move a release from `testing` to `stable`, simply uncheck the "Set as a pre-release" option on the release.
