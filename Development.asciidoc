@@ -188,9 +188,7 @@ Note that this cannot be undone until the next system update.
 
 === Invalid or corrupted package errors
 
-After unlocking the filesystem and using `pacman` you may encounter the following error:
-
-`invalid or corrupted package (PGP signature)`
+After unlocking the filesystem and using `pacman` you may encounter the following error: `invalid or corrupted package (PGP signature)`
 
 To fix this, run the following series of commands:
 ```
