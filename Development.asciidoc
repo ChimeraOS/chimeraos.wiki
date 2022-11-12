@@ -177,6 +177,28 @@ To go to a previous release, use the version number you want: `sudo frzr-deploy 
 Most musing and technical chit chat on current/future ongoings takes place on the discord channel: https://discord.gg/e3Crvnew
 
 
+== Unlocking the filesystem
+
+By default the root file system is read-only. It is sometimes useful to unlock the filesystem to be able to install additional Arch Linux packages for development or testing purposes.
+
+To do this, run the following command:
+`sudo frzr-unlock`
+
+Note that this cannot be undone until the next system update.
+
+=== Invalid or corrupted package errors
+
+After unlocking the filesystem and using `pacman` you may encounter the following errors:
+"invalid or corrupted package (PGP signature)"
+
+To fix this, run the following series of commands:
+```
+sudo rm -fr /etc/pacman.d/gnupg
+sudo pacman-key --init
+sudo pacman-key --populate archlinux
+sudo pacman -S archlinux-keyring
+```
+
 == Forking
 
 ChimeraOS is actually ideal as a base for other purpose-built operating systems because it is very easy to customize and fork.
