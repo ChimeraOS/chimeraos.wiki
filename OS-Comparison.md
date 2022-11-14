@@ -36,7 +36,7 @@
  - Includes functionality to automatically download missing artwork for Steam games in Gamepad UI mode.
  - Includes GE Proton out of the box.
  - All code is available in the GitHub repositories.
- - All infrastructure is automated and hosted on GitHub making it trivial to fork, build and install a custom version of ChimeraOS.
+ - All infrastructure is automated and hosted on GitHub making it trivial to [fork, build and install a custom version of ChimeraOS](https://github.com/ChimeraOS/chimeraos/wiki/Development#forking).
 
 
 ## SteamOS 3.x
