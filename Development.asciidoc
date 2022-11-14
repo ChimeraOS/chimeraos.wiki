@@ -204,6 +204,7 @@ ChimeraOS is actually ideal as a base for other purpose-built operating systems 
 This section describes how to create and use your own customized ChimeraOS-based operating system.
 
 The process is as follows:
+
  1. Fork the main GitHub repository
  2. Enable GitHub Actions to allow system images to be built automatically for you
  3. Make your desired changes/customizations
