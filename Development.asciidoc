@@ -237,8 +237,8 @@ You may also find the need to make changes to `build.sh` which controls the syst
 You first need to install ChimeraOS.
 
 Then from a terminal, run `sudo frzr-deploy MY_GITHUB_USER/MY_FORK:RELEASE_CHANNEL`.
-Make sure to replace "MY_GITHUB_USER" and "MY_FORK" with the name of your GitHub user and the project name of your fork.
-"RELEASE_CHANNEL" should be replaced with the desired channel to download releases from. See the section below for details.
+Make sure to replace `MY_GITHUB_USER` and `MY_FORK` with the name of your GitHub user and the project name of your fork.
+`RELEASE_CHANNEL` should be replaced with the desired channel to download releases from. See the section below for details.
 
 === Release channels
 ChimeraOS has three release channels: `unstable`, `testing`, `stable`.
