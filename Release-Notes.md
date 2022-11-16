@@ -1,15 +1,28 @@
 # ChimeraOS 37 (Upcoming)
-* Chimera app will show a splashscreen when downloading game data instead of a black screen
-* Fix steam restart functionality.
-* Dropped some obsolete functionality from Chimera app since BPM is phasing out:
-  - Virtual keyboard (better to use Steam's virtual keyboard)
-  - Performance overlay/MangoHud toggle (Gamepad UI has built-in MangoHUD)
-  - Steam overlay shortcut (not supported in Gamepad UI)
-  - Compositor/window mode toggle (not applicable to Gamepad UI)
-* Added locale support to the base system and generate some by default (English, Spanish, French, German, Italian, Portuguese, Japanese and Chinese)
-* Change gnome-terminal for gnome-console
+
+* Fixed non-Steam shortcut issues caused by game database update failures
+* Fixed system update failures when resuming downloads
+* Switched to PipeWire for audio
+* Fixed restarting Steam from the Chimera web app with Gamepad/Deck UI
+* Improved responsiveness of the Chimera web app
+* Dropped the following functionality from the Chimera web app as part of the phasing out of Big Picture Mode:
+  - Virtual keyboard
+  - Performance overlay/MangoHud toggle and settings
+  - Steam overlay toggle
+  - Compositor/window mode toggle
+* Enabled use of the following additional languages in Desktop mode:
+ - Spanish
+ - French
+ - German
+ - Italian
+ - Portuguese
+ - Japanese
+ - Chinese
+* Switched terminal application from "Terminal" to "Console"
+* Added "Disks" and "File Roller" utilities
 
 # ChimeraOS 36 (2022-11-11)
+
 * Added Wii as a supported platform (only works with a real Wiimote)
 * Added ability to select additional artwork on emulated games for Gamepad/Deck UI
 * Fixed missing Text Editor shortcut in desktop mode
