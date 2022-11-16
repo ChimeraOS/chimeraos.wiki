@@ -18,6 +18,7 @@
   - Portuguese
   - Japanese
   - Chinese
+  - Thai
 * Switched terminal application from "Terminal" to "Console"
 * Added "Disks" and "Archive Manager" utilities
 
