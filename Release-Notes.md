@@ -2,7 +2,7 @@
 
 * Fixed non-Steam shortcut issues caused by game database update failures
 * Fixed system update failures when resuming downloads
-* Switched to PipeWire for audio
+* Switched audio system from PulseAudio to PipeWire
 * Fixed restarting Steam from the Chimera web app with Gamepad/Deck UI
 * Improved responsiveness of the Chimera web app
 * Dropped the following functionality from the Chimera web app as part of the phasing out of Big Picture Mode:
