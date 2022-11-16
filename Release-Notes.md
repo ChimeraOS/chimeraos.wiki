@@ -19,7 +19,7 @@
   - Japanese
   - Chinese
 * Switched terminal application from "Terminal" to "Console"
-* Added "Disks" and "File Roller" utilities
+* Added "Disks" and "Archive Manager" utilities
 
 # ChimeraOS 36 (2022-11-11)
 
