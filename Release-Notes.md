@@ -11,13 +11,13 @@
   - Steam overlay toggle
   - Compositor/window mode toggle
 * Enabled use of the following additional languages in Desktop mode:
- - Spanish
- - French
- - German
- - Italian
- - Portuguese
- - Japanese
- - Chinese
+  - Spanish
+  - French
+  - German
+  - Italian
+  - Portuguese
+  - Japanese
+  - Chinese
 * Switched terminal application from "Terminal" to "Console"
 * Added "Disks" and "File Roller" utilities
 
