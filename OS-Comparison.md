@@ -61,6 +61,7 @@
  - SteamOS 3.x/Arch Linux based.
  - Defaults to Gamepad/Deck UI.
  - Uses KDE Plasma for desktop mode.
+ - The developer of HoloISO is supporting Rashist (Russian Fascist) war against Ukraine.
  - Does not use an A/B atomic update system. This could potentially lead to a broken system in the future if there is an update that cannot be applied automatically. This problem is exacerbated when using any packages from the Arch Linux repos.
  - Does not use a read-only file system, allowing for the potential use of the Arch Linux repos. However, doing so comes with a high risk of breaking your system.
  - Works on almost any PC with an AMD GPU.
