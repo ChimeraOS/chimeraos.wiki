@@ -1,4 +1,4 @@
-# ChimeraOS 37 (Upcoming)
+# ChimeraOS 37 (2022-11-22)
 
 * Fixed non-Steam shortcut issues caused by game database update failures
 * Fixed system update failures when resuming downloads
