@@ -10,16 +10,17 @@
   - Performance overlay/MangoHud toggle and settings
   - Steam overlay toggle
   - Compositor/window mode toggle
-* Enabled use of the following additional languages in Desktop mode:
-  - Spanish
-  - French
-  - German
-  - Italian
-  - Portuguese
-  - Japanese
-  - Chinese
-* Switched terminal application from "Terminal" to "Console"
-* Added "Disks" and "Archive Manager" utilities
+* Desktop mode
+  - Switched terminal application from "Terminal" to "Console"
+  - Added "Disks" and "Archive Manager" utilities
+  - Enabled use of the following additional languages:
+    - Spanish
+    - French
+    - German
+    - Italian
+    - Portuguese
+    - Japanese
+    - Chinese
 
 # ChimeraOS 36 (2022-11-11)
 
