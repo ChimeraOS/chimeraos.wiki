@@ -39,7 +39,7 @@ Also, thanks to our automatic game fixes feature, games that we know require GE 
 
 ChimeraOS includes the Chimera web app which among other features, allows you to control your system from another computer or even your phone.
 
-You can install or uninstall non-Steam games, change the volume, activate the Steam overlay, control some emulator functionality, and even power off your system.
+You can install or uninstall non-Steam games, change the volume, control some emulator functionality, and even power off your system.
 
 # Emulation support
 
