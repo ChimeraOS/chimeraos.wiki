@@ -4,6 +4,7 @@ This is the ChimeraOS wiki. Please choose your topic from the sidebar on the rig
 
 ### Links
 
+- [Getting Started](https://github.com/ChimeraOS/chimeraos/wiki/Getting-Started)
 - [Website](https://chimeraos.org)
 - [Project board](https://github.com/orgs/ChimeraOS/projects/2)
 - [All open issues](https://github.com/search?q=is%3Aissue+user%3Achimeraos+is%3Aopen)
