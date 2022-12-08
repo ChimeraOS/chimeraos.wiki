@@ -1,3 +1,8 @@
+# ChimeraOS 38 (Upcoming)
+* AOKZOE A1 screen orientation and resolution fixes
+* OneXPlayer Mini Pro screen orientation and resolution fixes
+* Fixed boot failure with Nvidia + certain Intel CPUs (will not take effect until the next release or until the system is re-installed)
+
 # ChimeraOS 37 (2022-11-22)
 
 * Fixed non-Steam shortcut issues caused by game database update failures
