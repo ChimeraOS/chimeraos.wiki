@@ -3,7 +3,7 @@
 * OneXPlayer Mini Pro screen orientation and resolution fixes
 * Added `fuse2` package for better AppImage compatibility
 * Package mirror is now frozen by default to the build date. Would prevent the image to be too broken if unlocked 
-* Added hhfc for fan control (disabled and unconfigured). Enabling it will require user configuration
+* Added `hhfc` for fan control (disabled and unconfigured). Enabling it will require user configuration
 * Fixed boot failure with Nvidia + certain Intel CPUs (will not take effect until the next release or until the system is re-installed)
 
 # ChimeraOS 37 (2022-11-22)
