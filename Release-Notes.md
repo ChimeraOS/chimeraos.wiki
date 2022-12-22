@@ -7,6 +7,9 @@
 * Package mirror is now frozen by default to the build date. Would prevent the image to be too broken if unlocked 
 * Added `hhfc` for fan control (disabled and unconfigured). Enabling it will require user configuration
 * Fixed boot failure with Nvidia + certain Intel CPUs (will not take effect until the next release or until the system is re-installed)
+* HandyGCCS: Added controller support for GPD WinMax2, OXP Mini Pro, Abernic Win600, and AOKZOE A1 devices.
+* steam-removable-media: Added support for "Format SD Card" button in the Steam GamepadUI.
+* steam-removable-media: Fixed a bug that was causing SD card automount to fail at boot.
 
 # ChimeraOS 37 (2022-11-22)
 
