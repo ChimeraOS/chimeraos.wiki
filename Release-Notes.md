@@ -1,4 +1,6 @@
-# ChimeraOS 38 (Upcoming)
+# ChimeraOS 38 (Upcoming) (Testing)
+* Updated to kernel 6.1.1 from Archlinux.
+* Patched mesa 22.3.1 to fix Intel driver gamescope issues.
 * AOKZOE A1 screen orientation and resolution fixes
 * OneXPlayer Mini Pro screen orientation and resolution fixes
 * External drivers formatted in NTFS filesystem now use `ntfs3-ng` driver allowing them to be mounted seamlessly
