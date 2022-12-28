@@ -1,4 +1,4 @@
-# ChimeraOS 39 (upcoming)
+# ChimeraOS 39 (Upcoming)
 * Fixed boot failure with Nvidia + certain Intel CPUs
 
 # ChimeraOS 38 (2022-12-28)
