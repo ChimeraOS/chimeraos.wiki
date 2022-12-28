@@ -2,6 +2,12 @@
 * Fixed boot failure with Nvidia + certain Intel CPUs
 
 # ChimeraOS 38 (2022-12-28)
+## Main Components
+- Kernel version: 6.1.1-arch1
+- Mesa version: 22.3.1 (patched for ANV compatibility with Gamescope)
+- Nvidia driver version: 525.60.11
+
+## Fixes and improvements
 * Improved Intel GPU driver support for Gamepad/Deck UI
 * AOKZOE A1 screen orientation and resolution fixes
 * OneXPlayer Mini Pro screen orientation and resolution fixes
