@@ -1,17 +1,15 @@
-# ChimeraOS 38 (Upcoming) (Testing)
-* Updated to kernel 6.1.1 from Archlinux.
-* Patched mesa 22.3.1 to fix Intel driver gamescope issues.
+# ChimeraOS 39 (upcoming)
+* Fixed boot failure with Nvidia + certain Intel CPUs
+
+# ChimeraOS 38 (2022-12-28)
+* Improved Intel GPU driver support for Gamepad/Deck UI
 * AOKZOE A1 screen orientation and resolution fixes
 * OneXPlayer Mini Pro screen orientation and resolution fixes
-* External drivers formatted in NTFS filesystem now use `ntfs3-ng` driver allowing them to be mounted seamlessly
-* Added `fuse2` package for better AppImage compatibility
-* Added some Template files for use in desktop mode to ease plain text file creation (text and conf files)
-* Package mirror is now frozen by default to the build date. Would prevent the image to be too broken if unlocked 
-* Added `hhfc` for fan control (disabled and unconfigured). Enabling it will require user configuration
-* Fixed boot failure with Nvidia + certain Intel CPUs (will not take effect until the next release or until the system is re-installed)
-* HandyGCCS: Added controller support for GPD WinMax2, OXP Mini Pro, Abernic Win600, and AOKZOE A1 devices.
-* steam-removable-media: Added support for "Format SD Card" button in the Steam GamepadUI.
-* steam-removable-media: Fixed a bug that was causing SD card automount to fail at boot.
+* Improved support for external NTFS drives
+* Fixed AppImages failing to start
+* Added controller support for GPD WIN Max 2, OneXPlayer Mini Pro, Anbernic Win600, and AOKZOE A1 devices
+* Added support for the "Format SD Card" button in Steam Gamepad/Deck UI
+* Fixed a bug that was causing SD card auto-mount to fail at boot
 
 # ChimeraOS 37 (2022-11-22)
 
