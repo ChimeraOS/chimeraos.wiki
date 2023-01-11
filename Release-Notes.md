@@ -1,5 +1,10 @@
 # ChimeraOS 39 (Upcoming)
 * Fixed boot failure with Nvidia + certain Intel CPUs
+* HandyGCCS: Swapped default mapping for QAM and Guide buttons on OXP and AOKZOE devices. Guide will now activate on a short press of the "orange/yellow" key.
+* HandyGCCS: Improved stuttering for gyro controls on supported devices.
+* Removable media will now be checked for compatibility when formatting.
+* Some supported Ryzen APU's will have their T-junction temp set to 95C automatically. This solves overheating issues in some handheld consoles.
+* The split_lock_detect kernel parameter is now set to off by default.
 
 # ChimeraOS 38 (2022-12-28)
 ## Main Components
