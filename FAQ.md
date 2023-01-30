@@ -47,7 +47,7 @@ The installation media is occasionally updated with new hardware support, bug fi
 
 You can use [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) or access the terminal and install additional software manually using flatpak.
 
-You must create a shortcut YAML file which will allow you to specify a banner image, tags, and a specific launch command. See [Steam Tweaks](https://github.com/ChimeraOS/steam-tweaks/blob/master/README.md) for details.
+You must create a shortcut YAML file which will allow you to specify a banner image, tags, and a specific launch command. See the [Chimera README](https://github.com/chimeraOS/chimera#steam-shortcuts-chimera---shortcuts) for details.
 
 Software installed through [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) will automatically appear in the Big Picture UI after a restart.
 
