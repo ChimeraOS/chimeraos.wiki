@@ -147,7 +147,7 @@ Build the image:
 
 `$ docker run --rm -v $(pwd):/workdir -v $(pwd)/output:/output --privileged=true image-builder:latest local_version`
 
-=== Contributing
+=== Contributing & Testing 
 
 There are three channels that are available with ChimeraOS images. Two of them are used for testing and development. Be aware that these are much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
 
