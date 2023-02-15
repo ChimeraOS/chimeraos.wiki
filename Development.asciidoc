@@ -249,7 +249,7 @@ To move a release form `unstable` to `testing`, simply remove the "[UNSTABLE]" t
 To move a release from `testing` to `stable`, simply uncheck the "Set as a pre-release" option on the release.
 
 
-=== Entering BIOS/boot menu for specific devices
+== Entering BIOS/boot menu for specific devices
 
-== OneXPlayer Mini AMD
+=== OneXPlayer Mini AMD
 Press the orange button and volume up button at the OneXPlayer logo at boot.
