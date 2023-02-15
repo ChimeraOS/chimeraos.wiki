@@ -247,3 +247,9 @@ Any of these three options can be used with the `frzr-deploy` command.
 New builds will automatically be put on the `unstable` channel.
 To move a release form `unstable` to `testing`, simply remove the "[UNSTABLE]" text from the release name.
 To move a release from `testing` to `stable`, simply uncheck the "Set as a pre-release" option on the release.
+
+
+=== Entering BIOS/boot menu for specific devices
+
+== OneXPlayer Mini AMD
+Press the orange button and volume up button at the OneXPlayer logo at boot.
