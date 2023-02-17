@@ -1,4 +1,10 @@
 # ChimeraOS 39 (Upcoming)
+* Switch to Gamepad/Deck UI by default
+* Fully Integrate system updates into the Gamepad/Deck UI
+* Preserve non-Steam game shortcuts not created by the Chimera web app
+* Added Nintendo DS support
+* Updated install media
+* Fixed a bug where custom launch options and Steam input settings were not being applied
 * Fixed boot failure with Nvidia + certain Intel CPUs
 * HandyGCCS: Swapped default mapping for QAM and Guide buttons on OXP and AOKZOE devices. Guide will now activate on a short press of the "orange/yellow" key.
 * HandyGCCS: Improved stuttering for gyro controls on supported devices.
