@@ -159,3 +159,9 @@ Some Linux distribution disable mDNS by default, please refer to your distributi
 ==== [[mdns-workaround]] Workaround
 
 Instead of using the `http://chimeraos.local` URL, you can replace `chimeraos.local` by the LAN IP address of your ChimeraOS box. To find it out, go into the settings menu in Steam. Example : `http://192.168.0.16`
+
+== Aya Neo Air audio out of phase/sounds strange
+At the command line, run the following command:
+`systemctl --user enable --now aya-air-audio.service`
+
+Now in the Steam Audio settings, select the "AYANEO" output device.
