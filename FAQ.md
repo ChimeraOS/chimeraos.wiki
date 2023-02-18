@@ -3,7 +3,7 @@
 
 ChimeraOS is a Linux-based PC operating system designed for a game console experience.
 
-It runs Steam Big Picture Mode, allowing you to play most of your Steam library, but also allows you to install and play many non-Steam games through the built-in Chimera web app. There is also the option of running the new [Steam Deck UI](#how-can-i-access-the-new-steam-deck-ui-or-the-desktop). 
+It runs Gamepad UI, the same interface used by the Steam Deck, allowing you to play most of your Steam library, but also allows you to install and play many non-Steam games through the built-in Chimera web app.
 
 ## What distro is ChimeraOS based on?
 
@@ -49,11 +49,7 @@ You can use [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md
 
 You must create a shortcut YAML file which will allow you to specify a banner image, tags, and a specific launch command. See the [Chimera README](https://github.com/chimeraOS/chimera#steam-shortcuts-chimera---shortcuts) for details.
 
-Software installed through [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) will automatically appear in the Big Picture UI after a restart.
-
-Keep in mind that most desktop applications will be difficult if not impossible to use in Big Picture Mode. Only games or other similar software will work. Desktop applications work better in the Steam Deck UI and the desktop mode.
-
-Adding shortcuts through the "Add Library Shortcut" from the Settings screen will not work if you have installed any games/shortcuts through [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) or have manually created a YAML shortcut file as these methods override any existing shortcuts.
+Software installed through [Chimera](https://github.com/ChimeraOS/chimera/blob/master/README.md) will automatically appear in the Steam UI after a restart.
 
 ## What is the Chimera app?
 
@@ -63,7 +59,7 @@ It also functions as a handy remote control for your ChimeraOS box when used fro
 
 ## How can I access the Chimera app?
 
-The Chimera app can be accessed from a web browser on another device by navigating to http://chimeraos.local or the IP address of your ChimeraOS machine. You can obtain the IP address of your ChimeraOS machine by navigating to Settings -> Network in the Steam Big Picture interface. 
+The Chimera app can be accessed from a web browser on another device by navigating to http://chimeraos.local or the IP address of your ChimeraOS machine. You can obtain the IP address of your ChimeraOS machine by navigating to Settings -> Internet, then selecting your active network connection. 
 
 ## Where are the installation files from games installed via the Chimera app?
 
@@ -89,6 +85,7 @@ These files are located under `${HOME}/.local/share/chimera/content/gog`. The ga
     Neo Geo *
     Nintendo
     Nintendo 64
+    Nintendo DS
     PlayStation *
     PlayStation 2
     PlayStation Portable
@@ -121,7 +118,7 @@ Steam must be restarted to pick up the new games. You can do that through the Ac
 
 ## How can I update my ChimeraOS system?
 
-System updates are automatically downloaded in the background. A system notification will appear when an update has completed downloading. You can restart your system at any time to apply the update.
+A system notification will appear when an update is available. You can also select "Check For Updates" in Settings -> System.
 
 ## How can I access the terminal from ChimeraOS?
 
@@ -169,7 +166,7 @@ You should now be able to connect via JuiceSSH on Android.
 
 ## I have more than one hard drive or solid-state disk, how can I use that for steam games?
 
-Adding additional steam libraries can be done through some simple commands in a TTY. You can access a TTY either by pressing ```ctrl+alt+f2``` or by setting up SSH as specified above.
+Adding additional steam libraries can be done through some simple commands in a TTY. You can access a TTY either by pressing ```ctrl+alt+f3``` or by setting up SSH as specified above.
 
 **Supported media types**
 
@@ -213,20 +210,6 @@ If you have an existing EXT partition you wish to add as a steam library, or a d
 ```/usr/lib/media-support/init-media.sh sdb3```
 This will mount the partition and initialize it as a steam library
 - Note: If you wish to use an existing library the ```steamapps``` folder but be at the root level of the partition you wish to use.
-
-## Why is the Steam Deck UI not the default in ChimeraOS?
-
-ChimeraOS has support for a broad range of devices and manufacturers. To ensure continued stability, we only release new features when we are able to support them across as many devices as possible. While it can technically launch with the old SteamOS Compositor, the new Steam Deck UI is only fully supported with the gamescope compositor. Currently, only AMD hardware is able to fully leverage gamescope without limitations. Intel has some support, but it is on a case-by-case basis. Nvidia is missing some required features in their Linux driver to enable the use of gamescope at all. Additionally, gamescope and the Steam Deck UI are still undergoing frequent development changes that can and have broken functionality for some devices. Only once all major hardware vendors are able to support gamescope and development is stable will ChimeraOS be able to support setting the Steam Deck UI as default.
-
-## How can I access the new Steam Deck UI or the desktop?
-
-ChimeraOS comes with a session-switching script that allows for simple transitions to the different interfaces. Switching interfaces will persist until you run the chimera-session script again. 
-
-To access the new Steam Deck UI it is recommended that you have an AMD GPU or APU. Intel has some limitations and only works on some hardware, while Nvidia is not currently supported at all. Run ```chimera-session gamepadui``` from a terminal to switch. 
-
-To switch to the desktop mode, run ```chimera-session desktop``` from a terminal. The desktop mode can also be accessed from the Power menu in the Steam Deck UI.
-
-To return to the original big picture mode run ```chimera-session bigpicture``` from a terminal.
 
 ## How can I help test ChimeraOS?
 
