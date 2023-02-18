@@ -7,14 +7,7 @@ See [our download page](https://chimeraos.org/download) for system requirements,
 
 Once installation is complete and the computer is restarted, you will be presented with some basic setup screens after which you will need to log in to Steam.
 
-Once logged in to Steam, you will be presented with Big Picture Mode.
-
-
-# Steam Deck experience
-
-For those who have an AMD GPU and want to have the Steam Deck experience instead of the default Big Picture Mode, you will have to [get to a command line terminal](https://github.com/ChimeraOS/chimeraos/wiki/Troubleshooting#-how-can-i-access-a-shell) and run `chimera-session gamepadui`. Once this is done, the Gamepad/Deck UI will be used even after a reboot.
-
-Gamepad UI is currently very buggy on Nvidia and Intel GPUs and is not recommended for use. Once this situation improves, Gamepad UI will become the default user interface in ChimeraOS.
+Once logged in to Steam, you will be presented with Gamepad/Deck UI.
 
 
 # Steam games
@@ -48,8 +41,6 @@ Flathub is the app store used by ChimeraOS and many other Linux-based operating 
 
 Consult our [compatibility page](https://chimeraos.org/games) for details on how well specific software is expected to work.
 
-Note that many desktop applications will only work in Desktop mode or with Gamepad/Deck UI. Big Picture Mode has some severe limitations and bugs when it comes to handling multiple windows and using the mouse in non-fullscreen applications.
-
 
 # Emulation
 
@@ -74,6 +65,7 @@ Emulators for the following retro consoles are included and supported out of the
  - Neo Geo
  - Nintendo
  - Nintendo 64
+ - Nintendo DS
  - PlayStation
  - PlayStation 2
  - PlayStation Portable
