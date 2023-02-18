@@ -1,4 +1,4 @@
-# ChimeraOS 39 (Upcoming)
+# ChimeraOS 39 (2023-02-17)
 
 ## Main Components
 - Kernel version: 6.1.11
