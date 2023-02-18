@@ -5,7 +5,11 @@
 * Added Nintendo DS support
 * Updated install media with new system repair/recovery functionality
 * Fixed a bug where custom launch options and Steam input settings were not being applied
+* Stability improvements to Hogwarts Legacy and possibly other games
+* Fixed some issues with Flatpak desktop integration
+* Added boot/splash animation (by Mark Tolle)
 * Fixed boot failure with Nvidia + certain Intel CPUs
+* Improvements to Intel GPU compatibility
 * HandyGCCS: Swapped default mapping for QAM and Guide buttons on OXP and AOKZOE devices. Guide will now activate on a short press of the "orange/yellow" key.
 * HandyGCCS: Improved stuttering for gyro controls on supported devices.
 * Removable media will now be checked for compatibility when formatting.
