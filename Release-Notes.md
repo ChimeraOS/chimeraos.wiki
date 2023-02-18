@@ -1,4 +1,11 @@
 # ChimeraOS 39 (Upcoming)
+
+## Main Components
+- Kernel version: 6.1.11
+- Mesa version: 22.3.4 (patched for ANV compatibility with Gamescope)
+- Nvidia driver version: 525.89.02
+
+## Fixes and improvements
 * Switch to Gamepad/Deck UI by default
 * Fully Integrate system updates into the Gamepad/Deck UI
 * Preserve non-Steam game shortcuts not created by the Chimera web app
@@ -18,7 +25,7 @@
 
 # ChimeraOS 38 (2022-12-28)
 ## Main Components
-- Kernel version: 6.1.1-arch1
+- Kernel version: 6.1.1
 - Mesa version: 22.3.1 (patched for ANV compatibility with Gamescope)
 - Nvidia driver version: 525.60.11
 
