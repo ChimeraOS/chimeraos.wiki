@@ -3,7 +3,6 @@
 |                                   | ChimeraOS          | SteamOS 3.x        | HoloISO                |
 | --------------------------------- | ------------------ | ------------------ | ---------------------- |
 | Based on                          | Arch Linux         | Arch Linux         | SteamOS 3.x/Arch Linux |
-| Default UI                        | Big Picture Mode   | Gamepad UI         | Gamepad UI             |
 | Desktop                           | Gnome              | KDE Plasma         | KDE Plasma             |
 | Atomic updates                    | :heavy_check_mark: | :heavy_check_mark: | :x:                    |
 | Read-write root filesystem        | :x:                | :x:                | :heavy_check_mark:     |
@@ -24,7 +23,6 @@
 
 ## ChimeraOS
  - Arch Linux based.
- - Defaults to Big Picture Mode with the ability to switch to Gamepad/Deck UI via a terminal command.
  - Uses Gnome for desktop mode.
  - Uses an A/B atomic update system for stable updates.
  - Uses a read-only file system with an option to temporarily switch to read-write mode via a terminal command.
@@ -43,7 +41,6 @@
 
 ## SteamOS 3.x
  - Arch Linux based.
- - Defaults to Gamepad/Deck UI with no option for Big Picture Mode.
  - Uses KDE Plasma for desktop mode.
  - Uses an A/B atomic update system for stable updates (differs in the underlying implementation).
  - Uses a read-only file system with an option to temporarily switch to read-write mode via a terminal command.
@@ -62,7 +59,6 @@
 
 ## [HoloISO](https://github.com/theVakhovskeIsTaken/holoiso)
  - SteamOS 3.x/Arch Linux based.
- - Defaults to Gamepad/Deck UI.
  - Uses KDE Plasma for desktop mode.
  - Does not use an A/B atomic update system. This could potentially lead to a broken system in the future if there is an update that cannot be applied automatically. This problem is exacerbated when using any packages from the Arch Linux repos.
  - Does not use a read-only file system, allowing for the potential use of the Arch Linux repos. However, doing so comes with a high risk of breaking your system.
