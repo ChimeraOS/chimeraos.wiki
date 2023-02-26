@@ -75,7 +75,7 @@ steam-runtime --reset
 
 If that still doesn't work, try this command:
 ```
-rm ~/.local/share/Steam/config/config.vdf
+rm ~/.steam/steam/config/config.vdf
 ```
 
 WARNING: This will clear your login credentials and general configs, so you will need to adjust your preferences again after doing this.
