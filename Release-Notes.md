@@ -1,3 +1,16 @@
+# ChimeraOS 40 (Upcoming)
+
+## Main Components
+- Mesa version: 23.0.0 (patched for ANV compatibility with Gamescope)
+
+## Fixes and improvements
+* Added xorg desktop session option
+* Automatic disk mounting has been improved in desktop mode. Disks will now mount to /run/user/gamer/<Disk UUID>.
+* Wake on USB will now be automatically enabled when a gamepad is plugged in.
+* HandyGCCS: Added full controller support for AYANEO 2 and AYANEO Geek models.
+* Added Citra, Mesen-S, and ProSystem libretro cores.
+* Fixed a bug where selecting a session other than the default would not persist after a reboot.
+
 # ChimeraOS 39 (2023-02-17)
 
 ## Main Components
