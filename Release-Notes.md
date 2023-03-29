@@ -1,15 +1,25 @@
 # ChimeraOS 40 (Upcoming)
 
 ## Main Components
+- Kernel version: 6.1.21
 - Mesa version: 23.0.0 (patched for ANV compatibility with Gamescope)
+- Nvidia driver version: 530.41.03
 
 ## Fixes and improvements
-* Added xorg desktop session option
-* Automatic disk mounting has been improved in desktop mode. Disks will now mount to /run/user/gamer/<Disk UUID>.
+* Added an Xorg desktop session option.
+* Fixed automatic disk mounting in desktop mode.
 * Wake on USB will now be automatically enabled when a gamepad is plugged in.
 * HandyGCCS: Added full controller support for AYANEO 2 and AYANEO Geek models.
-* Added Citra, Mesen-S, and ProSystem libretro cores.
-* Fixed a bug where selecting a session other than the default would not persist after a reboot.
+* Added support for Super Game Boy and Atari 7800.
+* Fixed a bug where session changes would not persist after a reboot.
+* Fixed a bug where game configuration tweaks were not being applied on first boot.
+* Reduced network timeouts in the game configuration downloader to avoid taking too long in poor network conditions.
+* Switched to the systemd-boot bootloader for new installations. BIOS/legacy installations are no longer supported.
+* Added a migrations framework to the system updater in preparation for migrating existing installations to systemd-boot in the next release.
+* Fixed Steam Deck failing to boot.
+* Fixed Steam Deck audio.
+* Switched to PCSX2 for PlayStation 2 games.
+* Added the ability to override the exe file used to launch GOG games. WarCraft II now works.
 
 # ChimeraOS 39 (2023-02-17)
 
