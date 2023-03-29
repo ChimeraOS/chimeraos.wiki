@@ -1,24 +1,32 @@
 # ChimeraOS 40 (Upcoming)
 
+## IMPORTANT NOTICE
+Please upgrade to ChimeraOS 40 as soon as possible. This update is **REQUIRED** in order to gain migration support and move to a new bootloader during the upgrade to ChimeraOS 41 when it is released. Failing to upgrade to ChimeraOS 40 before upgrading to ChimeraOS 41 **WILL RESULT IN AN UNBOOTABLE SYSTEM**.
+
+The Arch Linux 6.2 kernel no longer supports the syslinux bootloader used by ChimeraOS.
+We will be migrating all ChimeraOS installations to the systemd-boot bootloader during the update to ChimeraOS 41.
+Due to this change, legacy/BIOS installations are no longer supported and will not be able to upgrade past ChimeraOS 40. Please re-install your system with the latest install media if you are using BIOS/legacy boot.
+
+
 ## Main Components
 - Kernel version: 6.1.21
 - Mesa version: 23.0.0 (patched for ANV compatibility with Gamescope)
 - Nvidia driver version: 530.41.03
 
 ## Fixes and improvements
-* Added an Xorg desktop session option.
-* Fixed automatic disk mounting in desktop mode.
-* Wake on USB will now be automatically enabled when a gamepad is plugged in.
-* HandyGCCS: Added full controller support for AYANEO 2 and AYANEO Geek models.
-* Added support for Super Game Boy and Atari 7800.
-* Fixed a bug where session changes would not persist after a reboot.
-* Fixed a bug where game configuration tweaks were not being applied on first boot.
-* Reduced network timeouts in the game configuration downloader to avoid taking too long in poor network conditions.
 * Switched to the systemd-boot bootloader for new installations. BIOS/legacy installations are no longer supported.
 * Added a migrations framework to the system updater in preparation for migrating existing installations to systemd-boot in the next release.
+* Switched to PCSX2 emulator core for PlayStation 2 games. A BIOS file is now required.
+* Added support for Super Game Boy and Atari 7800 games.
 * Fixed Steam Deck failing to boot.
 * Fixed Steam Deck audio.
-* Switched to PCSX2 for PlayStation 2 games.
+* Added full controller support for AYANEO 2 and AYANEO Geek models via HandyGCCS.
+* Reduced network timeouts in the game configuration downloader to avoid taking too long in poor network conditions.
+* Fixed automatic disk mounting in desktop mode.
+* Wake on USB will now be automatically enabled when a gamepad is plugged in.
+* Fixed a bug where session changes would not persist after a reboot.
+* Added an Xorg desktop session option.
+* Fixed a bug where game configuration tweaks were not being applied on first boot.
 * Added the ability to override the exe file used to launch GOG games. WarCraft II now works.
 
 # ChimeraOS 39 (2023-02-17)
