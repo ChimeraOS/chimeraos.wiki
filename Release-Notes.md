@@ -1,4 +1,4 @@
-# ChimeraOS 40 (Upcoming)
+# ChimeraOS 40 (2023-03-29)
 
 ## IMPORTANT NOTICE
 Please upgrade to ChimeraOS 40 as soon as possible. This update is **REQUIRED** in order to gain migration support and move to a new bootloader during the upgrade to ChimeraOS 41 when it is released. Failing to upgrade to ChimeraOS 40 before upgrading to ChimeraOS 41 **WILL RESULT IN AN UNBOOTABLE SYSTEM**.
