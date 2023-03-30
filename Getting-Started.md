@@ -102,4 +102,4 @@ However, when entering the name, you must omit the file extension.
 
 The final filename of the BIOS file is a combination of the name entered when uploading the file, plus the extension of the uploaded file itself. This combined file name must match what the emulator is expecting.
 
-Some BIOSes are region-specific, in whihc case you must upload the BIOS for each region you will be using ROMs for. 
+Some BIOSes are region-specific, in which case you must upload the BIOS for each region you will be using ROMs for. 
