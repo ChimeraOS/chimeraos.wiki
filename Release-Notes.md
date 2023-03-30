@@ -21,7 +21,7 @@ Due to this change, legacy/BIOS installations are no longer supported and will n
 * Fixed Steam Deck failing to boot.
 * Fixed Steam Deck audio.
 * Added full controller support for AYANEO 2 and AYANEO Geek models via HandyGCCS.
-* Reduced network timeouts in the game configuration downloader to avoid taking too long in poor network conditions.
+* Reduced network timeouts in the game configuration downloader to avoid connection hangs in poor network conditions.
 * Fixed automatic disk mounting in desktop mode.
 * Wake on USB will now be automatically enabled when a gamepad is plugged in.
 * Fixed a bug where session changes would not persist after a reboot.
