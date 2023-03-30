@@ -53,6 +53,7 @@ Emulators for the following retro consoles are included and supported out of the
  - 3DO
  - Arcade
  - Atari 2600
+ - Atari 7800
  - Dreamcast
  - Game Boy
  - Game Boy Advance
@@ -71,6 +72,7 @@ Emulators for the following retro consoles are included and supported out of the
  - PlayStation Portable
  - Saturn
  - Sega/Mega CD
+ - Super Game Boy
  - Super Nintendo
  - TurboGrafx-16/PC Engine
 
@@ -90,10 +92,14 @@ The following retro console platforms require BIOS files to function. Follow the
  - [3DO](https://docs.libretro.com/library/opera/#bios)
  - Neo Geo
  - [PlayStation](https://docs.libretro.com/library/beetle_psx_hw/#bios)
+ - [Playstation 2](https://docs.libretro.com/library/pcsx2/#bios)
  - [Saturn](https://docs.libretro.com/library/kronos/#bios)
  - [Sega/Mega CD](https://docs.libretro.com/library/genesis_plus_gx/#bios)
+ - [Super Game Boy](https://docs.libretro.com/library/mesen-s/#bios) - Only SGB2.sfc is needed
 
 BIOS files must be uploaded under their respective platforms just as if they were games.
-However, when entering the name, you must omit the file extension.
+However, when entering the name, you must omit the file extension. 
 
 The final filename of the BIOS file is a combination of the name entered when uploading the file, plus the extension of the uploaded file itself. This combined file name must match what the emulator is expecting.
+
+Some BIOSes are region-specific, in whihc case you must upload the BIOS for each region you will be using ROMs for. 
