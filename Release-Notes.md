@@ -14,7 +14,7 @@ Due to this change, legacy/BIOS installations are no longer supported and will n
 
 ## Fixes and improvements
 - Fixed Steam failing to start with some displays at 4K when using AMD GPUs
-- Fixed automatic mounting of secondary storage devices
+- Fixed formatting and mounting of secondary storage devices in Steam
 
 
 # ChimeraOS 40 (2023-03-29)
