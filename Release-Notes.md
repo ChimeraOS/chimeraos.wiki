@@ -1,12 +1,23 @@
-# ChimeraOS 40 (2023-03-29)
+# ChimeraOS 41 (2023-03-30)
 
 ## IMPORTANT NOTICE
-Please upgrade to ChimeraOS 40 as soon as possible. This update is **REQUIRED** in order to gain migration support and move to a new bootloader during the upgrade to ChimeraOS 41 when it is released. Failing to upgrade to ChimeraOS 40 before upgrading to ChimeraOS 41 **WILL RESULT IN AN UNBOOTABLE SYSTEM**.
+Please upgrade to ChimeraOS 41 as soon as possible. This update is **REQUIRED** in order to gain migration support and move to a new bootloader during the upgrade to ChimeraOS 42 when it is released. Failing to upgrade to ChimeraOS 41 before upgrading to ChimeraOS 42 **WILL RESULT IN AN UNBOOTABLE SYSTEM**.
 
 The Arch Linux 6.2 kernel no longer supports the syslinux bootloader used by ChimeraOS.
-We will be migrating all ChimeraOS installations to the systemd-boot bootloader during the update to ChimeraOS 41.
-Due to this change, legacy/BIOS installations are no longer supported and will not be able to upgrade past ChimeraOS 40. Please re-install your system with the latest install media if you are using BIOS/legacy boot.
+We will be migrating all ChimeraOS installations to the systemd-boot bootloader during the update to ChimeraOS 42.
+Due to this change, legacy/BIOS installations are no longer supported and will not be able to upgrade past ChimeraOS 41. Please re-install your system with the latest install media if you are using BIOS/legacy boot.
 
+## Main Components
+- Kernel version: 6.1.21
+- Mesa version: 22.3.4 (patched for ANV compatibility with Gamescope)
+- Nvidia driver version: 530.41.03
+
+## Fixes and improvements
+- Fixed Steam failing to start with some displays at 4K when using AMD GPUs
+- Fixed automatic mounting of secondary storage devices
+
+
+# ChimeraOS 40 (2023-03-29)
 
 ## Main Components
 - Kernel version: 6.1.21
@@ -15,7 +26,7 @@ Due to this change, legacy/BIOS installations are no longer supported and will n
 
 ## Fixes and improvements
 * Switched to the systemd-boot bootloader for new installations. BIOS/legacy installations are no longer supported.
-* Added a migrations framework to the system updater in preparation for migrating existing installations to systemd-boot in the next release.
+* Added a migrations framework to the system updater in preparation for migrating existing installations to systemd-boot in a future release.
 * Switched to PCSX2 emulator core for PlayStation 2 games. A BIOS file is now required.
 * Added support for Super Game Boy and Atari 7800 games.
 * Fixed Steam Deck failing to boot.
