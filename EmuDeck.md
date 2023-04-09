@@ -10,3 +10,5 @@ To install EmuDeck on ChimeraOS:
 2. Open a terminal window using the Console application.
 3. Paste the following into the Console window and hit enter: `curl -L https://raw.githubusercontent.com/dragoonDorise/EmuDeck/main/install.sh | bash`
 4. Follow the instructions in the EmuDeck application/installer
+
+NOTE: Launching Steam ROM Manager from the Desktop menu does not work, launch Steam ROM Manager from the EmuDeck application as a workaround.
