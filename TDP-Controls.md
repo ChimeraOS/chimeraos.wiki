@@ -34,7 +34,7 @@ For now, the best option is to use Decky Loader and the PowerControl plugin. Ins
 > 1. Command 2: sudo su
 > 1. Hit enter, then enter the password 'gamer' if prompted
 > 1. Command 3: tar -xvzf PowerControl.tar.gz -C homebrew/plugins/
-1. **CRITICAL GATE**: You should see a long list of files being extract
+1. **CRITICAL GATE**: You should see a long list of files being extracted
 > 1. If you don't or have an error type "rm -r PowerControl.tar.gz" and hit enter
 > 1. Then Go to The start of this guide and make sure that in command 1 above has ZERO typos.
 1. If successful, we're good to go!
@@ -52,7 +52,7 @@ For now, the best option is to use Decky Loader and the PowerControl plugin. Ins
 > 1. Command 2: sudo su
 > 1. Hit enter, then enter the password 'gamer' if prompted
 > 1. Command 3: tar -xvzf PowerControl.tar.gz -C homebrew/plugins/
-1. **CRITICAL GATE**: You should see a long list of files being extract
+1. **CRITICAL GATE**: You should see a long list of files being extracted
 > 1. If you don't or have an error type "rm -r PowerControl.tar.gz" and hit enter
 > 1. Then Go to The start of this guide and make sure that in command 1 above has ZERO typos.
 1. If successful, we're good to go!
