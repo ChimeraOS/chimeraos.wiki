@@ -8,6 +8,5 @@ The installation instructions on the EmuDeck website do not work on ChimeraOS.
 To install EmuDeck on ChimeraOS:
 1. Switch to Desktop Mode.
 2. Open a terminal window using the Console application.
-3. Run the following command:
-`curl -L https://raw.githubusercontent.com/dragoonDorise/EmuDeck/main/install.sh | bash`
+3. Run the following command: `curl -L https://raw.githubusercontent.com/dragoonDorise/EmuDeck/main/install.sh | bash`
 4. Follow the instructions in the EmuDeck application/installer
