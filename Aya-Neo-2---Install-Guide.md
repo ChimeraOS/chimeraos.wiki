@@ -181,12 +181,12 @@ At this point, you could use the built in Chimera tool but I'm going to skip tha
 A few tweaks are needed to get the best experience out of the AN2 running ChimeraOS.
 
 **Change the default password. DO IT, it's pretty unsafe as it is.**
-> 1. Desktop Mode -> Settings -> Users -> Change the password in there.
-> 1. Don't fuss with changing your username as it's not something that actually fully works.
+1. Desktop Mode -> Settings -> Users -> Change the password in there.
+1. Don't fuss with changing your username as it's not something that actually fully works.
 
 **OpenGamePadUI: it's an open source replacement for the Deck UI.** 
 For now avoid it, it's buggy and not very cohesive but I'm sure it'll be polished soon enough. People will recommend it though and if you want to try it, do this
-> 1. Open Console
+1. Open Console
 > 1. Type 'chimera-session opengamepadui', hit enter
 > 1. Type 'reboot'
 1. If you dislike it or wish to go back to regular steam deck, plug in a keyboard, press CTRL-ALT-F3
@@ -195,21 +195,21 @@ For now avoid it, it's buggy and not very cohesive but I'm sure it'll be polishe
 > 1. Type 'reboot' if you can, if not just wait it out.
 
 **Max volume is low: This is a bug; but I'm not sure it'll get fixed; so fix it yourself.**
-> 1. Go to Desktop Mode
-> 1. Launch the Software Center, search for PulseAudio, Install
-> 1. Launch Pulse Audio from the App Menu
-> 1. Volume Control window opens
-> 1. Go to the Tab Output Device
-> 1. Scroll to Family 17h/19h HD Audio Controller, set volume at 153%
-> > 1. Make sure the lock button is clicked, but make sure the check mark is not clicked
-> > 1. The check mark looks light grey when unclicked.
-> 1. Scroll back up to Echo Cancel Sink and click the Lock + the Check mark
-> 1. Test. Use the volume buttons and see that now your deck sounds louder, the volume goes from 0 to 100% but the baseline volume of the speakers are at 153% max.
+1. Go to Desktop Mode
+1. Launch the Software Center, search for PulseAudio, Install
+1. Launch Pulse Audio from the App Menu
+1. Volume Control window opens
+1. Go to the Tab Output Device
+1. Scroll to Family 17h/19h HD Audio Controller, set volume at 153%
+> 1. Make sure the lock button is clicked, but make sure the check mark is not clicked
+> 1. The check mark looks light grey when unclicked.
+1. Scroll back up to Echo Cancel Sink and click the Lock + the Check mark
+1. Test. Use the volume buttons and see that now your deck sounds louder, the volume goes from 0 to 100% but the baseline volume of the speakers are at 153% max.
 1. Close, go back to Deck UI mode.
 1. (Sometimes it might get busted again if you play with the audio settings, so now you know how to fix it
 
 **Joystick RGB LEDs:** 
 Now this is fixed and you can somewhat toggle the lights on and off. It's a work in progress, so this tweak is optional.
-> 1. Open Desktop Mode -> Console and type "sudo pacman -Sy ayaled"
-> 1. Enter your password (or the default password), hit Y to any prompt
-> 1. Then launch by typing ayaled in console and use the [documentation](https://github.com/Maccraft123/ayaled) here how mess with the lighting.
+1. Open Desktop Mode -> Console and type "sudo pacman -Sy ayaled"
+1. Enter your password (or the default password), hit Y to any prompt
+1. Then launch by typing ayaled in console and use the [documentation](https://github.com/Maccraft123/ayaled) here how mess with the lighting.
