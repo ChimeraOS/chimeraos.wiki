@@ -9,7 +9,7 @@ For now, the best option is to use Decky Loader and the PowerControl plugin. Ins
 
 If you're on V41 and below, you'll need to make sure your boot file is updated
 
-### Updating the Frzr Boot file with an automated script
+### Updating the Frzr Boot file with an automated script for **AMD devices ONLY**
 1. Go to Desktop Mode, and Open console
 1. type in the following commands, sans quotes and enter the password as needed, press Y when prompted. Hit enter after each command.
 > 1. Command 1: git clone https://github.com/ruineka/chimeraos-hack-tools.git
