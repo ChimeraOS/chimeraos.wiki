@@ -1,4 +1,4 @@
-> **Warning**
+> :warning: **Warning**
 >
 > TDP controls for ChimeraOS are still in development. The solution described below is not officially supported, not really recommended, and may not work on your device. It is documented here only because this comes up a lot.
 
