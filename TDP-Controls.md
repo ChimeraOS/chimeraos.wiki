@@ -20,8 +20,8 @@ If you're on V41 and below, you'll need to make sure your boot file is updated
 
 After the device reboots, go back to Desktop Mode, back to the console.
 1. At Console again type the following command
-1. Command: cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_driver
-1. The console should reply back: amd-pstate
+> 1. Command: cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_driver
+> 1. The console should reply back: amd-pstate
 1. **CRITICAL GATE**: If you got this response, then you're on the right track, if not, go back to the beginning this part of the guide.
 
 
