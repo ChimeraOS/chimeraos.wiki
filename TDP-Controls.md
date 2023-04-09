@@ -7,6 +7,27 @@ The TDP controls built into the Steam client are hard coded by Valve for the Ste
 
 For now, the best option is to use Decky Loader and the PowerControl plugin. Installation instructions are detailed below.
 
+If you're on V41 and below, you'll need to make sure your boot file is updated
+
+### Updating the Frzr Boot file with an automated script
+1. Go to Desktop Mode, and Open console
+1. type in the following commands, sans quotes and enter the password as needed, press Y when prompted. Hit enter after each command.
+> 1. Command 1: git clone https://github.com/ruineka/chimeraos-hack-tools.git
+> 1. Command 2: cd chimeraos-hack-tools/hacks
+> 1. Command 3: sudo ./chimeraos-enable-amdpstate.sh
+> 1. Type: "shutdown -r -t 0"
+> 1. Wait 1 minute and your device will reboot fully
+
+After the device reboots, go back to Desktop Mode, back to the console.
+1. At Console again type the following command
+1. Command: cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_driver
+1. The console should reply back: amd-pstate
+1. **CRITICAL GATE**: If you got this response, then you're on the right track, if not, go back to the beginning this part of the guide.
+
+
+***
+
+
 ### **Installing DeckyLoader:**
 
 1. Go to Desktop Mode, Open Console
