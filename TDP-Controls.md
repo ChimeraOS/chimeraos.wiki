@@ -67,22 +67,20 @@ After the device reboots, go back to Desktop Mode, back to the console.
 1. You'll now see the ElectricPlug Icon at the bottom for DeckyLoader, click on it
 1. You'll now see "PowerControl" in there! Success
 1. Tap on it, and now you can change CPU boost, SMT, Core Count, Thermal Power in watts and GPU frequency.
-1. Fan Speed is disabled for now.
 
-**For Aya Neo Air Pro:**
+**PowerControl Upgrade**
+At any point in time the PowerControl plugin may go out of date, so you may need to update it. 
+
+If you're upgrading your version of PowerControl and want to save your per-game profiles.
+**Modify Command 1 (below) that reads "curl -OL xxxxxxxxxx/PowerControl.tar.gz" with the latest version of PowerControl from this repo: https://github.com/oliverchang/PowerControl/releases/
+
+You can run an upgrade using the following steps:
+
+1. Go to Desktop Mode, Open Console
 1. Type the following commands, press Y when prompted, no quotes:
-> 1. Command 1: curl -OL https://github.com/aarron-lee/simple-ryzen-tdp/files/11186329/PowerControl.tar.gz
+> 1. Command 1: 'curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.4/PowerControl.tar.gz' // <-- **REPLACE THE VERSION NUMBER HERE
 > 1. Command 2: sudo su
 > 1. Hit enter, then enter the password 'gamer' if prompted
-> 1. Command 3: tar -xvzf PowerControl.tar.gz -C homebrew/plugins/
-1. **CRITICAL GATE**: You should see a long list of files being extracted
-> 1. If you don't or have an error type "rm -r PowerControl.tar.gz" and hit enter
-> 1. Then Go to The start of this guide and make sure that in command 1 above has ZERO typos.
-1. If successful, we're good to go!
-1. Type: "shutdown -r -t 0"
-1. Wait 1 minute and your device will reboot fully
-
-## Note
-At any point in time the PowerControl plugin may go out of date, so you may need to update it. 
-You can follow the same steps as above, with and just change the command "curl -OL xxxxxxxxxx/PowerControl.tar.gz" with the latest version of PowerControl from this repo: https://github.com/oliverchang/PowerControl/releases/
-
+> 1. Command 3: tar -xvzf PowerControl.tar.gz -C homebrew/plugins/ --overwrite
+> 1. Type: "shutdown -r -t 0"
+1. Wait for Reboot, and you should be good to go.
