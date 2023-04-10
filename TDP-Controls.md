@@ -78,7 +78,7 @@ You can run an upgrade using the following steps:
 
 1. Go to Desktop Mode, Open Console
 1. Type the following commands, press Y when prompted, no quotes:
-> 1. Command 1: 'curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.4/PowerControl.tar.gz' // <-- **REPLACE THE VERSION NUMBER HERE
+> 1. Command 1: 'curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.4/PowerControl.tar.gz' // ^^^ **REPLACE THE VERSION NUMBER IN THIS LINE  ^^^
 > 1. Command 2: sudo su
 > 1. Hit enter, then enter the password 'gamer' if prompted
 > 1. Command 3: tar -xvzf PowerControl.tar.gz -C homebrew/plugins/ --overwrite
