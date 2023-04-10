@@ -48,6 +48,8 @@ After the device reboots, go back to Desktop Mode, back to the console.
 
 ### **Installing PowerControl**
 
+![powercontrol_aya_air](https://user-images.githubusercontent.com/9145965/230819666-1f52f374-6754-4b7f-b781-f12a5bc1865f.jpg)
+
 **For Aya Neo 2 and similar devices:**
 1. Go to Desktop Mode, Open Console
 1. Type the following commands, press Y when prompted, no quotes:
