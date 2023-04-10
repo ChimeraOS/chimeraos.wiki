@@ -53,7 +53,7 @@ After the device reboots, go back to Desktop Mode, back to the console.
 **For Aya Neo 2 and similar devices:**
 1. Go to Desktop Mode, Open Console
 1. Type the following commands, press Y when prompted, no quotes:
-> 1. Command 1: curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.3/PowerControl.tar.gz
+> 1. Command 1: curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.4/PowerControl.tar.gz
 > 1. Command 2: sudo su
 > 1. Hit enter, then enter the password 'gamer' if prompted
 > 1. Command 3: tar -xvzf PowerControl.tar.gz -C homebrew/plugins/
