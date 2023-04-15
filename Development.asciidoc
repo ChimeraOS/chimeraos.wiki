@@ -143,7 +143,7 @@ A local image can be created with the scripts in the utils folder. Be mindfull t
 
 There are two variants:
 
-First options is to do a local build, this compiles everything on your PC both AUR and packages found in pkgs/ folder (recommended)
+First option is to do a local build, this compiles everything on your PC both AUR and packages found in pkgs/ folder (recommended)
 
 `$ (sudo) ./utils/build-full-image-local.sh`
 
@@ -152,9 +152,12 @@ Second option is to do a remote build, this will use a docker container specifie
 `$ (sudo) ./utils/build-full-image-remote.sh`
 
 The build process is staggered in three stages:
-.  Build the docker container with dev tools, install package overrides, and build/install custom packages from pkgs/. Do not do a full system update after this step.
-. Build AUR packages with the environment made in the previous step.
-. Using the environment and built AUR packages the system image is created.
+
+1. Build the docker container with dev tools, install package overrides, and build/install custom packages from pkgs/. Do not do a full system update after this step.
+
+2. Build AUR packages with the environment made in the previous step.
+
+3. Using the environment and built AUR packages the system image is created.
 
 
 Please refer to the comments within these utilities for further information on what it does.
