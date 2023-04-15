@@ -140,24 +140,26 @@ See: https://github.com/ValveSoftware/Proton
 Clone chimeraos repo: https://github.com/ChimeraOS/chimeraos
 
 A local image can be created with the scripts in the utils folder. Be mindfull that the utilities need to be run from the repo root. Depending on the system you use, these utilities could also require super-user rights.
+
 There are two variants:
 
-1. Local build, this compiles everything on your PC both AUR and packages found in pkgs/ folder (recommended)
+First options is to do a local build, this compiles everything on your PC both AUR and packages found in pkgs/ folder (recommended)
 
 `$ (sudo) ./utils/build-full-image-local.sh`
 
-2. Remote build, this will use a docker container specified. This will only require to build the AUR packages. And could help to get an environment that exactly matches a certain build.
+Second option is to do a remote build, this will use a docker container specified. This will only require to build the AUR packages. And could help to get an environment that exactly matches a certain build.
 
 `$ (sudo) ./utils/build-full-image-remote.sh`
 
-The build process is staggered in three stages.
-1 Build the docker container with dev tools, install package overrides, and build/install custom packages from pkgs/.
-Do not do a full system update after this step.
-2 Build AUR packages with the environment made in the previous step.
-3 Using the environment and built AUR packages the system image is created.
+The build process is staggered in three stages:
+.  Build the docker container with dev tools, install package overrides, and build/install custom packages from pkgs/. Do not do a full system update after this step.
+. Build AUR packages with the environment made in the previous step.
+. Using the environment and built AUR packages the system image is created.
 
 
 Please refer to the comments within these utilities for further information on what it does.
+
+
 === Contributing & Testing 
 
 There are three channels that are available with ChimeraOS images. Two of them are used for testing and development. Be aware that these are much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
