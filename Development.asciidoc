@@ -141,17 +141,21 @@ Clone chimeraos repo: https://github.com/ChimeraOS/chimeraos
 
 A local image can be created with the scripts in the utils folder. Be mindfull that the utilities need to be run from the repo root. Depending on the system you use, these utilities could also require super-user rights.
 There are two variants:
-. Local build, this compiles everything on your PC both AUR and packages found in pkgs/ folder (recommended)
+
+1. Local build, this compiles everything on your PC both AUR and packages found in pkgs/ folder (recommended)
+
 `$ (sudo) ./utils/build-full-image-local.sh`
 
-. Remote build, this will use a docker container specified. This will only require to build the AUR packages. And could help to get an environment that exactly matches a certain build.
+2. Remote build, this will use a docker container specified. This will only require to build the AUR packages. And could help to get an environment that exactly matches a certain build.
+
 `$ (sudo) ./utils/build-full-image-remote.sh`
 
 The build process is staggered in three stages.
-. Build the docker container with dev tools, install package overrides, and build/install custom packages from pkgs/.
+1 Build the docker container with dev tools, install package overrides, and build/install custom packages from pkgs/.
 Do not do a full system update after this step.
-. Build AUR packages with the environment made in the previous step.
-. Using the environment and built AUR packages the system image is created.
+2 Build AUR packages with the environment made in the previous step.
+3 Using the environment and built AUR packages the system image is created.
+
 
 Please refer to the comments within these utilities for further information on what it does.
 === Contributing & Testing 
