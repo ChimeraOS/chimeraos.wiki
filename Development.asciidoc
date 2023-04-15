@@ -135,18 +135,25 @@ See: https://github.com/ValveSoftware/Proton
 
 == Setting Up a Development System
 
-=== Building an image
+=== Building an image locally
 
 Clone chimeraos repo: https://github.com/ChimeraOS/chimeraos
 
-Build a docker image to build chimeraos image
+A local image can be created with the scripts in the utils folder. Be mindfull that the utilities need to be run from the repo root. Depending on the system you use, these utilities could also require super-user rights.
+There are two variants:
+. Local build, this compiles everything on your PC both AUR and packages found in pkgs/ folder (recommended)
+`$ (sudo) ./utils/build-full-image-local.sh`
 
-`$ docker build --no-cache -t image-builder:latest .`
+. Remote build, this will use a docker container specified. This will only require to build the AUR packages. And could help to get an environment that exactly matches a certain build.
+`$ (sudo) ./utils/build-full-image-remote.sh`
 
-Build the image:
+The build process is staggered in three stages.
+. Build the docker container with dev tools, install package overrides, and build/install custom packages from pkgs/.
+Do not do a full system update after this step.
+. Build AUR packages with the environment made in the previous step.
+. Using the environment and built AUR packages the system image is created.
 
-`$ docker run --rm -v $(pwd):/workdir -v $(pwd)/output:/output --privileged=true image-builder:latest local_version`
-
+Please refer to the comments within these utilities for further information on what it does.
 === Contributing & Testing 
 
 There are three channels that are available with ChimeraOS images. Two of them are used for testing and development. Be aware that these are much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
