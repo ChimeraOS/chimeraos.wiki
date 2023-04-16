@@ -147,7 +147,8 @@ First option is to do a local build, this compiles everything on your PC both AU
 
 `$ (sudo) ./utils/build-full-image-local.sh`
 
-Second option is to do a remote build, this will use a docker container specified. This will only require to build the AUR packages. And could help to get an environment that exactly matches a certain build.
+Second option is to do a remote build, this will use a docker container specified. As with git, you can choose to have the latest or you can have a specific revision of the container. If you use the container with a certain revision you will have an environment that matches a certain build. `:master` will use the latest revision on the master branch.
+With this method you will only require to build the AUR packages and finally the system image, since the pkgs/ folder is precompiled in the docker container. To use this method run
 
 `$ (sudo) ./utils/build-full-image-remote.sh`
 
