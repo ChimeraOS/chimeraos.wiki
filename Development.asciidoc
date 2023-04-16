@@ -162,6 +162,15 @@ The build process is staggered in three stages:
 
 Please refer to the comments within these utilities for further information on what it does.
 
+=== Installing an Image Locally
+
+FRZR has a feature where you can plug in a flash drive with an image you are wanting to deploy in the `root` directory of the drive. To do this you will want to format the drive as EXT4 (BTRFS should work too) labeled as `FRZR_UPDATE` and copy over the `.tar.gz.xz` file over.
+
+Steps:
+
+1. Format the drive as `EXT4` with the label `FRZR_UPDATE`.
+2. Copy over the `.tar.gz.xz` image you built locally. (You can also use the images from the ChimeraOS repo if you find a need to do so found https://github.com/ChimeraOS/chimeraos/releases[here].) 
+3. Boot into the ChimeraOS installer and once you are dropped into the blue installer screen it is safe to remove the installer boot drive and plug in your `FRZR_UPDATE` drive. (You can keep the install media plugged in and simply add the update drive as well)
 
 === Contributing & Testing 
 
