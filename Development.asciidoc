@@ -292,3 +292,6 @@ ninja -C build/ install
 ```
 
 You will need these packages: `base-devel cmake ninja meson`
+
+
+Also see: https://wiki.archlinux.org/title/Bisecting_bugs_with_Git
