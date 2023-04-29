@@ -279,3 +279,16 @@ To move a release from `testing` to `stable`, simply uncheck the "Set as a pre-r
 
 === OneXPlayer Mini AMD
 Press the orange button and volume up button at the OneXPlayer logo at boot.
+
+
+== Debugging Mesa
+
+Use `downgrade` to test out older versions of `mesa` and `lib32-mesa`.
+
+To build and install `mesa` from git run
+```
+meson setup build/
+ninja -C build/ install
+```
+
+You will need these packages: `base-devel cmake ninja meson`
