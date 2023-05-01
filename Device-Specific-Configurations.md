@@ -13,7 +13,7 @@ There are three main issues with the AOKZOE A1. The audio is distorted, the rota
 ## AYANEO 2
 ### Issue: Unable to control the LED's around the joysticks.
 - Solutions: 
-1.) Enable the systemd unit that controls the LED's.
+1.) (v42+) Enable the systemd unit that controls the LED's.
 1.1) `sudo systemctl enable --now ayaled`
 1.2) See the [ayaled readme](https://github.com/Maccraft123/ayaled) for usage instructions.
 
@@ -26,7 +26,7 @@ There are three main issues with the AOKZOE A1. The audio is distorted, the rota
 This is due to a hardware defect from the factory
 - Identification: [Watch this video.](https://www.youtube.com/watch?v=2NWazG1T7ps) If the in/out of phase sections seem backwards, apply this fix.
 - Solutions:
-1.) Enable the systemd unit that inverts the phase of one speaker.
+1.) (v42+) Enable the systemd unit that inverts the phase of one speaker.
 1.1) `sudo systemctl --user enable --now aya-air-audio`
 1.2) In the audio settings, select the new `AYANEO` device.
 
@@ -41,7 +41,7 @@ This is due to a hardware defect from the factory
 ## AYANEO GEEK
 ### Issue: Unable to control the LED's around the joysticks.
 - Solutions: 
-1.) Enable the systemd unit that controls the LED's.
+1.) (v42+) Enable the systemd unit that controls the LED's.
 1.1) `sudo systemctl enable --now ayaled`
 1.2) See the [ayaled readme](https://github.com/Maccraft123/ayaled) for usage instructions.
 
