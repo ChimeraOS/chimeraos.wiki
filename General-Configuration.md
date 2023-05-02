@@ -1,1 +1,93 @@
-#TODO
+# Introduction
+ChimeraOS's design philosophy is to cast a wide net when it comes to compatibility of hardware. The ability to install on as many configurations as possible sometimes presents the opportunity for conflicts with necessary quirks or workarounds for some devices. As such, these are not normally enabled by default but if well understood they can be included in the image in a disabled state or documented with steps to reproduce. This page attempts to document general quirks and how to enable them.
+
+# TDP Controls 
+
+> :warning: **Warning**
+>
+> TDP control adjustment can have negative affects if set to levels that exceed the power or thermal capacity of your device. Not all device manufacturers have fully functional or entirely reliable thermal cutouts. Excessive settings or faulty manufacturing can have adverse affects on the longevity of your hardware and are used at you own risk
+
+For handheld devices, it can be useful to adjust the amount of power used by the system to help preserve the battery or improve performance over initial settings. To facilitate this there are 
+The TDP controls built into the Steam client UI are hard coded by Valve to a limit of 15W. It uses the same power limit path as dedicated AMD GPU's and thus cannot be enabled in ChimeraOS as it would limit the power of all AMD dedicated GPU's to 15w as well.
+
+There are currently four methods of TDP Control in ChimeraOS:
+- The Chimera App in v42+ has support for controlling the TDP of the AYANEO 2. This is an operational test to see if this way of control is a good path forward.
+- The OpenGamepadUI Sessions can be used with AMD APU's and some Intel iGPU's.
+- The Decky-loader plugin PowerControl can be installed. There are some issues with decky-loader and its plugins breaking due to updates to the UI from Valve.
+- [Simple Ryzen TDP](https://github.com/aarron-lee/simple-ryzen-tdp) can be installed and added as a steam library item.
+
+> In v41 and below, 6800U devices will need `iomem=relaxed` added to their boot parameters. Execute the following commands to update the bootloader.
+```
+mkdir -p /run/media/boot
+mount -L frzr_efi /run/media/boot
+
+sed -i "s/quiet splash/quiet splash loglevel=3 rd.systemd.show_status=auto rd.udev.log_priority=3 ibt=off split_lock_detect=off iomem=relaxed/g" /run/media/boot/loader/entries/frzr.conf
+umount -l /run/media/boot
+rm -r /run/media/boot
+```
+
+## Chimera WebUI
+- Intructions to come
+
+## OpenGamepadUI
+> OpenGamepadUI should be considered early alpha software and is not intended for daily use at this time. If you would like to assist in testing it has been made available in the image for easier switching. Please report any bugs you discover in the #opengamepadui channel on the ChimeraOS Discord or on the [OpenGamepadui Github Issues Page.](https://github.com/ShadowBlip/OpenGamepadUI/issues)
+
+OpengamepadUI supports most AMD APU's and some Intel iGPU's. It is available in v42+ of ChimeraOS
+If available for your hardware it can control the following settings:
+- Toggle CPU Boosting
+- Toggle SMT
+- Set max number of usable cores
+- Adjust Average TDP
+- Adjust peak TDP
+- Adjust Tjunction temperature limit
+- Adjust GPU Min/Max Clock
+- Adjust screen brightness
+- Adjust screen saturation
+- Adjust audio levels
+
+The software will automatically detect and enable any detected capabilities.
+
+### Selecting a session
+* From a TTY, `chimera-session gamepadui-with-qam` provides the Steam Big Picture UI with an additional overlay. This is a transitional mode while we work on getting OpenGamepadUI feature complete. For many handhelds a button has been mapped on the built in controller to open the overlay. If using a controller the button combination `guide + b` will open the overlay.
+* From a TTY, `chimera-session opengamepadui` provides a full replacement UI. It is intended as a multi-library launcher ecosystem with built in plugin support. Currently only the Steam plugin is available, but GOG and EGS are in development with plans for emulator support as well. This session also allows for updates to the client without the need for full OS releases.
+
+## PowerControl with DeckyLoader
+> ⚠️ **Warning**
+> PowerControl only works on AMD APU's. It will not detect the limits of your hardware so use caution as unsafe TDP levels can be set.
+Due to DeckyLoaders method of patching the SteamDeck UI it can break frequently and require the loader and the plugins to require updates. As a result, ChimeraOS does not recommend using these tools. 
+
+The following options are available for adjustment in PowerControl:
+- Toggle CPU boost
+- Toggle SMT
+- Adjust Core Count
+- Adjsut TDP
+- Adjust GPU frequency
+
+### Install DeckyLoader
+Follow the [Deky-Loader installation guide](https://github.com/SteamDeckHomebrew/decky-loader#-installation) on their Github.
+
+### Install PowerControl
+
+![powercontrol_aya_air](https://user-images.githubusercontent.com/9145965/230819666-1f52f374-6754-4b7f-b781-f12a5bc1865f.jpg)
+
+Navigate to https://github.com/oliverchang/PowerControl/releases/ and identify the latest release. In the example below the latest release was v0.0.4. Adjust the `curl` command below as necessary to install the latest version.
+- Enter a TTY and enter the following commands:
+```
+curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.4/PowerControl.tar.gz
+tar -xvzf PowerControl.tar.gz -C homebrew/plugins/
+reboot
+```
+- Once back in the Steam Deck UI open the Quick Access Menu, either by pressing `guide + A`
+- An ElectricPlug Icon will be present at the bottom for DeckyLoader, highlight it and press `A`
+- PowerControl will now be present in the DeckyLoader list.
+
+### Update PowerControl
+If an update is released you will need to update it manually. Use the following steps:
+```
+curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.4/PowerControl.tar.gz
+tar -xvzf PowerControl.tar.gz -C homebrew/plugins/ --overwrite
+reboot
+```
+
+## Simple Ryzen TDP
+Follow the [Installation Guide](https://github.com/aarron-lee/simple-ryzen-tdp#installation) on the Simple Ryzen TDP Github.
