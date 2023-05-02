@@ -78,7 +78,7 @@ curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.4/Po
 tar -xvzf PowerControl.tar.gz -C homebrew/plugins/
 reboot
 ```
-- Once back in the Steam Deck UI open the Quick Access Menu, either by pressing `guide + A`
+- Once back in the Steam Deck UI open the Quick Access Menu, either by pressing `guide + A` or if it is a device managed by HandyGCCS there is likely a dedicated QAM button.
 - An ElectricPlug Icon will be present at the bottom for DeckyLoader, highlight it and press `A`
 - PowerControl will now be present in the DeckyLoader list.
 
