@@ -1,3 +1,38 @@
+# ChimeraOS 42 (Upcoming)
+
+## Main Components
+- Kernel version: 
+- Mesa version: 23.0.2
+- Nvidia driver version: 
+
+## Fixes and improvements
+- Removed Old Big Picture Mode session and steamos-compositor-plus. It served us well. *Valeo.*
+- Formatting and mounting of all secondary storage devices has been fixed. For real this time.
+- Improved the usability and aesthetics of the disk management utility in the chimera app
+- Added controller support for GPD Win4. (HandyGCCS)
+- The Chimera App can now be launched locally on the AYANEO 2 using the LC button. (HandyGCCS)
+- The Chimera App can now be launched locally from the desktop.
+- Fixed a race condition with suspend that could cause a device to immediately re-suspend after wake. (HandyGCCS)
+- Fixed a bug on AYANEO 2 and AYANEO Geek devices that could cause duplicate key-presses. (HandyGCCS)
+- Fixed some issues with button mapping in RetroArch emulators for devices managed by HandyGCCS.
+- Updated the device-quirks script for the AOKZOE A1 for systemd-boot. See the [guide](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations#aokzoe-a1) on usage.
+- Added two experimental sessions for OpenGamepadUI. These sessions should be considered alpha software and are included for testing purposes only. They are not currently recommended for "daily driving".
+- Added the AYALED service for control of LED's on AYANEO AIR, AIR Pro, 2, and GEEK devices. See the [guide](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations) for usage.
+- Devices detected as joysticks will now automatically enable wake on USB. This works for most devices, but not all. Known exceptions include the Steam Controller and Bluetooth Controllers.
+- Fixed a bug where Mangohud would display in the center of the screen for left-rotated displays.
+- Switched from sudo to polkit for brightness control.
+- Added yay AUR helper for simpler troubleshooting and development usage. The filesystem must be unlocked in order to use yay and it is not recommended for general usage in ChimeraOS.
+- Exposed fan control support for AYANEO2 and AYANEO Geek in sysfs via the oxp-sensors-dkms driver.
+
+
+## New Sessions Details
+As mentioned above, OpenGamepadUI should be considered early alpha software and is not intended for daily use at this time. If you would like to assist in testing they have been made available in the image for easier switching. Please report any bugs you discover in the #opengamepadui channel on the ChimeraOS Discord or on the [OpenGamepadui Github Issues Page.](https://github.com/ShadowBlip/OpenGamepadUI/issues)
+
+### Usage
+* From a TTY, `chimera-session gamepadui-with-qam` provides the Steam Big Picture UI with an additional overlay. This is a transitional mode while OpenGamepadUI Works on becoming feature complete. There is a plugin bar that adds some functionality, like Saturation, TDP and other power tools for most AMD APU's and a limited number of Intel iGPU's.
+* From a TTY, `chimera-session opengamepadui` provides a full replacement UI. It is intended as a multi-library launcher ecosystem with built in plugin support. Currently only the Steam plugin is available, but GOG and EGS are in development with plans for emulator support as well.
+
+
 # ChimeraOS 41 (2023-03-30)
 
 ## IMPORTANT NOTICE
