@@ -17,10 +17,10 @@ There are currently four methods of TDP Control in ChimeraOS:
 - [Simple Ryzen TDP](https://github.com/aarron-lee/simple-ryzen-tdp) can be installed and added as a steam library item.
 
 > In v41 and below, 6800U devices will need `iomem=relaxed` added to their boot parameters. Execute the following commands to update the bootloader.
+
 ```
 mkdir -p /run/media/boot
 mount -L frzr_efi /run/media/boot
-
 sed -i "s/quiet splash/quiet splash loglevel=3 rd.systemd.show_status=auto rd.udev.log_priority=3 ibt=off split_lock_detect=off iomem=relaxed/g" /run/media/boot/loader/entries/frzr.conf
 umount -l /run/media/boot
 rm -r /run/media/boot
