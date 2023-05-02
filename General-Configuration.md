@@ -18,6 +18,7 @@ There are currently four methods of TDP Control in ChimeraOS:
 
 > In v41 and below, 6800U devices will need `iomem=relaxed` added to their boot parameters. Execute the following commands to update the bootloader.
 
+*Note*
 ```
 mkdir -p /run/media/boot
 mount -L frzr_efi /run/media/boot
