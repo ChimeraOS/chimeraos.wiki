@@ -16,9 +16,9 @@ There are currently four methods of TDP Control in ChimeraOS:
 - The Decky-loader plugin PowerControl can be installed. There are some issues with decky-loader and its plugins breaking due to updates to the UI from Valve.
 - [Simple Ryzen TDP](https://github.com/aarron-lee/simple-ryzen-tdp) can be installed and added as a steam library item.
 
+*Note*
 > In v41 and below, 6800U devices will need `iomem=relaxed` added to their boot parameters. Execute the following commands to update the bootloader.
 
-*Note*
 ```
 mkdir -p /run/media/boot
 mount -L frzr_efi /run/media/boot
