@@ -9,3 +9,5 @@ This is the ChimeraOS wiki. Please choose your topic from the sidebar on the rig
 - [Project board](https://github.com/orgs/ChimeraOS/projects/2)
 - [All open issues](https://github.com/search?q=is%3Aissue+user%3Achimeraos+is%3Aopen)
 - [All open pull requests](https://github.com/search?q=is%3Apr+user%3Achimeraos+is%3Aopen)
+- [Device Specific Configurations](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations)
+- [General COnfiguration](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration)
