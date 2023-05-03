@@ -92,3 +92,27 @@ reboot
 
 ## Simple Ryzen TDP
 Follow the [Installation Guide](https://github.com/aarron-lee/simple-ryzen-tdp#installation) on the Simple Ryzen TDP Github.
+
+## Screen Rotation
+Given the verity of mobile devices they can all handle gamescope differently.  While we make every effort to ensure compatibility across as many devices as possible some devices may require some additional tweaks.  A common tweak that is required is rotating the screen either left or right when loading into gamescope.  
+
+Gamescope is initiated when the OS loads, and when you click "Game Mode" from the desktop environment.  It is a highly flexible system but can work differently on mobile devices.  After preforming these steps, you will have a custom Gamescope launch command that should address screen rotation.  In these steps you will be asked to create a custom XX-my.conf file where the XX denotes order it should be run.  We will use 01 as the numeral in the fix below.
+
+> Note: The variable that handles rotation is _--force-orientation right_, your device may require this to be right, or left.  The GPD Win 2 requires the value "_right_" for the Gamescope rotation to be correct.
+
+1. Boot the system normally
+2. In GamepadUI press the “menu” button in the bottom left of the screen
+3. In the menu click “Shutdown” >> “Switch to Desktop”
+4. At the Desktop click the icon with 9 squares >> Applications
+5. Open Console
+6. Use the following command:
+```
+echo “export GAMESCOPECMD="/usr/bin/gamescope -e --generate-drm-mode-fixed --xwayland-count 2 -O *,DSI-1, --default-touch-mode --hide-cursor-delay 3000 --fade-out-duration 200 --force-orientation right” > ~/.config/environment.d/01-my.conf”
+```
+8. Verify the file was created, you can do so by running this command:
+```
+“cat ~/.config/environment.d/01-my.conf”
+```
+9. Reboot your system.
+
+Depending on the system you may need to modify the above command, we'll update the wiki with Gamescope variables.
