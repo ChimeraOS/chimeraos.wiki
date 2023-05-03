@@ -6,27 +6,6 @@ While we do our best to thoroughly test each device quirk that is listed here, a
 
 
 # Tweaks
-## General Tweaks
-Some mobile devices handle gamescope differently, and while we make every effort to ensure compatibility across as many devices as possible some may require some additional tweaks.  A common tweak that is required is rotating the screen on some devices.  
-
-Gamescope is initiated when the OS loads, and when you click "Game Mode" from the desktop environment.  It is a highly flexible system but can work differently on mobile devices.  After preforming these steps, you will have a custom Gamescope launch command that should address screen rotation.  In these steps you will be asked to create a custom XX-my.conf file where the XX denotes order it should be run.  We will use 01 as the numeral in the fix below.
-
-1. Boot the system normally
-2. In GamepadUI press the “menu” button in the bottom left of the screen
-3. In the menu click “Shutdown” >> “Switch to Desktop”
-4. At the Desktop click the icon with 9 squares >> Applications
-5. Open Console
-6. Use the following command:
-
-`echo “export GAMESCOPECMD="/usr/bin/gamescope -e --generate-drm-mode-fixed --xwayland-count 2 -O *,DSI-1, --default-touch-mode --hide-cursor-delay 3000 --fade-out-duration 200 --force-orientation right” > ~/.config/environment.d/01-my.conf”`
-
-8. Verify the file was created in the above command and contains the values expected.  
-
->  You can verify by running this command: `“cat ~/.config/environment.d/01-my.conf”`
- 
-9. Reboot your system.
-
-Depending on the system you may need to modify the above command, we'll update the wiki with Gamescope variables.
 
 ## AOKZOE A1
 There are three main issues with the AOKZOE A1. The audio is distorted, the rotation of the TTY is not correct, and the display EDID is incomplete, leading to certain refresh rates not working properly. There is a dedicated script that solves all of these issues in a single step.
