@@ -21,6 +21,7 @@
 - Added two experimental sessions for OpenGamepadUI. These sessions should be considered alpha software and are included for testing purposes only. They are not currently recommended for "daily driving".
 - Added the AYALED service for control of LED's on AYANEO AIR, AIR Pro, 2, and GEEK devices. See the [guide](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations) for usage.
 - Fixed a bug where Mangohud would display in the center of the screen for left-rotated displays.
+- Fixed a bug where Mangohud would not display the overlay correctly with systems with multiple CPU cores/threads.
 - Switched from sudo to polkit for brightness control.
 - Added the pikaur AUR helper for simpler troubleshooting and development usage. The filesystem must be unlocked in order to use pikaur and it is not recommended for general usage in ChimeraOS.
 - Exposed fan control support for AYANEO2 and AYANEO Geek in sysfs via the oxp-sensors-dkms driver.
