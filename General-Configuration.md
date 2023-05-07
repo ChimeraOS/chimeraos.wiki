@@ -116,3 +116,23 @@ echo “export GAMESCOPECMD="/usr/bin/gamescope -e --generate-drm-mode-fixed --x
 9. Reboot your system.
 
 Depending on the system you may need to modify the above command, we'll update the wiki with Gamescope variables.
+
+## Multi-GPU Management Utility (eGPU and iGPU + Dedicated GPU Configurations)
+
+Starting with chimeraOS v42 it is now possible to configure what GPU you want to be used for the gamescope-session making it really easy to to specify what GPU you want to be used for gamescope. This helps us do the following:
+- Use an iGPU of any compatible CPU to do the compositing and use a dedicated GPU to run the games. (Extremely useful for Nvidia)
+- Configure gamescope to prefer an eGPU whenever it's available at boot instead of the integrated graphics
+
+When using this utility to use an iGPU you will need to plug into your `motherboard` and not the GPU itself or else you won't get an image on the screen.
+
+To do this you will need the following:
+- Have a motherboard that allows you to enable both the iGPU and dedicated GPU at the same time (usually called iGPU multi-montior support or something similar). In same cases using `auto` will work just fine if the setting is available.
+- A keyboard to enter the TTY or type into a console in the desktop to use the `export-gpu` utility.
+
+To run the utility all you need to do is either open `console` from the activities menu on the desktop or press `CTRL + ALT + F3` to access the TTY and login using the user and password for ChimeraOS, this should be `gamer` and `gamer`.
+
+Type `export-gpu` and follow the simple instructions to create the configuration needed for gamescope-session and reboot the system.
+
+Sometimes plugging into the motherboard is all you need to do to get things working, but you may find that session-switching does not work. This is the time where you need to use the export-gpu utility to make sure gamescope always uses the iGPU and not use the dedicated GPU by mistake.
+
+This is useful for desktops AND laptops alike. If you have a Ryzen CPU with an iGPU and a RTX 4090 this is your way of using Nvidia with ChimeraOS with excellent performance and as trouble free as it can be! You can use an Intel CPU as well, and it will be fine, but AMD is the preferred option.
