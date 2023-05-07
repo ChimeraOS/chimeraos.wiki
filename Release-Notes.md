@@ -1,9 +1,9 @@
 # ChimeraOS 42 (Upcoming)
 
 ## Main Components
-- Kernel version: 
-- Mesa version: 23.0.2
-- Nvidia driver version: 
+- Kernel version: 6.1.26
+- Mesa version: 23.0.2 (patched for ANV compatibility with Gamescope)
+- Nvidia driver version: 530.41.03
 
 ## Fixes and improvements
 - Removed Old Big Picture Mode session and steamos-compositor-plus. It served us well. *Valeo.*
