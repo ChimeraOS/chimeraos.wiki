@@ -12,7 +12,8 @@
 - Added controller support for GPD Win4. (HandyGCCS)
 - The Chimera App can now be launched locally on the AYANEO 2 using the LC button. (HandyGCCS)
 - The Chimera App now has built-in TDP controls for AYANEO 2
-- The Chimera App can now be launched locally from the desktop.
+- The Chimera App can now be launched locally from the desktop
+- The Chimera App now shows app/game titles on the Flathub, GOG and Epic Games Store pages for easy searchability
 - Fixed a race condition with suspend that could cause a device to immediately re-suspend after wake. (HandyGCCS)
 - Fixed a bug on AYANEO 2 and AYANEO Geek devices that could cause duplicate key-presses. (HandyGCCS)
 - Fixed some issues with button mapping in RetroArch emulators for devices managed by HandyGCCS.
