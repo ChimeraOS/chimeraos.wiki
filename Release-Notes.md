@@ -18,10 +18,9 @@
 - Updated the device-quirks script for the AOKZOE A1 for systemd-boot. See the [guide](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations#aokzoe-a1) on usage.
 - Added two experimental sessions for OpenGamepadUI. These sessions should be considered alpha software and are included for testing purposes only. They are not currently recommended for "daily driving".
 - Added the AYALED service for control of LED's on AYANEO AIR, AIR Pro, 2, and GEEK devices. See the [guide](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations) for usage.
-- Devices detected as joysticks will now automatically enable wake on USB. This works for most devices, but not all. Known exceptions include the Steam Controller and Bluetooth Controllers.
 - Fixed a bug where Mangohud would display in the center of the screen for left-rotated displays.
 - Switched from sudo to polkit for brightness control.
-- Added yay AUR helper for simpler troubleshooting and development usage. The filesystem must be unlocked in order to use yay and it is not recommended for general usage in ChimeraOS.
+- Added the pikaur AUR helper for simpler troubleshooting and development usage. The filesystem must be unlocked in order to use pikaur and it is not recommended for general usage in ChimeraOS.
 - Exposed fan control support for AYANEO2 and AYANEO Geek in sysfs via the oxp-sensors-dkms driver.
 
 
