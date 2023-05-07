@@ -129,7 +129,7 @@ To do this you will need the following:
 - Have a motherboard that allows you to enable both the iGPU and dedicated GPU at the same time (usually called iGPU multi-montior support or something similar). In same cases using `auto` will work just fine if the setting is available.
 - A keyboard to enter the TTY or type into a console in the desktop to use the `export-gpu` utility.
 
-To run the utility all you need to do is either open `console` from the activities menu on the desktop or press `CTRL + ALT + F3` to access the TTY and login using the user and password for ChimeraOS, this should be `gamer` and `gamer`.
+To run the utility all you need to do is either open `console` from the activities menu on the desktop or use the TTY, see [here](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-terminal-from-chimeraos) for instructions on how to do that.
 
 Type `export-gpu` and follow the simple instructions to create the configuration needed for gamescope-session and reboot the system.
 
