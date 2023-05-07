@@ -7,7 +7,7 @@ ChimeraOS's design philosophy is to cast a wide net when it comes to compatibili
 >
 > TDP control adjustment can have negative affects if set to levels that exceed the power or thermal capacity of your device. Not all device manufacturers have fully functional or entirely reliable thermal cutouts. Excessive settings or faulty manufacturing can have adverse affects on the longevity of your hardware and are used at you own risk
 
-For handheld devices, it can be useful to adjust the amount of power used by the system to help preserve the battery or improve performance over initial settings. To facilitate this there are 
+For handheld devices, it can be useful to adjust the amount of power used by the system to help preserve the battery or improve performance over initial settings.
 The TDP controls built into the Steam client UI are hard coded by Valve to a limit of 15W. It uses the same power limit path as dedicated AMD GPU's and thus cannot be enabled in ChimeraOS as it would limit the power of all AMD dedicated GPU's to 15w as well.
 
 There are currently four methods of TDP Control in ChimeraOS:
