@@ -24,6 +24,7 @@
 - Switched from sudo to polkit for brightness control.
 - Added the pikaur AUR helper for simpler troubleshooting and development usage. The filesystem must be unlocked in order to use pikaur and it is not recommended for general usage in ChimeraOS.
 - Exposed fan control support for AYANEO2 and AYANEO Geek in sysfs via the oxp-sensors-dkms driver.
+- Added `export-gpu` CLI utility to manage Multi-GPU systems (Useful for Nvidia systems paired with a CPU with an iGPU). See the [guide](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#multi-gpu-management-utility-egpu-and-igpu--dedicated-gpu-configurations) for usage.
 
 
 ## New Sessions Details
