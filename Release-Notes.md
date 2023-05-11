@@ -5,7 +5,7 @@
 Upgrading from ChimeraOS 41 to ChimeraOS 42 will migrate your system to using the systemd-boot bootloader instead of syslinux.
 If your system is using legacy/BIOS boot or an mbr partition type, you will have to re-install your system.
 
-Due to a regression in newer kernels that affected several handheld devices ChimeraOS 42 uses the Linux LTS kernel 6.1.27, so is still compatible with syslinux. Upgrading from an older version of ChimeraOS will work despite the warning messages in previous release notes. This will likely not be the case in the next release, so upgrade as soon as possible to avoid getting into an unbootable state.
+Due to a regression in newer kernels that affected several handheld devices, ChimeraOS 42 uses the Linux LTS kernel 6.1.27, so is still compatible with syslinux. Upgrading from an older version of ChimeraOS will work despite the warning messages in previous release notes. This will likely not be the case in the next release, so upgrade as soon as possible to avoid getting into an unbootable state.
 
 ## Main Components
 - Kernel version: 6.1.27
