@@ -1,4 +1,4 @@
-# ChimeraOS 42 (Upcoming)
+# ChimeraOS 42 (2023-05-11)
 
 ## NOTICE
 
