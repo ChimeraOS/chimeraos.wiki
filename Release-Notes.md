@@ -1,7 +1,14 @@
 # ChimeraOS 42 (Upcoming)
 
+## NOTICE
+
+Upgrading from ChimeraOS 41 to ChimeraOS 42 will migrate your system to using the systemd-boot bootloader instead of syslinux.
+If your system is using legacy/BIOS boot or an mbr partition type, you will have to re-install your system.
+
+Due to a regression in newer kernels that affected several handheld devices ChimeraOS 42 uses the Linux LTS kernel 6.1.27, so is still compatible with syslinux. Upgrading from an older version of ChimeraOS will work despite the warning messages in previous release notes. This will likely not be the case in the next release, so upgrade as soon as possible to avoid getting into an unbootable state.
+
 ## Main Components
-- Kernel version: 6.1.26
+- Kernel version: 6.1.27
 - Mesa version: 23.0.2 (patched for ANV compatibility with Gamescope)
 - Nvidia driver version: 530.41.03
 
@@ -13,7 +20,9 @@
 - The Chimera App can now be launched locally on the AYANEO 2 using the LC button. (HandyGCCS)
 - The Chimera App now has built-in TDP controls for AYANEO 2
 - The Chimera App can now be launched locally from the desktop
-- The Chimera App now shows app/game titles on the Flathub, GOG and Epic Games Store pages for easy searchability
+- The Chimera App now shows app/game titles on the Flathub, GOG, and Epic Games Store pages for easy searchability
+- Fixed the ChimeraOS boot splash screen
+- Fixed a bug in the bootloader generator that failed to pickup additional kernel options
 - Fixed a race condition with suspend that could cause a device to immediately re-suspend after wake. (HandyGCCS)
 - Fixed a bug on AYANEO 2 and AYANEO Geek devices that could cause duplicate key-presses. (HandyGCCS)
 - Fixed some issues with button mapping in RetroArch emulators for devices managed by HandyGCCS.
