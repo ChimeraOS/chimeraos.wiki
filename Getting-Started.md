@@ -51,7 +51,7 @@ The Chimera web app makes it easy to add your retro games collection. Simply upl
 Emulators for the following retro consoles are included and supported out of the box:
  - 32X
  - 3DO
- - Arcade
+ - Arcade (MAME-Current)
  - Atari 2600
  - Atari 7800
  - Dreamcast
