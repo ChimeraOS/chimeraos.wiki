@@ -12,7 +12,7 @@ There are three main issues with the AOKZOE A1. The audio is distorted, the rota
 
 1.) Run the device quirks script
 
-1.1) `sudo /etc/device-quirks/id_device`
+1.1) `sudo /etc/device-quirks/id-device`
 
 ## AYANEO 2
 ### Issue: Unable to control the LED's around the joysticks.
