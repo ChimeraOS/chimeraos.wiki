@@ -248,8 +248,10 @@ This repository is what builds the operating system image.
 
 
 === Enable GitHub Actions
-Open your forked repository in GitHub and click on the "Actions" tab.
+. Open your forked repository in GitHub and click on the "Actions" tab.
 Click on the "I understand my workflows, go ahead and enable them" button.
+. Open the "Settings" tab on the forked repository, click "Actions", then click "General". Now scroll down to the "Workflow permissions" section and select "Read and write permissions" and click "Save". 
+
 Now, whenever you push a commit to the repository, GitHub will automatically build a new system image.
 
 === Customize
