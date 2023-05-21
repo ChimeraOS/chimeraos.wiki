@@ -7,8 +7,7 @@ See [our download page](https://chimeraos.org/download) for system requirements,
 
 Once installation is complete and the computer is restarted, you will be presented with some basic setup screens after which you will need to log in to Steam.
 
-Once logged in to Steam, you will be presented with Gamepad/Deck UI.
-
+Once logged in to Steam, you should be presented with Gamepad/Deck UI. Some hardware will fail to initialize gamescope or steam. If multiple failures are detected the system will failsafe into the gnome desktop environment. If that happens additional troubleshooting will be required. You can submit an issue on GitHub or contact us in the #help channel on discord.
 
 # Steam games
 
