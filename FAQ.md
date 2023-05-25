@@ -73,6 +73,7 @@ These files are located under `${HOME}/.local/share/chimera/content/gog`. The ga
     3DO *
     Arcade
     Atari 2600
+    Atari 7800
     Dreamcast
     Game Boy
     Game Boy Advance
@@ -87,10 +88,11 @@ These files are located under `${HOME}/.local/share/chimera/content/gog`. The ga
     Nintendo 64
     Nintendo DS
     PlayStation *
-    PlayStation 2
+    PlayStation 2 *
     PlayStation Portable
     Saturn *
     Sega/Mega CD *
+    Super GameBoy * 
     Super Nintendo
     TurboGrafx-16/PC Engine
 
