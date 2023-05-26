@@ -18,7 +18,7 @@ You can install any Steam game, but not all games will work. You can check out o
 
 Out of the box, ChimeraOS supports installing software from Epic Games Store, GOG, Flathub, and even allows you to install ROMs for many retro console platforms.
 
-This is all done through a web app that allows you to connect and install software onto your ChimeraOS computer remotely.
+This is all done through a web app that allows you to connect and install software onto your ChimeraOS computer remotely. 
 
 You can [connect to the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) via any browser on a phone or another computer.
 
@@ -31,7 +31,7 @@ All games installed through the Chimera web app will be automatically added to S
 
 Epic Games Store and GOG require you to first log in to their respective stores. Follow the instructions presented on-screen to do so.
 
-After logging in, you can install any game in your Epic Games Store or GOG library. Not all games will work. Consult our [compatibility page](https://chimeraos.org/games) for details on how well specific games are expected to work.
+After logging in, you can install any game in your Epic Games Store or GOG library. Not all games will work. Consult our [compatibility page](https://chimeraos.org/games) for details on how well specific games are expected to work. Please note that security-focused browsers like Brave and Vivaldi may block the necessary functionality for the Epic and GOG stores to work. If you're having issues please try to use Chrome, Firefox, or Edge. 
 
 
 # App store (Flathub)
