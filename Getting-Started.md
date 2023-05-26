@@ -31,7 +31,9 @@ All games installed through the Chimera web app will be automatically added to S
 
 Epic Games Store and GOG require you to first log in to their respective stores. Follow the instructions presented on-screen to do so.
 
-After logging in, you can install any game in your Epic Games Store or GOG library. Not all games will work. Consult our [compatibility page](https://chimeraos.org/games) for details on how well specific games are expected to work. Please note that security-focused browsers like Brave and Vivaldi may block the necessary functionality for the Epic and GOG stores to work. If you're having issues please try to use Chrome, Firefox, or Edge. 
+After logging in, you can install any game in your Epic Games Store or GOG library. Not all games will work. Consult our [compatibility page](https://chimeraos.org/games) for details on how well specific games are expected to work. 
+
+Please note that security-focused browsers like Brave and Vivaldi may block the necessary functionality for the Epic and GOG stores to work. If you're having issues please try to use Chrome, Firefox, or Edge. 
 
 
 # App store (Flathub)
