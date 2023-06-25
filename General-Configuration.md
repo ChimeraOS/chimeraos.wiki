@@ -67,14 +67,14 @@ The following options are available for adjustment in PowerControl:
 - Adjust GPU frequency
 
 ### Install DeckyLoader
-Follow the [Deky-Loader installation guide](https://github.com/SteamDeckHomebrew/decky-loader#-installation) on their Github.
+Follow the [Decky-Loader installation guide](https://github.com/SteamDeckHomebrew/decky-loader#-installation) on their Github.
 
 ### Install PowerControl
 
-Navigate to https://github.com/oliverchang/PowerControl/releases/ and identify the latest release. In the example below the latest release was v0.0.4. Adjust the `curl` command below as necessary to install the latest version.
+Navigate to https://github.com/oliverchang/PowerControl/releases/ and identify the latest release. In the example below the latest release was v0.0.5. Adjust the `curl` command below as necessary to install the latest version.
 - Enter a TTY and enter the following commands:
 ```
-curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.4/PowerControl.tar.gz
+curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.5/PowerControl.tar.gz
 tar -xvzf PowerControl.tar.gz -C homebrew/plugins/
 reboot
 ```
@@ -85,7 +85,7 @@ reboot
 ### Update PowerControl
 If an update is released you will need to update it manually. Use the following steps:
 ```
-curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.4/PowerControl.tar.gz
+curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.5/PowerControl.tar.gz
 tar -xvzf PowerControl.tar.gz -C homebrew/plugins/ --overwrite
 reboot
 ```
