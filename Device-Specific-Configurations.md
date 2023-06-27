@@ -66,3 +66,21 @@ This is due to a hardware defect from the factory
 ## GPD WinMax2
 ### Issue: The BMI160 Gyro is improperly labeled in the BIOS.
 - Solutions: This solution is not currently available as the script needs to be updated for systemd-boot. 
+
+## Asus Rog Ally [WIP]
+### Known issues: If you run into issues with Wi-Fi, bluetooth, or extra keys not working do a cold boot by holding power for 10 seconds.
+- Solutions:
+
+1.) Requires manual steps from the user at this point in time. Use of ChimeraOS `Unstable` builds are required.
+
+2.) Firmware overrides *MUST* be used or else nothing will work unless Asus releases a BIOS update fixing issues with the ACPI tables.
+
+3.) Starting with v43, ChimeraOS will be using a custom `linux-chimeraos` kernel that has bleeding edge patches the ChimeraOS team creates. (Work has been submitted upstream with most of it pending for the 6.5 kernel release).
+
+ - HOW-TO
+
+1.) Update to the latest unstable build of ChimeraOS using ```sudo frzr-deploy chimeraos/chimeraos:unstable```
+
+2.) Run ```sudo frzr-tweaks``` to apply the firmware overrides if it wasn't automatically applied. If you get an error message saying "firmware overrides are disabled" you will need to manually enable it by changing `export USE_FIRMWARE_OVERRIDES=0` in `/etc/device-quirks/device-quirks` to `export USE_FIRMWARE_OVERRIDES=1` and then rerun ```sudo frzr-tweaks```. It should successfully apply the DSDT override and all that is left for you to do is to do a cold boot by holding the power button for `10 seconds` and turn the device on.
+
+3.) If new BIOS updates come out the ChimeraOS team will need DSDT dumps from it to apply patches to or else they will fail the checksum patch and no overrides will be applied.
