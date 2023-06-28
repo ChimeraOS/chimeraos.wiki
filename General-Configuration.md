@@ -161,7 +161,7 @@ You can use Balena Etcher for this step.
 
 You should have another disk connected to the hub, either another USB drive or a micro SD card. This is because the system will not allow you to install ChimeraOS on the same disk as Windows without completely erasing it. Hence, we first install it onto an intermediate disk.
     
-5. **Shrink the Data Drive in Windows**
+5. **Shrink the Data Partition in Windows**
 
 There are multiple ways to do this; choose the method that works best for you. I used the Device Manager that comes bundled with Windows.
     
