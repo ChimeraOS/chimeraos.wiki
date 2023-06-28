@@ -143,7 +143,7 @@ Some considerations first:
 
 _1. This guide assumes you already have a fully functional installation of Windows 10 or later on the target disk, complete with a properly configured EFI partition._
 
-_2. This guide was made with the ROG Ally as a target device. For others you may be able to simplify the process_
+_2. This guide was made with the ROG Ally as a target device. For others you may be able to simplify the process._
 
 1. **Enter the BIOS and disable Secure Boot**
 
