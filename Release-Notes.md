@@ -4,7 +4,7 @@
 
 - We would like to express our gratitude and appreciation to **Luke Jones** for his invaluable contributions to the ChimeraOS team and his exceptional work in enabling Asus devices to function effectively on Linux. Over the past three years, his efforts have played a pivotal role in the swift adaptation of the Asus Ally for ChimeraOS.
 
-- We also extend our thanks to all individuals directly or indirectly involved with ChimeraOS, as well as those who have contributed to the foundation that makes ChimeraOS possible. The project has experienced significant growth in the past year, and We are sincerely grateful to everyone who has dedicated their time and resources to assist in any way possible. Your contributions have been instrumental in the progress and success of ChimeraOS.
+- We also extend our thanks to all individuals directly or indirectly involved with ChimeraOS, as well as those who have contributed to the foundation that makes ChimeraOS possible. The project has experienced significant growth in the past year, and we are sincerely grateful to everyone who has dedicated their time and resources to assist in any way possible. Your contributions have been instrumental in the progress and success of ChimeraOS.
 
 ## NOTICE
 
