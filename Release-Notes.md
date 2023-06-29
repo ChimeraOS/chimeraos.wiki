@@ -11,12 +11,13 @@
 The ChimeraOS team intentionally disables DSDT overrides by default which is required for the Asus Ally. This decision is made to ensure that users have full control over their firmware settings and can make an informed decision about enabling overrides. Despite the community's extensive testing and belief in the safety of the override process, it is important to note that the ChimeraOS team intentionally leaves it up to the user to decide whether to take the "risk" of enabling DSDT overrides.
 
 ## Main Components
-- TBD
+- linux-chimeraos 6.3.9-chos2
 - TBD
 - TBD
 
 ## Fixes and improvements
 - Add initial Asus Ally support
+- Add support for AOKZOE A1 Pro fan control via hwmon.
 
 # ChimeraOS 42 (2023-05-11)
 
