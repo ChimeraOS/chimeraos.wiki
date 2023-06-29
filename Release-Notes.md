@@ -18,6 +18,9 @@ The ChimeraOS team intentionally disables DSDT overrides by default which is req
 ## Fixes and improvements
 - Add initial Asus Ally support
 - Add support for AOKZOE A1 Pro fan control via hwmon.
+- Games should boot up faster and in some cases make games that previously didn't boot now boot correctly.
+- Add ability to switch update channels in the Steam UI (This requires enabling developer mode and 'Show Advanced Update Channels" in Steam.
+
 
 # ChimeraOS 42 (2023-05-11)
 
