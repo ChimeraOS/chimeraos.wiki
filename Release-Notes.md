@@ -1,3 +1,23 @@
+# ChimeraOS 43 (2023-06-29) [WIP]
+
+## Special Thanks
+
+- I would like to express my gratitude and appreciation to **Luke Jones** for his invaluable contributions to the ChimeraOS team and his exceptional work in enabling Asus devices to function effectively on Linux. Over the past three years, his efforts have played a pivotal role in the swift adaptation of the Asus Ally for ChimeraOS.
+
+- I also extend my thanks to all individuals directly or indirectly involved with ChimeraOS, as well as those who have contributed to the foundation that makes ChimeraOS possible. The project has experienced significant growth in the past year, and I am sincerely grateful to everyone who has dedicated their time and resources to assist in any way possible. Your contributions have been instrumental in the progress and success of ChimeraOS.
+
+## NOTICE
+
+The ChimeraOS team intentionally disables DSDT overrides by default which is required for the Asus Ally. This decision is made to ensure that users have full control over their firmware settings and can make an informed decision about enabling overrides. Despite the community's extensive testing and belief in the safety of the override process, it is important to note that the ChimeraOS team intentionally leaves it up to the user to decide whether to take the "risk" of enabling DSDT overrides.
+
+## Main Components
+- TBD
+- TBD
+- TBD
+
+## Fixes and improvements
+- Add initial Asus Ally support
+
 # ChimeraOS 42 (2023-05-11)
 
 ## NOTICE
