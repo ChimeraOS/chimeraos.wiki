@@ -1,5 +1,7 @@
 # ChimeraOS 43 (2023-06-29) [WIP]
 
+This has been an especially long development cycle for us as many of our long-term projects have come together for this release. One of our long term frustrations has been balancing the need for general support while many new devices, especially handhelds, require per device configuration changes. Going forward it will be much easier to enable device specific patches during installations and upgrades. Additionally, we have been finding and fixing kernel bugs over the last few releases, which is why we have been shipping the 6.1 kernel since v38. To combat this, ChimeraOS has started shipping its own kernel. The kernel is still based on the Arch kernel and will enable us to apply upstream patches that affect gaming performance, add gaming features, or fix hardware problems much sooner. It will also ensure we have more control over the kernel that is shipped, which will make the development cycle more predictable. The goal is to stay as close to Arch mainline as possible while avoiding regressions to currently supported hardware.
+
 ## Special Thanks
 
 - We would like to express our gratitude and appreciation to **Luke Jones** for his invaluable contributions to the ChimeraOS team and his exceptional work in enabling Asus devices to function effectively on Linux. Over the past three years, his efforts have played a pivotal role in the swift adaptation of the Asus Ally for ChimeraOS.
@@ -12,14 +14,32 @@ The ChimeraOS team intentionally disables DSDT overrides by default which is req
 
 ## Main Components
 - linux-chimeraos 6.3.9-chos2
-- TBD
-- TBD
+- opengamepadui 0.15.5
+- Mesa version: 23.1.X
 
 ## Fixes and improvements
-- Add initial Asus Ally support
+- Add initial Asus ROG Ally support. This includes: 
+```
+* Audio support (With DSDT Override enabled)
+* Functional WiFi
+* Functional face buttons
+* Experimental partial TDP control in OpenGamepadUI
+```
 - Add support for AOKZOE A1 Pro fan control via hwmon.
 - Games should boot up faster and in some cases make games that previously didn't boot now boot correctly.
 - Add ability to switch update channels in the Steam UI (This requires enabling `developer mode` and `Show Advanced Update Channels` in Steam.)
+- Support for the following handhelds has been added to HandyGCCS. See the [HandyGCCS Wiki](https://github.com/ShadowBlip/HandyGCCS/wiki/Supported-Devices) for button mapping information.
+```
+* AOKZOE A1 Pro
+* ASUS ROG Ally
+* AYANEO 2S and GEEK 1S
+* AYN Loki Max
+```
+- OpenGamepadUI has been updated with a new CardUI, support for many more handhelds, and numerous bug fixes that improve the user experience. Additionally, Lutris and Yuzu plugins have been added to the plugin store. See the OpenGamepadUI [GitHub page](https://github.com/ShadowBlip/OpenGamepadUI) to review the full list of changes.
+- DSDT overrides can be enabled for the AYANEO 2021 series and the GPD WinMax2 series that will enable the gyro to properly load in the BMI-160 driver.
+- Device quirks will now automatically reapply during upgrades or if selected in the advanced option during install. Your `/etc/device-quirks/device-quirks.conf` needs to have firmware overrides enabled for DSDT's and EDID's to be applied during upgrade. See the [ChimeraOS Wiki](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations) for a list of supported devices.
+- The AMD P-State driver will now be used on supported devices.
+- Added a Thai font.
 
 
 # ChimeraOS 42 (2023-05-11)
