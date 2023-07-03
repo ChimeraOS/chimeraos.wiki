@@ -19,22 +19,22 @@ The ChimeraOS team intentionally disables DSDT overrides by default which is req
 
 ## Fixes and improvements
 - Add initial Asus ROG Ally support. This includes: 
-```
-* Audio support (With DSDT Override enabled)
-* Functional WiFi
-* Functional face buttons
-* Experimental partial TDP control in OpenGamepadUI
-```
+
+  * Audio support (With DSDT Override enabled)
+  * Functional WiFi
+  * Functional face buttons
+  * Experimental partial TDP control in OpenGamepadUI
+
 - Add support for AOKZOE A1 Pro fan control via hwmon.
 - Games should boot up faster and in some cases make games that previously didn't boot now boot correctly.
 - Add ability to switch update channels in the Steam UI (This requires enabling `developer mode` and `Show Advanced Update Channels` in Steam.)
 - Support for the following handhelds has been added to HandyGCCS. See the [HandyGCCS Wiki](https://github.com/ShadowBlip/HandyGCCS/wiki/Supported-Devices) for button mapping information.
-```
-* AOKZOE A1 Pro
-* ASUS ROG Ally
-* AYANEO 2S and GEEK 1S
-* AYN Loki Max
-```
+
+  * AOKZOE A1 Pro
+  * ASUS ROG Ally
+  * AYANEO 2S and GEEK 1S
+  * AYN Loki Max
+
 - OpenGamepadUI has been updated with a new CardUI, support for many more handhelds, and numerous bug fixes that improve the user experience. Additionally, Lutris and Yuzu plugins have been added to the plugin store. See the OpenGamepadUI [GitHub page](https://github.com/ShadowBlip/OpenGamepadUI) to review the full list of changes.
 - DSDT overrides can be enabled for the AYANEO 2021 series and the GPD WinMax2 series that will enable the gyro to properly load in the BMI-160 driver.
 - Device quirks will now automatically reapply during upgrades or if selected in the advanced option during install. Your `/etc/device-quirks/device-quirks.conf` needs to have firmware overrides enabled for DSDT's and EDID's to be applied during upgrade. See the [ChimeraOS Wiki](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations) for a list of supported devices.
