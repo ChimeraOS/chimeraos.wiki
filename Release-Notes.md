@@ -42,7 +42,7 @@ This has been an especially long development cycle for us as many of our long-te
 
 - OpenGamepadUI has been updated with a new CardUI, support for many more handhelds, and numerous bug fixes that improve the user experience. Additionally, Lutris and Yuzu plugins have been added to the plugin store. See the OpenGamepadUI [GitHub page](https://github.com/ShadowBlip/OpenGamepadUI) to review the full list of changes.
 - DSDT overrides can be enabled for the AYANEO 2021 series and the GPD WinMax2 series that will enable the gyro to properly load in the BMI-160 driver.
-- Blackscreen issues for multiple handheld devices have been resolved by forcing gamescope to see some built-in panels as a external monitors. This has the effect of exposing the resolution options in the display settings in the Steam UI. **_Do not change the resolution from these options or the device could be forced into an unsupported resolution and require a full reinstall to fix._** Changing the UI Scale is the preferred way to adjust the readability of UI elements. 
+- Blackscreen issues for multiple handheld devices have been resolved by forcing gamescope to see some built-in panels as a external monitors. This has the effect of exposing the resolution options in the display settings in the Steam UI. **_Do not change the resolution from these options or the device could be forced into an unsupported resolution._** Changing the UI Scale is the preferred way to adjust the readability of UI elements. 
 - The AMD P-State driver will now be used on supported devices.
 - Added a Thai font.
 - Users will no longer experience errors that falsely indicate an upgrade failure during future upgrades.
