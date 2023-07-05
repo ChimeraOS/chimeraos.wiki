@@ -14,7 +14,7 @@ The ChimeraOS team intentionally disables DSDT overrides by default which is req
 
 ## Main Components
 - linux-chimeraos 6.3.9-chos2
-- opengamepadui 0.15.5
+- OpenGamepadUI 0.15.5
 - Mesa version: 23.1.X
 
 ## Fixes and improvements
@@ -23,8 +23,9 @@ The ChimeraOS team intentionally disables DSDT overrides by default which is req
   * Audio support (With DSDT Override enabled)
   * Functional WiFi
   * Functional face buttons
+  * Functional Bluetooth
   * Experimental partial TDP control in OpenGamepadUI
-
+  * Suspend functionality is still a work in progress. We recommend disabling auto suspend on the ROG ally and shutting the unit down after each gaming session.
 - Add support for AOKZOE A1 Pro fan control via hwmon.
 - Games should boot up faster and in some cases make games that previously didn't boot now boot correctly.
 - Add ability to switch update channels in the Steam UI (This requires enabling `developer mode` and `Show Advanced Update Channels` in Steam.)
@@ -40,6 +41,7 @@ The ChimeraOS team intentionally disables DSDT overrides by default which is req
 - Device quirks will now automatically reapply during upgrades or if selected in the advanced option during install. Your `/etc/device-quirks/device-quirks.conf` needs to have firmware overrides enabled for DSDT's and EDID's to be applied during upgrade. See the [ChimeraOS Wiki](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations) for a list of supported devices.
 - The AMD P-State driver will now be used on supported devices.
 - Added a Thai font.
+- Users will no longer experience errors that falsely indicate a failure during future upgrades.
 
 
 # ChimeraOS 42 (2023-05-11)
