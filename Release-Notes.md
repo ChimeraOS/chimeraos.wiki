@@ -41,7 +41,7 @@ The ChimeraOS team intentionally disables DSDT overrides by default which is req
 - Device quirks will now automatically reapply during upgrades or if selected in the advanced option during install. Your `/etc/device-quirks/device-quirks.conf` needs to have firmware overrides enabled for DSDT's and EDID's to be applied during upgrade. See the [ChimeraOS Wiki](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations) for a list of supported devices.
 - The AMD P-State driver will now be used on supported devices.
 - Added a Thai font.
-- Users will no longer experience errors that falsely indicate a failure during future upgrades.
+- Users will no longer experience errors that falsely indicate an upgrade failure during future upgrades.
 
 
 # ChimeraOS 42 (2023-05-11)
