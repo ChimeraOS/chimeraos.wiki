@@ -15,7 +15,7 @@ The ChimeraOS team intentionally disables DSDT overrides by default which is req
 ## Main Components
 - linux-chimeraos 6.3.9-chos2
 - OpenGamepadUI 0.15.5
-- Mesa version: 23.1.X
+- Mesa version: 23.1.3
 
 ## Fixes and improvements
 - Add initial Asus ROG Ally support. This includes: 
