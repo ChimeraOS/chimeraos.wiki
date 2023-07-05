@@ -12,7 +12,9 @@ This has been an especially long development cycle for us as many of our long-te
 
 - The ChimeraOS team intentionally disables DSDT overrides by default which is required for the Asus Ally. This decision is made to ensure that users have full control over their firmware settings and can make an informed decision about enabling overrides. Despite the community's extensive testing and belief in the safety of the override process, it is important to note that the ChimeraOS team intentionally leaves it up to the user to decide whether to take the "risk" of enabling DSDT overrides.
 
-- The latest installation media now has an "Advanced Install" option that will allow users to enable DSDT overrides during a new or repair install. Users who don't select this option during install can manually run `frzr-tweaks` with sudo to enable these fixes. Users are also able to select the `Unstable` deployment branch if desired. Unstable images are not intended for general use and are used to develop new features or test new hardware. As breakages that require re-installation are common, we do not recommend running unstable unless you are specifically wanting to test a new feature or device and you've spoken to a ChimeraOS Developer on our [Discord server.](https://discord.gg/fKsUbrt)
+- The latest installation media now has an "Advanced Install" option that will allow users to enable DSDT overrides during a new or repair install. Users who don't select this option during install can manually run `frzr-tweaks` with sudo to enable these fixes. Device quirks will now be automatically reapplied during upgrades or if selected in the advanced option during install. Your `/etc/device-quirks/device-quirks.conf` needs to have firmware overrides enabled. See the [ChimeraOS Wiki](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations) to see if your device has a specific override.
+
+- Users are also able to select the `Unstable` deployment branch if desired in the "Advanced Install" menu. Unstable images are not intended for general use and are used to develop new features or test new hardware. As breakages that require re-installation are common, we do not recommend running unstable unless you are specifically wanting to test a new feature or device and you've spoken to a ChimeraOS Developer on our [Discord server.](https://discord.gg/fKsUbrt)
 
 ## Main Components
 - linux-chimeraos 6.3.9-chos2
@@ -40,7 +42,6 @@ This has been an especially long development cycle for us as many of our long-te
 
 - OpenGamepadUI has been updated with a new CardUI, support for many more handhelds, and numerous bug fixes that improve the user experience. Additionally, Lutris and Yuzu plugins have been added to the plugin store. See the OpenGamepadUI [GitHub page](https://github.com/ShadowBlip/OpenGamepadUI) to review the full list of changes.
 - DSDT overrides can be enabled for the AYANEO 2021 series and the GPD WinMax2 series that will enable the gyro to properly load in the BMI-160 driver.
-- Device quirks will now automatically reapply during upgrades or if selected in the advanced option during install. Your `/etc/device-quirks/device-quirks.conf` needs to have firmware overrides enabled for DSDT's and EDID's to be applied during upgrade. See the [ChimeraOS Wiki](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations) for a list of supported devices.
 - The AMD P-State driver will now be used on supported devices.
 - Added a Thai font.
 - Users will no longer experience errors that falsely indicate an upgrade failure during future upgrades.
