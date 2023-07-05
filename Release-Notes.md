@@ -12,7 +12,7 @@ This has been an especially long development cycle for us as many of our long-te
 
 - The ChimeraOS team intentionally disables DSDT overrides by default which is required for the Asus Ally. This decision is made to ensure that users have full control over their firmware settings and can make an informed decision about enabling overrides. Despite the community's extensive testing and belief in the safety of the override process, it is important to note that the ChimeraOS team intentionally leaves it up to the user to decide whether to take the "risk" of enabling DSDT overrides.
 
-- The latest installation media now has an "Advanced Install" option that will allow users to enable DSDT overrides during a new or repair install. Users are also able to select the `Unstable` deployment branch if desired. Unstable images are not intended for general use and are used to develop new features or test new hardware. As breakages that require re-installation are common, we do not recommend running unstable unless you are specifically wanting to test a new feature or device and you've spoken to a ChimeraOS Developer on our [Discord server.](https://discord.gg/fKsUbrt)
+- The latest installation media now has an "Advanced Install" option that will allow users to enable DSDT overrides during a new or repair install. Users who don't select this option during install can manually run `frzr-tweaks` with sudo to enable these fixes. Users are also able to select the `Unstable` deployment branch if desired. Unstable images are not intended for general use and are used to develop new features or test new hardware. As breakages that require re-installation are common, we do not recommend running unstable unless you are specifically wanting to test a new feature or device and you've spoken to a ChimeraOS Developer on our [Discord server.](https://discord.gg/fKsUbrt)
 
 ## Main Components
 - linux-chimeraos 6.3.9-chos2
@@ -44,6 +44,8 @@ This has been an especially long development cycle for us as many of our long-te
 - The AMD P-State driver will now be used on supported devices.
 - Added a Thai font.
 - Users will no longer experience errors that falsely indicate an upgrade failure during future upgrades.
+- Added screen rotation quirk for the AYN Loki Max and AOKZOE A1 Pro.
+- Intel OneXPlayer devices should now have much better compatibility.
 
 
 # ChimeraOS 42 (2023-05-11)
