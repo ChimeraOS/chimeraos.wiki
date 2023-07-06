@@ -89,7 +89,7 @@ For Dreamcast, PlayStation, Saturn, and Sega/Mega CD ROMs, the CHD format is hig
 Super Nintendo MSU1 ROMs are a special case as they involve a number of PCM files. In order to upload to Chimera, all of the pcm files, the msu file, and the ROM file need to be zipped together in a single-level zip file (no subfolders) named <romname>.zip, and the romname must include the extension. 
 
 Example:
-
+```
 gamerom.sfc.zip
 |- gamerom.sfc
 |- gamerom.msu
@@ -97,6 +97,7 @@ gamerom.sfc.zip
 |- gamerom-2.pcm
 ...
 |- gamerom-999.pcm
+```
 
 # Emulation BIOS files
 
