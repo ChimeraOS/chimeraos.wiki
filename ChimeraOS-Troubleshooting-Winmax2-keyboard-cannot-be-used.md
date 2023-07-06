@@ -1,1 +1,0 @@
-Hello, my device is gpd winmax2. After installing chimeraOS, the keyboard cannot input, but it can be used when entering BIOS after booting up. How can I solve this problem? Thank you!
