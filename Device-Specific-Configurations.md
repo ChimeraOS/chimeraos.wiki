@@ -8,11 +8,15 @@ While we do our best to thoroughly test each device quirk that is listed here, a
 # Tweaks
 
 ## AOKZOE A1
-There are three main issues with the AOKZOE A1. The audio is distorted, the rotation of the TTY is not correct, and the display EDID is incomplete, leading to certain refresh rates not working properly. There is a dedicated script that solves all of these issues in a single step.
+### Issue: The display EDID is incomplete leading to certain refresh rates not working properly. [Firmware Overrides](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#firmware-overrides) can be enabled that resolve the screen refresh rates.
 
-1.) Run the device quirks script
+## Asus Rog Ally
+### Issue: Wi-Fi, Bluetooth, Audio, or extra keys stop working. This can happen after the system goes into suspend, after booting to Linux after being in the BIOS, or may occur randomly after a few successful boots.
+- Solutions:
+1.) Do a cold boot by holding power for 10 seconds. This clears the bad power state on some of the components and allows them to properly initialize on the next boot sequence.
 
-1.1) `sudo /etc/device-quirks/id-device`
+### Issue: Audio does not work, even after a cold boot.
+1.)[Firmware Overrides](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#firmware-overrides) *MUST* be used for audio to work properly as of BIOS 322.
 
 ## AYANEO 2
 ### Issue: Unable to control the LED's around the joysticks.
@@ -26,7 +30,7 @@ There are three main issues with the AOKZOE A1. The audio is distorted, the rota
 
 ## AYANEO 2021
 ### Issue: The BMI160 Gyro is improperly labeled in the BIOS.
-- Solutions: This solution is not currently available as the script needs to be updated for systemd-boot. 
+[Firmware Overrides](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#firmware-overrides) can be enabled that changes the ACPI ID of the BMI160 to properly load in the kernel driver.
 
 ## AYANEO AIR
 ### Issue: Speakers are out of phase, causing distorted audio. 
@@ -65,22 +69,4 @@ This is due to a hardware defect from the factory
 
 ## GPD WinMax2
 ### Issue: The BMI160 Gyro is improperly labeled in the BIOS.
-- Solutions: This solution is not currently available as the script needs to be updated for systemd-boot. 
-
-## Asus Rog Ally [WIP]
-### Known issues: If you run into issues with Wi-Fi, bluetooth, or extra keys not working do a cold boot by holding power for 10 seconds.
-- Solutions:
-
-1.) Requires manual steps from the user at this point in time. Use of ChimeraOS `Unstable` builds are required.
-
-2.) Firmware overrides *MUST* be used or else nothing will work unless Asus releases a BIOS update fixing issues with the ACPI tables.
-
-3.) Starting with v43, ChimeraOS will be using a custom `linux-chimeraos` kernel that has bleeding edge patches the ChimeraOS team creates. (Work has been submitted upstream with most of it pending for the 6.5 kernel release).
-
- - HOW-TO
-
-1.) Update to the latest unstable build of ChimeraOS using ```sudo frzr-deploy chimeraos/chimeraos:unstable```
-
-2.) Run ```sudo frzr-tweaks``` to apply the firmware overrides if it wasn't automatically applied. If you get an error message saying "firmware overrides are disabled" you will need to manually enable it by changing `export USE_FIRMWARE_OVERRIDES=0` in `/etc/device-quirks/device-quirks` to `export USE_FIRMWARE_OVERRIDES=1` and then rerun ```sudo frzr-tweaks```. It should successfully apply the DSDT override and all that is left for you to do is to do a cold boot by holding the power button for `10 seconds` and turn the device on.
-
-3.) If new BIOS updates come out the ChimeraOS team will need DSDT dumps from it to apply patches to or else they will fail the checksum patch and no overrides will be applied.
+[Firmware Overrides](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#firmware-overrides) can be enabled that changes the ACPI ID of the BMI160 to properly load in the kernel driver.
