@@ -126,6 +126,9 @@ A system notification will appear when an update is available. You can also sele
 
 Plug in a keyboard and press ctrl-alt-f3; the default username/password is gamer/gamer. To switch back to the UI, press ctrl-alt-f7.
 
+## My games are limited to 720p/800p even though my display runs at a higher resolution.
+Valve recently removed the global setting for this. Resolutions higher than 800p will need to be manually added per game in each games display settings.
+
 ## How do I connect via SSH?
 
 **Windows/Mac/Linux**
