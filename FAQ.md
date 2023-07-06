@@ -94,6 +94,7 @@ These files are located under `${HOME}/.local/share/chimera/content/gog`. The ga
     Sega/Mega CD *
     Super GameBoy * 
     Super Nintendo
+    Super Nintento MSU1
     TurboGrafx-16/PC Engine
 
     * requires BIOS file to function
