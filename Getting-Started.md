@@ -16,7 +16,7 @@ You can install any Steam game, but not all games will work. You can check out o
 
 # Non-Steam software
 
-Out of the box, ChimeraOS supports installing software from Epic Games Store, GOG, Flathub, and even allows you to install ROMs for many retro console platforms.
+Out of the box, ChimeraOS supports installing software from Epic Games Store, GOG, Flathub, and even allows you to install ROMs for many retro console platforms. Also, uploading AppImages is supported, though we can't guarantee compatibility of any single AppImage with the ChimeraOS environment. 
 
 This is all done through a web app that allows you to connect and install software onto your ChimeraOS computer remotely. 
 
@@ -75,6 +75,7 @@ Emulators for the following retro consoles are included and supported out of the
  - Sega/Mega CD
  - Super Game Boy
  - Super Nintendo
+ - Super Nintendo MSU1
  - TurboGrafx-16/PC Engine
 
 
@@ -85,6 +86,17 @@ ROM files should be in the correct format as expected by the respective emulator
 
 For Dreamcast, PlayStation, Saturn, and Sega/Mega CD ROMs, the CHD format is highly recommended. It is a single-file format which allows easy uploading of ROMs through the Chimera web interface. Cue/Bin formatted ROMs are not supported.
 
+Super Nintendo MSU1 ROMs are a special case as they involve a number of PCM files. In order to upload to Chimera, all of the pcm files, the msu file, and the ROM file need to be zipped together in a single-level zip file (no subfolders) named <romname>.zip, and the romname must include the extension. 
+
+Example:
+
+gamerom.sfc.zip
+|- gamerom.sfc
+|- gamerom.msu
+|- gamerom-1.pcm
+|- gamerom-2.pcm
+...
+|- gamerom-999.pcm
 
 # Emulation BIOS files
 
