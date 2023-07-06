@@ -1,6 +1,19 @@
 # Introduction
 ChimeraOS's design philosophy is to cast a wide net when it comes to compatibility of hardware. The ability to install on as many configurations as possible sometimes presents the opportunity for conflicts with necessary quirks or workarounds for some devices. As such, these are not normally enabled by default but if well understood they can be included in the image in a disabled state or documented with steps to reproduce. This page attempts to document general quirks and how to enable them.
 
+# Firmware Overrides
+Some devices have bugs in their ACPI tables or display firmware that can cause issues with various devices. The device-quirks scripts are able to install overrides that resolve these issues. The ChimeraOS team intentionally disables DSDT and EDID overrides by default. This decision is made to ensure that users have full control over their firmware settings and can make an informed decision about enabling overrides. Despite the community's extensive testing and belief in the safety of the override process, it is important to note that the ChimeraOS team intentionally leaves it up to the user to decide whether to take the "risk" of enabling DSDT overrides.
+
+## Enabling
+There are two ways to enable firmware overrides:
+- Select the "Advanced Install" option when doing a fresh install or repair install. This will enable firmware overrides until disabled manually
+- Edit `/etc/device-quirks/device-quirks.conf` and change `export USE_FIRMWARE_OVERRIDES=0` to `export USE_FIRMWARE_OVERRIDES=1`
+
+## Applying
+To apply firmware overrides, as well as other configuration tweaks for your device, simply run `frzr-tweaks` with `sudo` to run the script to identify your device and apply changes.
+
+For DSDT overrides, your system's checksum will be compared against the database of "fixed" DSDT's. If your checksum matches, the DSDT override will be installed and metadata from your BIOS is recorded. During upgrades, if the metadata information matches your current BIOS, the previously used DSDT can be loaded. Upgrading your BIOS will cause this check to fail and after the next boot your system will load without an override. If your new BIOS is supported by a quirk it will be applied by running `frzr-tweaks` again manually. If it is not supported but still requires an override, please open an [issue](https://github.com/ChimeraOS/device-quirks/issues) on the device quirks GitHub page.
+
 # TDP Controls 
 
 > :warning: **Warning**
