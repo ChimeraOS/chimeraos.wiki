@@ -150,7 +150,7 @@ Sometimes plugging into the motherboard is all you need to do to get things work
 
 This is useful for desktops AND laptops alike. If you have a Ryzen CPU with an iGPU and a RTX 4090 this is your way of using Nvidia with ChimeraOS with excellent performance and as trouble free as it can be! You can use an Intel CPU as well, and it will be fine, but AMD is the preferred option.
 
-## Dual booting Windows and ChimeraOS on the same Disk
+# Dual booting Windows and ChimeraOS on the same Disk
 
 Some considerations first:
 
