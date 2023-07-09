@@ -14,6 +14,7 @@
 :mdns-android-feature-request: https://issuetracker.google.com/issues/140786115
 :mdns-bonjour: https://support.apple.com/kb/dl999
 :mdns-systemd-resolved: https://wiki.archlinux.org/index.php/Systemd-resolved#mDNS
+:gamescope-session: https://github.com/ChimeraOS/gamescope-session/blob/21781e13b1a043f0810a7eb9d9b5b6fc65018ec4/usr/share/gamescope-session/device-quirks#L8
 
 [abstract]
 This page is a knowledge base on how to solve common problems in ChimeraOS.
@@ -165,3 +166,17 @@ At the command line, run the following command:
 `systemctl --user enable --now aya-air-audio.service`
 
 Now in the Steam Audio settings, select the "AYANEO" output device.
+
+
+== Known issues and fixes for the current stable release of ChimeraOS
+=== My emulators and other non-steam apps stopped working!
+Flatpaks, and maybe more non-steam apps may no longer work. When fixing an issue that the Nvidia driver caused with steam games we accidentally created a problem for non-steam games. To undo these changes you will need to comment out the line 8 of {gamescope-session}[gamescope-session]. The easiest way to do this is using `nano` to edit the file with sudo permissions. We will also need to unlock the filesystem to do this using `sudo frzr-unlock`. Here is an example of what you would need to type into the terminal window from the desktop or from the TTY.
+
+`sudo nano /usr/share/gamescope-session/device-quirks`
+
+Find line 8 and add a # to comment out the line and make it look like this.
+
+`#  export VK_DRIVER_FILES=$(ls -1 -d /usr/share/vulkan/icd.d/* | grep -v nvidia | tr '\n' ':' | sed 's/:$//')`
+
+=== Poor performance on AMD GPU after upgrading
+We are currently investigating this issue and trying to figure out the fix. You might want to downgrade to v42 for now until we can provide a fix. To do this you will run `sudo frzr-deploy chimeraos/chimeraos:42` from any terminal window.
