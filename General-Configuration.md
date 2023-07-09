@@ -130,7 +130,7 @@ echo “export GAMESCOPECMD="/usr/bin/gamescope -e --generate-drm-mode-fixed --x
 
 Depending on the system you may need to modify the above command, we'll update the wiki with Gamescope variables.
 
-## Multi-GPU Management Utility (eGPU and iGPU + Dedicated GPU Configurations)
+# Multi-GPU Management Utility (eGPU and iGPU + Dedicated GPU Configurations)
 
 Starting with chimeraOS v42 it is now possible to configure what GPU you want to be used for the gamescope-session making it really easy to to specify what GPU you want to be used for gamescope. This helps us do the following:
 - Use an iGPU of any compatible CPU to do the compositing and use a dedicated GPU to run the games. (Extremely useful for Nvidia)
