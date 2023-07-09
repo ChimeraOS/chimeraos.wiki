@@ -64,6 +64,8 @@ The software will automatically detect and enable any detected capabilities.
 ### Selecting a session
 * From a TTY, `chimera-session gamepadui-with-qam` provides the Steam Big Picture UI with an additional overlay. This is a transitional mode while we work on getting OpenGamepadUI feature complete. For many handhelds a button has been mapped on the built in controller to open the overlay. If using a controller the button combination `guide + b` will open the overlay.
 * From a TTY, `chimera-session opengamepadui` provides a full replacement UI. It is intended as a multi-library launcher ecosystem with built in plugin support. Currently only the Steam plugin is available, but GOG and EGS are in development with plans for emulator support as well. This session also allows for updates to the client without the need for full OS releases.
+* From a TTY, `chimera-session gamepadui` will bring you back to the default vanilla Steam GamepadUI (or Steam Deck) user interface, if you have a need to do so.
+* From a TTY, `chimera-session desktop` is a way to switch to desktop mode if for some reason "switch to desktop mode" is not working in any UX
 
 ## PowerControl with DeckyLoader
 > ⚠️ **Warning**
