@@ -40,7 +40,7 @@ This is due to a hardware defect from the factory
 
 1.) (v42+) Enable the systemd unit that inverts the phase of one speaker.
 
-1.1) `sudo systemctl --user enable --now aya-air-audio`
+1.1) `systemctl --user enable --now aya-air-audio`
 
 1.2) In the audio settings, select the new `AYANEO` device.
 
