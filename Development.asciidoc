@@ -281,7 +281,8 @@ All the development of new features for major releases are made in the `master` 
 
 > _Pro tip: add `[skip ci]` to the commit message to avoid triggering a build._
 
-Once you are happy with the changes made and unstable builds became usable with the new features a stabilizing process can begin. Manually Run the Action [Create Stable Branch](https://github.com/ChimeraOS/chimeraos/actions/workflows/release-branch.yml) from the branch `master` to automatically set up:
+Once you are happy with the changes made and unstable builds became usable with the new features a stabilizing process can begin. Manually Run the Action https://github.com/ChimeraOS/chimeraos/actions/workflows/release-branch.yml[Create Stable Branch] from the branch `master` to automatically set up:
+
  - Branch the current `master` into a new `stable-XX` branch. The `XX` numebr will be read from the manifest in `master` and filled in by the action.
  - Fixate the variable `ARCHIVE_DATE` to yesterday thus freezing the Archlinux repository versions
  - Set up all `AUR_PACKAGES` as git submodules
