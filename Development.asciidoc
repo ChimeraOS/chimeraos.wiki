@@ -281,14 +281,14 @@ All the development of new features for major releases are made in the `master` 
 
 > _Pro tip: add `[skip ci]` to the commit message to avoid triggering a build._
 
-Once you are happy with the changes made and unstable builds became usable with the new features a stabilizing process can begin. Manually Run the Action https://github.com/ChimeraOS/chimeraos/actions/workflows/release-branch.yml[Create Stable Branch] from the branch `master` to automatically set up:
+Once you are happy with the changes made and unstable builds became usable with the new features a stabilizing process can begin. Manually run the action https://github.com/ChimeraOS/chimeraos/actions/workflows/release-branch.yml[Create Stable Branch] from the branch `master` to automatically set up:
 
- - Branch the current `master` into a new `stable-XX` branch. The `XX` numebr will be read from the manifest in `master` and filled in by the action.
+ - Branch the current `master` into a new `stable-XX` branch. The `XX` number will be read from the manifest in `master` and filled in by the action.
  - Fixate the variable `ARCHIVE_DATE` to yesterday thus freezing the Archlinux repository versions
  - Set up all `AUR_PACKAGES` as git submodules
  - Increment the `master` manifest version by 1
 
-A new build will be pushed to `testing` channel automatically. All fixes should now be commited into `stable-XX` branch.
+New commits on this branch will trigger a build and pushed to the `testing` channel automatically. All fixes should now be committed into `stable-XX` branch. If you want to trigger a build immediately after the Create Stable Branch action, you can also trigger a build manually giving a branch argument to https://github.com/ChimeraOS/chimeraos/actions/workflows/stable.yml[System image build - stable ].
 
 When the testing passes all release criteria release the build as `stable` channel as usual. Don't forget to add the same fixes to `master` if appropriate.
 
