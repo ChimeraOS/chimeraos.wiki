@@ -10,6 +10,7 @@ This is a bugfix release to address some regressions and problems with the Chime
 
 - Fixed a bug with flatpaks not starting in GamepadUI due to some Nvidia Vulkan shenannigans that affected non-Nvidia users. 
 - Fix the Return to GameMode shortcut on Desktop mode to return to the correct session that was used before switching.
+- removed ryzenadj-controller (not ryzenadj itself) due to some incompatibilities with python's asyncio.
 
 # ChimeraOS 43 (2023-07-06)
 
