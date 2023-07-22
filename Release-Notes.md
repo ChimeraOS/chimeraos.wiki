@@ -1,3 +1,16 @@
+# ChimeraOS 43-1 (Upcoming)
+This is a bugfix release to address some regressions and problems with the ChimeraOS 43 cycle. No new features are rolled out with this one.
+
+## Main Components
+- linux-chimeraos 6.3.9-chos2
+- OpenGamepadUI 0.19.2
+- Mesa version: 23.1.3
+
+## Fixes and improvements
+
+- Fixed a bug with flatpaks not starting in GamepadUI due to some Nvidia Vulkan shenannigans that affected non-Nvidia users. 
+- Fix the Return to GameMode shortcut on Desktop mode to return to the correct session that was used before switching.
+
 # ChimeraOS 43 (2023-07-06)
 
 This has been an especially long development cycle for us as many of our long-term projects have come together for this release. One of our long term frustrations has been balancing the need for general support while many new devices, especially handhelds, require per device configuration changes. Going forward it will be much easier to enable device specific patches during installations and upgrades. Additionally, we have been finding and fixing kernel bugs over the last few releases, which is why we have been shipping the 6.1 kernel since v38. To combat this, ChimeraOS has started shipping its own kernel. The kernel is still based on the Arch kernel and will enable us to apply upstream patches that affect gaming performance, add gaming features, or fix hardware problems much sooner. It will also ensure we have more control over the kernel that is shipped, which will make the development cycle more predictable. The goal is to stay as close to Arch mainline as possible while avoiding regressions to currently supported hardware.
