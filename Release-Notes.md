@@ -1,4 +1,4 @@
-# ChimeraOS 43-1 (Upcoming)
+# ChimeraOS 43-1 (2023-07-23)
 This is a bugfix release to address some regressions and problems with the ChimeraOS 43 cycle. No new features are rolled out with this one.
 
 ## Main Components
