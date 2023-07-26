@@ -19,6 +19,13 @@
 [abstract]
 This page is a knowledge base on how to solve common problems in ChimeraOS.
 If you wish to add to it, please contact us.
+== Installation issues
+
+=== SSD/HDD are not showing up for installation
+We've seen this issue reported a few times and in one occasion it was related to Intel RST (Rapid Storage Technology). The fix was to disable this feature in the bios.
+
+=== The installer said the installation failed, what do I do?
+Unfortunately these issues are hard to isolate and give an easy answer too. It could be as simple as the Github servers are having problems and the download you received was corrupted so the install failed. Multiple users have reported that the installation worked after waiting a while and trying again or by trying a different network connection.
 
 == Logs
 
