@@ -43,7 +43,7 @@ ChimeraOS works very differently compared to traditional operating systems. The 
 
 The installation media is occasionally updated with new hardware support, bug fixes, or other minor changes. These releases don't necessarily coincide with releases of the operating system.
 
-##Why do I have to wait for shaders to be compiled on launch of a game?
+## Why do I have to wait for shaders to be compiled on launch of a game?
 
 This can be a very long process for some games, and while it can usually be skipped, there is a way to pre-download these shaders if they are available.  If you switch to Desktop mode you can open Steam's Settings, and in the Downloads section there's a subsection called Shader Pre-caching, where pre-caching can be enabled and also background processing can be enabled. Enabling both of these should reduce or even eliminate the initial shader compilation step when launching a game.
 
