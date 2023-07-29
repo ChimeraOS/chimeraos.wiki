@@ -100,8 +100,18 @@ These files are located under `${HOME}/.local/share/chimera/content/gog`. The ga
     Super Nintendo
     Super Nintento MSU1
     TurboGrafx-16/PC Engine
+    Wii **
 
     * requires BIOS file to function
+    ** Only works with an actual WiiMote at this time
+
+## Why can't I access the RetroArch menu?
+
+Access to the RetroArch menu is disabled by default to preserve the simple console experience. It's possible to enable the menu, but changing settings may create a configuration that we can't support, so be aware that you may be on your own.  The config file is located in /home/gamer/.config/retroarch/retroarch.cfg but be aware that Chimera periodically merges default config files with this file. You can add `input_menu_toggle_gamepad_combo = 9` to the file to make Gamepad-Down+Select open the RetroArch menu.
+
+## Where does ChimeraOS store the ROMs?
+
+If you need to back them up or grab a copy they are stored in `/home/gamer/.local/share/chimera/content`
 
 ## What third-party stores does the Chimera app support?
 
