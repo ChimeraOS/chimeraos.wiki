@@ -100,10 +100,9 @@ These files are located under `${HOME}/.local/share/chimera/content/gog`. The ga
     Super Nintendo
     Super Nintento MSU1
     TurboGrafx-16/PC Engine
-    Wii **
 
     * requires BIOS file to function
-    ** Only works with an actual WiiMote at this time
+
 
 ## Why can't I access the RetroArch menu?
 
