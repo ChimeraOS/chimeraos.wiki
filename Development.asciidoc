@@ -297,6 +297,8 @@ When the testing passes all release criteria release the build as `stable` chann
 === OneXPlayer Mini AMD
 Press the orange button and volume up button at the OneXPlayer logo at boot.
 
+=== AyaNeo Air1S
+Hold down volume down as the device powers on.  You will need a USB keyboard to page through settings.
 
 == Debugging Mesa
 
