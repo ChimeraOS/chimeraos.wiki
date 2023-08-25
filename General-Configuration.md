@@ -97,6 +97,8 @@ reboot
 - An ElectricPlug Icon will be present at the bottom for DeckyLoader, highlight it and press `A`
 - PowerControl will now be present in the DeckyLoader list.
 
+**NOTE** - if your plugin is capped to 15W TDP, it probably means that the plugin developer hasn't added your device to the plugin yet. You can try using the latest version of the original source plugin for PowerControl, found here: https://github.com/mengmeet/PowerControl/releases 
+
 ### Update PowerControl
 If an update is released you will need to update it manually. Use the following steps:
 ```
