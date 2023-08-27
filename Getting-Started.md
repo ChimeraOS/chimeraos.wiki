@@ -7,7 +7,8 @@ See [our download page](https://chimeraos.org/download) for system requirements,
 
 Once installation is complete and the computer is restarted, you will be presented with some basic setup screens after which you will need to log in to Steam.
 
-Once logged in to Steam, you should be presented with Gamepad/Deck UI. Some hardware will fail to initialize gamescope or steam. If multiple failures are detected the system will failsafe into the gnome desktop environment. If that happens additional troubleshooting will be required. You can submit an issue on GitHub or contact us in the #help channel on discord.
+Once logged in to Steam, you should be presented with Gamepad/Deck UI. Some hardware will fail to initialize gamescope or Steam. If multiple failures are detected the system will drop into the Gnome desktop environment. If that happens additional troubleshooting will be required. You can submit an issue on GitHub or contact us in the #help channel on Discord.
+
 
 # Steam games
 
@@ -18,7 +19,7 @@ You can install any Steam game, but not all games will work. You can check out o
 
 Out of the box, ChimeraOS supports installing software from Epic Games Store, GOG, Flathub, and even allows you to install ROMs for many retro console platforms. Also, uploading AppImages is supported, though we can't guarantee compatibility of any single AppImage with the ChimeraOS environment. 
 
-This is all done through a web app that allows you to connect and install software onto your ChimeraOS computer remotely. 
+This is all done through a web app that allows you to remotely connect and install software onto your ChimeraOS computer. 
 
 You can [connect to the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) via any browser on a phone or another computer.
 
