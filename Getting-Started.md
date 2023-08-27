@@ -10,6 +10,16 @@ Once installation is complete and the computer is restarted, you will be present
 Once logged in to Steam, you should be presented with Gamepad/Deck UI. Some hardware will fail to initialize gamescope or Steam. If multiple failures are detected the system will drop into the Gnome desktop environment. If that happens additional troubleshooting will be required. You can submit an issue on GitHub or contact us in the #help channel on Discord.
 
 
+# OS updates
+
+When an operating system update is available, Steam will display an orange notification icon.
+You can also manually check for updates at any time by navigating to the System screen in the Settings.
+
+After an update is completed, you must restart the system to apply the changes.
+
+Note that Steam does not distinguish between Steam client updates and OS updates unless you enable Developer mode.
+
+
 # Steam games
 
 You can install any Steam game, but not all games will work. You can check out our [compatibility page](https://chimeraos.org/games) for a limited set of games tested specifically on ChimeraOS. For more general Linux game compatibility information, see [ProtonDB](https://www.protondb.com).
