@@ -18,6 +18,7 @@ You can also manually check for updates at any time by navigating to the System 
 After an update is completed, you must restart the system to apply the changes.
 
 Note that Steam does not distinguish between Steam client updates and OS updates unless you enable Developer mode.
+Steam will also show SteamOS release notes which have no bearing on ChimeraOS.
 
 
 # Steam games
