@@ -19,6 +19,7 @@
 [abstract]
 This page is a knowledge base on how to solve common problems in ChimeraOS.
 If you wish to add to it, please contact us.
+
 == Installation issues
 
 === SSD/HDD are not showing up for installation
