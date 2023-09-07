@@ -1,3 +1,21 @@
+# ChimeraOS 44 (tbd)
+todo
+
+## Main Components
+- linux-chimeraos 6.4.11-chos3
+- OpenGamepadUI: XXXX
+- Mesa version: 23.1.7-chos1
+
+## Fixes and improvements
+- Xbox controllers via bluetooth has a fix where xbox button + A would not bring up the QAM.
+- Implement swap, should be compatible with CryoUtilities
+- (AMDGPU only): gpu resets will now restart gamescope session instead of crash.
+- Implement non-vsync framelimiter for gamescope.
+- Games should now launch with maximum display resolution, instead of being limited to 720p
+- Included zenergy, that should monitor power for some selected AMD (desktop) cpu's in mangohud.
+
+
+
 # ChimeraOS 43-1 (2023-07-23)
 This is a bugfix release to address some regressions and problems with the ChimeraOS 43 cycle. No new features are rolled out with this one.
 
