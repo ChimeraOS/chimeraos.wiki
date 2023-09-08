@@ -2,7 +2,7 @@
 todo
 
 ## Main Components
-- linux-chimeraos 6.4.11-chos3
+- linux-chimeraos 6.5.2-chos1
 - OpenGamepadUI: XXXX
 - Mesa version: 23.1.7-chos1
 
@@ -10,7 +10,7 @@ todo
 - Xbox controllers via bluetooth has a fix where xbox button + A would not bring up the QAM.
 - Implement swap, should be compatible with CryoUtilities
 - (AMDGPU only): gpu resets will now restart gamescope session instead of crash.
-- Implement non-vsync framelimiter for gamescope.
+- Implement non-vsync framelimiter for gamescope. This is known to be erratic sometimes, the best frame-limited experience is still with v-sync.
 - Games should now launch with maximum display resolution, instead of being limited to 720p
 - Included zenergy, that should monitor power for some selected AMD (desktop) cpu's in mangohud.
 
