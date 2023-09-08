@@ -14,6 +14,27 @@ todo
 - Games should now launch with maximum display resolution, instead of being limited to 720p
 - Included zenergy, that should monitor power for some selected AMD (desktop) cpu's in mangohud.
 
+### OpenGamepadUI Changes
+- Performance Profiles are now supported. Profiles are per game and per power state (docked or undocked). Settings from Power Tools will automatically be applied when a game is launched or when the power state is changed. Launching a game or changing the power state for a given profile for the first time will duplicate the currently loaded profile. Changes made after that will only apply to the currently loaded profile.
+- The input subsystem has been refactored. Most of the changes will not have a noticeable impact yet, but enable future features.
+- Improved controller support for the ROG Ally, 7 additional hardware level key combos have been mapped.
+- Fixed back button support for GPD Win4.
+- Added full controller support for the following devices: Ayn Loki Zero, AYANEO Air Plus (Intel), and AYANEO Air 1S.
+- Added TDP control support for the entire AMD 7000 series APUs.
+- Kernel version and GPU driver are now displayed with the system information.
+
+
+### HandyGCCS Changes
+- HandyGCCS has been entirely refactored to reduce complexity when adding new handheld devices, reduce maintenance complexity, and improve specific functionality on a per device basis. As a consequence, support for gyro input has been temporarily removed until a more reliable method can be developed. Previously only devices with a BMI160 gyro we're supported.
+- The overall latency of the service has been greatly improved. This has removed the incidental "A" button passthrough events that could occasionally occur. Input is now processed before Steam and should behave more reliably.
+- The power button can now be configured on all supported hardware to function as suspend (default), shutdown, or hybernate (Requires swap size equal to your RAM). Shutdown mode while in Steam's GamepadUI will act like a steam deck long press of the power button and open the power menu.
+- Suspend looping caused by HandyGCCS has been fixed.
+- Debug statements will now be more verbose when something has failed.
+- Most devices from OneXPlayer and AOKZOE will now have the turbo button act as the QAM button in steam. Older models (pre 5800U) do not have this functionality. Users of the OneXPlayer Mini 5800U can install an optional beta BIOS to gain this functionality. Check out the OneXPlayer Linux discord for details if interested.
+- Improved controller support for the ROG Ally, 7 additional hardware level key combos have been mapped.
+- Fixed back button support for GPD Win4.
+- Added full controller support for the following devices: Ayn Loki Zero, AYANEO Air Plus (Intel), and AYANEO Air 1S.
+- Most handheld devices can now hold the button mapped to Xbox/mode to enter the steam mouse mode while in GamepadUI. Devices that do not have momentary buttons (OXP, AOKZOE, ROG Ally) do not have this functionality as they only produce the keypress when released. The built in most mode for OXP and AOKZOE devices will continue to function as normal.
 
 
 # ChimeraOS 43-1 (2023-07-23)
