@@ -13,9 +13,9 @@ To install EmuDeck on ChimeraOS:
 
 NOTE: Launching Steam ROM Manager from the Desktop menu does not work, launch Steam ROM Manager from the EmuDeck application as a workaround.
 
-#### EmulationStation-DE and RetroArch
+### EmulationStation-DE and RetroArch
 
-EmuDeck downloads EmulationStation-DE (AppImage) and RetroArch (Flatpak). In order to use EmuDeck's pre-configured RetroArch with its bundled EmulationStation-DE, you will need to create a custom `es_find_rules.xml` and place it in `/home/gamer/.emulationstation/custom_systems`. 
+EmuDeck downloads EmulationStation-DE (AppImage) and RetroArch (Flatpak). In order to use EmuDeck's pre-configured RetroArch with its bundled EmulationStation-DE, you will need to create a custom `es_find_rules.xml` and place it in `/home/gamer/.emulationstation/custom_systems`.
 
 To create a custom `es_find_rules.xml`:
 1. Create a `es_find_rules.xml` file
@@ -68,3 +68,22 @@ To create a custom `es_find_rules.xml`:
 
 4. Save and exit out of the file
 5. Place the `es_find_rules.xml` file in the `/home/gamer/.emulationstation/custom_systems` folder
+
+### RetroArch Controls
+
+**Note:** This section is specifically referring to the RetroArch Flatpak installed by EmuDeck. 
+
+If input is not working in RetroArch, you will need to change the `Input` driver to `SDL`.
+
+To change the driver:
+
+1. Open RetroArch (the Flatpak installed by EmuDeck)
+    * To open RetroArch: Add RetroArch to Steam through the `Emulators` parser in Steam ROM Manager. Afterwards, you can open RetroArch directly in Game Mode
+2. Click the `Settings` menu
+3. Click `Drivers`
+4. Select `Input`
+5. Select `sdl2`
+6. Back out of the `Drivers` menu and select the `Main Menu`
+7. Click `Configuration File`
+8. Click `Save Current Configuration` and exit out of RetroArch
+9. Your RetroArch controls will now work in Game Mode
