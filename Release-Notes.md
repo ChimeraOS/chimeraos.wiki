@@ -3,7 +3,7 @@ todo
 
 ## Main Components
 - linux-chimeraos 6.5.2-chos1
-- OpenGamepadUI: XXXX
+- OpenGamepadUI: 0.21.7
 - Mesa version: 23.1.7-chos1
 
 ## Fixes and improvements
