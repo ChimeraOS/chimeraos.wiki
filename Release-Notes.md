@@ -8,7 +8,7 @@ todo
 
 ## Fixes and improvements
 - Xbox controllers via bluetooth has a fix where xbox button + A would not bring up the QAM.
-- Implement swap, this can be resized via CryoUtilities.
+- Implement swapfile. The default is set at 1GB, the method used is compatible with CryoUtilities.
 - (AMDGPU only): gpu resets will now restart gamescope session instead of crash.
 - Implement non-vsync framelimiter for gamescope. This is known to be erratic sometimes, the best frame-limited experience is still with v-sync.
 - Games should now launch with maximum display resolution, instead of being limited to 720p.
