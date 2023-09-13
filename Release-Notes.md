@@ -8,10 +8,10 @@ todo
 
 ## Fixes and improvements
 - Xbox controllers via bluetooth has a fix where xbox button + A would not bring up the QAM.
-- Implement swap, should be compatible with CryoUtilities
+- Implement swap, this can be resized via CryoUtilities.
 - (AMDGPU only): gpu resets will now restart gamescope session instead of crash.
 - Implement non-vsync framelimiter for gamescope. This is known to be erratic sometimes, the best frame-limited experience is still with v-sync.
-- Games should now launch with maximum display resolution, instead of being limited to 720p
+- Games should now launch with maximum display resolution, instead of being limited to 720p.
 - Included zenergy, that should monitor power for some selected AMD (desktop) cpu's in mangohud.
 
 #### OpenGamepadUI Changes
