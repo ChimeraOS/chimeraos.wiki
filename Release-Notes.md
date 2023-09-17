@@ -10,7 +10,7 @@ Highlights of this release are:
 - Included zenergy, this driver can monitor power for some selected AMD (desktop) cpu's and are exposed in Mangohud/overlay.
 
 Known issues:
-- Due to switching to LLVM16 some Valve (source 1) games are known to be broken. A known workaround is by setting a LD_PRELOAD command as noted [here](https://github.com/ValveSoftware/Source-1-Games/issues/5043#issuecomment-1697858996) or use proton for these games. This is known to fix Team Fortress 2, however this could have VAC implications, so use on your own risk.
+- Due to switching to LLVM16 some Valve (source 1) games are known to be broken. A known workaround is by setting a LD_PRELOAD command as noted [here](https://github.com/ValveSoftware/Source-1-Games/issues/5043#issuecomment-1697858996) or use proton for these games. This is known to fix Team Fortress 2, however this could have VAC implications. So these workarounds are on your own risk.
 
 ## Main Components
 - linux-chimeraos 6.5.3-chos1
