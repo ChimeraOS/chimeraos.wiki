@@ -21,6 +21,8 @@ In the last few releases we have discovered multiple examples with Nvidia driver
 - Included zenergy, this driver can monitor power for some selected AMD (desktop) cpu's and is exposed in Mangohud/overlay.
 - Xbox controllers via bluetooth have a fix where xbox button + A would not bring up the QAM.
 - (AMDGPU only): GPU hangs/resets will now restart gamescope session instead of crash.
+- Steam-removable-media has been updated to stay in line with recent changes by Valve for managing external devices within the Steam UI.
+- Fixed a bug when automounting drives that are system partitions for other operating systems could cause those systems to become unbootable. 
 
 #### OpenGamepadUI Changes
 - Performance Profiles are now supported. Profiles are per game and per power state (docked or undocked). Settings from Power Tools will automatically be applied when a game is launched or when the power state is changed. Launching a game or changing the power state for a given profile for the first time will duplicate the currently loaded profile. Changes made after that will only apply to the currently loaded profile.
