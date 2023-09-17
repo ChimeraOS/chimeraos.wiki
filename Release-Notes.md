@@ -1,18 +1,21 @@
 # ChimeraOS 44 (tbd)
-todo
+This release has been a bit longer as we wanted it to be. But the groundwork we have laid out in the previous releases have been bearing fruit, so you can expect more releases in the future. This release has a lot of smaller bugfixes all around and off course some bumps in major components that will also help playing (newer) games with higher performance. 
+
+Highlights of this release are:
+- No DSDT override requirement for ROG ally required anymore.
+- Added a (dynamic) swapfile, this has been reported to boost a lot of games. The default has been set to 1 GB, same as the SteamDeck, and compatible with tools like CryoUtilities.
+- Games should now launch with the maximum display resolution, instead of being limited to 720p as before. Users are no longer required to set for each game, instead the maximum display resolution is always used.
+- Implement non-vsync framelimiter for gamescope. This is known to be erratic sometimes, the best frame-limited experience is still with v-sync'ed games.
+- Included zenergy, this driver can monitor power for some selected AMD (desktop) cpu's and are exposed in Mangohud/overlay.
 
 ## Main Components
-- linux-chimeraos 6.5.2-chos1
+- linux-chimeraos 6.5.3-chos1
 - OpenGamepadUI: 0.21.7
 - Mesa version: 23.1.7-chos1
 
 ## Fixes and improvements
-- Xbox controllers via bluetooth has a fix where xbox button + A would not bring up the QAM.
-- Implement swapfile. The default is set at 1GB, the method used is compatible with CryoUtilities.
-- (AMDGPU only): gpu resets will now restart gamescope session instead of crash.
-- Implement non-vsync framelimiter for gamescope. This is known to be erratic sometimes, the best frame-limited experience is still with v-sync.
-- Games should now launch with maximum display resolution, instead of being limited to 720p.
-- Included zenergy, that should monitor power for some selected AMD (desktop) cpu's in mangohud.
+- Xbox controllers via bluetooth have a fix where xbox button + A would not bring up the QAM.
+- (AMDGPU only): GPU hangs/resets will now restart gamescope session instead of crash.
 
 #### OpenGamepadUI Changes
 - Performance Profiles are now supported. Profiles are per game and per power state (docked or undocked). Settings from Power Tools will automatically be applied when a game is launched or when the power state is changed. Launching a game or changing the power state for a given profile for the first time will duplicate the currently loaded profile. Changes made after that will only apply to the currently loaded profile.
