@@ -1,16 +1,8 @@
 # ChimeraOS 44 (tbd)
-This release has been a bit longer as we wanted it to be. But the groundwork we have laid out in the previous releases have been bearing fruit, so you can expect more releases in the future. This release has a lot of smaller bugfixes all around and off course some bumps in major components that will also help playing (newer) games with higher performance.
+This release has been a bit longer than we wanted it to be, but the groundwork we have laid out in the previous releases has been bearing fruit so you can expect more consistent releases in the future. This release has a lot of smaller bug fixes, with some bumps in major components that will also help playing (newer) games with higher performance. 
 
-
-Highlights of this release are:
-- No DSDT override requirement for ROG ally required anymore.
-- Added a (dynamic) swapfile, this has been reported to boost a lot of games. The default has been set to 1 GB, same as the SteamDeck, and compatible with tools like CryoUtilities.
-- Games should now launch with the maximum display resolution, instead of being limited to 720p as before. Users are no longer required to set for each game, instead the maximum display resolution is always used.
-- Implement non-vsync framelimiter for gamescope. This is known to be erratic sometimes, the best frame-limited experience is still with v-sync'ed games.
-- Included zenergy, this driver can monitor power for some selected AMD (desktop) cpu's and are exposed in Mangohud/overlay.
-
-Known issues:
-- Due to switching to LLVM16 some Valve (source 1) games are known to be broken. A known workaround is by setting a LD_PRELOAD command as noted [here](https://github.com/ValveSoftware/Source-1-Games/issues/5043#issuecomment-1697858996) or use proton for these games. This is known to fix Team Fortress 2, however this could have VAC implications. So these workarounds are on your own risk.
+## The Nvidia situation
+In the last few releases we have discovered multiple examples with Nvidia drivers causing major issues on systems without Nvidia components. After attempting multiple avenues to resolve these issues unsuccessfully, the poor state of Wayland and Gamescope support for Nvidia in general, and with Nvidia [having more driver issues coming soon](https://www.phoronix.com/news/Linux-6.6-Illicit-NVIDIA-Change), we have opted to remove Nvidia support entirely at this time to provide a better experience for users that have hardware with full support. We will revisit Nvidia support in the future once the NVK module is more feature complete. We understand this is disappointing for many of our users. We recommend Nvidia users pin v42 for the best available support in the meantime by running `sudo frzr-deploy chimeraos/chimeraos:42`
 
 ## Main Components
 - linux-chimeraos 6.5.3-chos1
@@ -18,6 +10,12 @@ Known issues:
 - Mesa version: 23.1.7-chos1
 
 ## Fixes and improvements
+- DSDT override is no longer required for ROG Ally to have audio.
+- DSDT override is no longer required for systems with AT Keyboard devices that had incompatible IRQ modes since kernel 6.0 (AYANEO Air Plus, GPD Win4, etc.)
+- Added a (dynamic) swapfile, this has been reported to boost a lot of games. The default has been set to 1 GB, same as the SteamDeck, and compatible with tools like CryoUtilities.
+- Games should now launch with the maximum display resolution instead of being limited to 720p as before. Users are no longer required to set resolution per game.
+- Implemented non-vsync framelimiter for gamescope. This is known to be erratic sometimes. The best frame-limited experience is still with v-sync'ed games.
+- Included zenergy, this driver can monitor power for some selected AMD (desktop) cpu's and is exposed in Mangohud/overlay.
 - Xbox controllers via bluetooth have a fix where xbox button + A would not bring up the QAM.
 - (AMDGPU only): GPU hangs/resets will now restart gamescope session instead of crash.
 
@@ -29,7 +27,6 @@ Known issues:
 - Added full controller support for the following devices: Ayn Loki Zero, AYANEO Air Plus (Intel), and AYANEO Air 1S.
 - Added TDP control support for the entire AMD 7000 series APUs.
 - Kernel version and GPU driver are now displayed with the system information.
-
 
 #### HandyGCCS Changes
 - HandyGCCS has been entirely refactored to reduce complexity when adding new handheld devices, reduce maintenance complexity, and improve specific functionality on a per device basis. As a consequence, support for gyro input has been temporarily removed until a more reliable method can be developed. Previously only devices with a BMI160 gyro we're supported.
