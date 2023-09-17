@@ -4,6 +4,9 @@ This release has been a bit longer than we wanted it to be, but the groundwork w
 ## The Nvidia situation
 In the last few releases we have discovered multiple examples with Nvidia drivers causing major issues on systems without Nvidia components. After attempting multiple avenues to resolve these issues unsuccessfully, the poor state of Wayland and Gamescope support for Nvidia in general, and with Nvidia [having more driver issues coming soon](https://www.phoronix.com/news/Linux-6.6-Illicit-NVIDIA-Change), we have opted to remove Nvidia support entirely at this time to provide a better experience for users that have hardware with full support. We will revisit Nvidia support in the future once the NVK module is more feature complete. We understand this is disappointing for many of our users. We recommend Nvidia users pin v42 for the best available support in the meantime by running `sudo frzr-deploy chimeraos/chimeraos:42`
 
+## Known issues
+- Due to switching to LLVM16 some Valve (source 1) games are known to be broken. A known workaround is by setting a LD_PRELOAD command as noted [here](https://github.com/ValveSoftware/Source-1-Games/issues/5043#issuecomment-1697858996) or use proton for these games. This is known to fix Team Fortress 2, however this could have VAC implications. So these workarounds are on your own risk.
+
 ## Main Components
 - linux-chimeraos 6.5.3-chos1
 - OpenGamepadUI: 0.21.7
