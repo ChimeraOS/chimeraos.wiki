@@ -1,5 +1,6 @@
 # ChimeraOS 44 (tbd)
-This release has been a bit longer as we wanted it to be. But the groundwork we have laid out in the previous releases have been bearing fruit, so you can expect more releases in the future. This release has a lot of smaller bugfixes all around and off course some bumps in major components that will also help playing (newer) games with higher performance. 
+This release has been a bit longer as we wanted it to be. But the groundwork we have laid out in the previous releases have been bearing fruit, so you can expect more releases in the future. This release has a lot of smaller bugfixes all around and off course some bumps in major components that will also help playing (newer) games with higher performance.
+
 
 Highlights of this release are:
 - No DSDT override requirement for ROG ally required anymore.
@@ -7,6 +8,9 @@ Highlights of this release are:
 - Games should now launch with the maximum display resolution, instead of being limited to 720p as before. Users are no longer required to set for each game, instead the maximum display resolution is always used.
 - Implement non-vsync framelimiter for gamescope. This is known to be erratic sometimes, the best frame-limited experience is still with v-sync'ed games.
 - Included zenergy, this driver can monitor power for some selected AMD (desktop) cpu's and are exposed in Mangohud/overlay.
+
+Known issues:
+- Due to switching to LLVM16 some Valve (source 1) games are known to be broken. A known workaround is by setting a LD_PRELOAD command as noted [here](https://github.com/ValveSoftware/Source-1-Games/issues/5043#issuecomment-1697858996) or use proton for these games. This is known to fix Team Fortress 2, however this could have VAC implications, so use on your own risk.
 
 ## Main Components
 - linux-chimeraos 6.5.3-chos1
