@@ -1,5 +1,7 @@
 # ChimeraOS 44 (tbd)
-This release has been a bit longer than we wanted it to be, but the groundwork we have laid out in the previous releases has been bearing fruit so you can expect more consistent releases in the future. This release has a lot of smaller bug fixes, with some bumps in major components that will also help playing (newer) games with higher performance. 
+This release has been a bit longer than we wanted it to be, but the groundwork we have laid out in the previous releases has been bearing fruit so you can expect more consistent releases in the future. This release has a lot of smaller bug fixes, with some bumps in major components that will also help playing (newer) games with higher performance.
+
+We have also removed the default port 80 forward to the Chimera web-ui. You can now access it via port 8844.
 
 ## The Nvidia situation
 In the last few releases we have discovered multiple examples with Nvidia drivers causing major issues on systems without Nvidia components. After attempting multiple avenues to resolve these issues unsuccessfully, the poor state of Wayland and Gamescope support for Nvidia in general, and with Nvidia [having more driver issues coming soon](https://www.phoronix.com/news/Linux-6.6-Illicit-NVIDIA-Change), we have opted to remove Nvidia support entirely at this time to provide a better experience for users that have hardware with full support. We will revisit Nvidia support in the future once the NVK module is more feature complete. We understand this is disappointing for many of our users. We recommend Nvidia users pin v42 for the best available support in the meantime by running `sudo frzr-deploy chimeraos/chimeraos:42`
