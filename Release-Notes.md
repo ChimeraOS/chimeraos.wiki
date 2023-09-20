@@ -30,11 +30,11 @@ In the last few releases we have discovered multiple examples with Nvidia driver
 
 #### OpenGamepadUI Changes
 - Performance Profiles are now supported. Profiles are per game and per power state (docked or undocked). Settings from Power Tools will automatically be applied when a game is launched or when the power state is changed. Launching a game or changing the power state for a given profile for the first time will duplicate the currently loaded profile. Changes made after that will only apply to the currently loaded profile.
-- The input subsystem has been refactored. Most of the changes will not have a noticeable impact yet, but enable future features.
+- The input subsystem has been refactored. Most of the changes will not have a noticeable impact yet, but will enable future features.
 - Improved controller support for the ROG Ally, 7 additional hardware level key combos have been mapped.
 - Fixed back button support for GPD Win4.
 - Added full controller support for the following devices: Ayn Loki Zero, AYANEO Air Plus (Intel), and AYANEO Air 1S.
-- Added TDP control support for the entire AMD 7000 series APUs.
+- Added Power Tools support for the entire AMD 7000 APU series.
 - Kernel version and GPU driver are now displayed with the system information.
 
 #### HandyGCCS Changes
