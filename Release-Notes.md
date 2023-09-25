@@ -8,6 +8,8 @@ In the last few releases we have discovered multiple examples with Nvidia driver
 
 ## Known issues
 - Due to switching to LLVM16 some Valve (source 1) games are known to be broken. A known workaround is by setting a LD_PRELOAD command as noted [here](https://github.com/ValveSoftware/Source-1-Games/issues/5043#issuecomment-1697858996) or use proton for these games. This is known to fix Team Fortress 2, however this could have VAC implications. So these workarounds are on your own risk.
+- The GPU frequency slider in OpenGamepadUI is not functional currently due to a change in the kernel of how GPU's are identified in the system. A hotfix will be released soon to resolve this issue.
+- There is currently a bug in steam that can cause the steam quick access menu to immediately close after opening it. Opening the OSK while in game or having the steam home screen open before trying to open the menu can sometimes resolve the issue temporarily.
 
 ## Main Components
 - linux-chimeraos 6.5.3-chos1
@@ -18,15 +20,16 @@ In the last few releases we have discovered multiple examples with Nvidia driver
 - DSDT override is no longer required for ROG Ally to have audio.
 - DSDT override is no longer required for systems with AT Keyboard devices that had incompatible IRQ modes since kernel 6.0 (AYANEO Air Plus, GPD Win4, etc.)
 - Added a (dynamic) swapfile, this has been reported to boost a lot of games. The default has been set to 1 GB, same as the SteamDeck, and compatible with tools like CryoUtilities.
-- Games should now launch with the maximum display resolution instead of being limited to 720p as before. Users are no longer required to set resolution per game.
+- Gamescope-plus will now create a native display resolution xWayland session when launching games. Users are no longer required to set resolution per game to play at resolutions over 720p.
 - Implemented non-vsync framelimiter for gamescope. This is known to be erratic sometimes. The best frame-limited experience is still with v-sync'ed games.
-- Included zenergy, this driver can monitor power for some selected AMD (desktop) cpu's and is exposed in Mangohud/overlay.
-- Xbox controllers via bluetooth have a fix where xbox button + A would not bring up the QAM.
-- (AMDGPU only): GPU hangs/resets will now restart gamescope session instead of crash.
+- Included zenergy, this driver can monitor power for some selected AMD CPUs and is exposed in Mangohud/overlay.
+- Resolved a bug where Xbox controllers connected via bluetooth couldn't trigger Steam's hard coded controller shortcuts.
+- AMD GPU hangs/resets will now automatically restart gamescope instead of crashing and requiring a hard reset.
 - Steam-removable-media has been updated to stay in line with recent changes by Valve for managing external devices within the Steam UI.
 - Fixed a bug when automounting drives that are system partitions for other operating systems could cause those systems to become unbootable.
-- Added ayn-platform driver for controlling the fan and exposing multiple temperatures for Ayn Loki devices. Ayn Loki Zero has partial support while Max devices (6800u and 6600u) are fully supported. Loki Mini devices have not been tested.
-- Added screen rotation fix for Ayn Loki Zero.  
+- Added an option in the Chimera app to initiate an existing partition as a steam library. By default, Steam will not create a library on a drive or in a folder that isn't empty. This feature allows users to work around this limitation.
+- Added ayn-platform driver for controlling fan speed, RGB case lighting, and exposing multiple temperature sensors for Ayn Loki devices. Ayn Loki Max devices (6800u and 6600u) are fully supported. The EC memory map is incomplete on Ayn Loki Zero and Loki MiniPro devices. We have worked with Ayn to resolve this and they will be releasing an updated BIOS soon. 
+- Added screen rotation fix for Ayn Loki Zero. The MiniPro screen rotation fix was not tested in time for release but will be available in the next hotfix.
 
 #### OpenGamepadUI Changes
 - Performance Profiles are now supported. Profiles are per game and per power state (docked or undocked). Settings from Power Tools will automatically be applied when a game is launched or when the power state is changed. Launching a game or changing the power state for a given profile for the first time will duplicate the currently loaded profile. Changes made after that will only apply to the currently loaded profile.
@@ -38,11 +41,11 @@ In the last few releases we have discovered multiple examples with Nvidia driver
 - Kernel version and GPU driver are now displayed with the system information.
 
 #### HandyGCCS Changes
-- HandyGCCS has been entirely refactored to reduce complexity when adding new handheld devices, reduce maintenance complexity, and improve specific functionality on a per device basis. As a consequence, support for gyro input has been temporarily removed until a more reliable method can be developed. Previously only devices with a BMI160 gyro we're supported.
+- HandyGCCS has been entirely refactored to reduce complexity when adding new handheld devices, reduce maintenance complexity, and improve specific functionality on a per device basis. As a consequence, support for gyro input has been temporarily removed until a more reliable method can be developed. Previously only devices with a true BMI160 gyro were supported.
 - The overall latency of the service has been greatly improved. This has removed the incidental "A" button passthrough events that could occasionally occur. Input is now processed before Steam and should behave more reliably.
-- The power button can now be configured on all supported hardware to function as suspend (default), shutdown, or hybernate (Requires swap size equal to your RAM). Shutdown mode while in Steam's GamepadUI will act like a steam deck long press of the power button and open the power menu.
+- The power button can now be configured on all supported hardware to function as suspend (default configuration), shutdown, or hybernate (hybernate requires swap size equal to your RAM). Shutdown mode while in Steam's GamepadUI will act like a steam deck long press of the power button and open the power menu.
 - Suspend looping caused by HandyGCCS has been fixed.
-- Debug statements will now be more verbose when something has failed.
+- Debug statements will now be more verbose when something has failed. Users may notice errors in the log when shifting input modes (i.e KB/mouse mode on OXP devices) which is expected. Other errors that accompany degraded performance or loss of function should be reported.
 - Most devices from OneXPlayer and AOKZOE will now have the turbo button act as the QAM button in steam. Older models (pre 5800U) do not have this functionality. Users of the OneXPlayer Mini 5800U can install an optional beta BIOS to gain this functionality. Check out the OneXPlayer Linux discord for details if interested.
 - Improved controller support for the ROG Ally, 7 additional hardware level key combos have been mapped.
 - Fixed back button support for GPD Win4.
