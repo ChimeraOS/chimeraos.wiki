@@ -1,6 +1,8 @@
 # ChimeraOS 44 (tbd)
 This release has been a bit longer than we wanted it to be, but the groundwork we have laid out in the previous releases has been bearing fruit so you can expect more consistent releases in the future. This release has a lot of smaller bug fixes, with some bumps in major components that will also help playing (newer) games with higher performance.
 
+Note that due to a change to how the Steam client checks for and triggers OS updates, this update will actually install when Steam checks for updates. The update check will take a long time because it is actually performing the download and installation. Once the installation is complete it will appear as if nothing has installed unless dev mode is enabled, in which case, the entire output of the installer will be shown. In any case, restarting the system will boot into the newly installed version. The issue is resolved in this new release and the updater should be more robust in the face of future Steam client changes.
+
 We have also removed the default port 80 forward to the Chimera web-ui. You can now access it via port 8844.
 
 ## The Nvidia situation
@@ -17,13 +19,19 @@ In the last few releases we have discovered multiple examples with Nvidia driver
 - Mesa version: 23.1.7-chos1
 
 ## Fixes and improvements
+- Fixed OS updates being triggered incorrectly due to changes in the Steam client.
 - DSDT override is no longer required for ROG Ally to have audio.
 - DSDT override is no longer required for systems with AT Keyboard devices that had incompatible IRQ modes since kernel 6.0 (AYANEO Air Plus, GPD Win4, etc.)
 - Added a (dynamic) swapfile, this has been reported to boost a lot of games. The default has been set to 1 GB, same as the SteamDeck, and compatible with tools like CryoUtilities.
 - Gamescope-plus will now create a native display resolution xWayland session when launching games. Users are no longer required to set resolution per game to play at resolutions over 720p.
+- Resolved a bug where Xbox controllers connected via bluetooth couldn't trigger Steam's hard coded controller shortcuts.
+- Fixed headphone output on Aya Neo 2 and Aya Neo Geek.
+- Fixed save games not working in PlayStation Portable games.
+- Fixed not being able to format NVME drives as secondary storage from the Chimera app.
+- Adjusted default settings for PlayStation 2 games to avoid graphical artifacts in some games.
+- Adjusted default settings for Nintendo 64 games to avoid graphical artifacts in some games.
 - Implemented non-vsync framelimiter for gamescope. This is known to be erratic sometimes. The best frame-limited experience is still with v-sync'ed games.
 - Included zenergy, this driver can monitor power for select AMD CPUs and is exposed in Mangohud/overlay.
-- Resolved a bug where Xbox controllers connected via bluetooth couldn't trigger Steam's hard coded controller shortcuts.
 - AMD GPU hangs/resets will now automatically restart gamescope instead of crashing and requiring a hard reset.
 - Steam-removable-media has been updated to stay in line with recent changes by Valve for managing external devices within the Steam UI.
 - Fixed a bug when automounting drives that are system partitions for other operating systems could cause those systems to become unbootable.
