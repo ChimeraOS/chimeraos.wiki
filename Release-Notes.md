@@ -9,7 +9,7 @@ In the last few releases we have discovered multiple examples with Nvidia driver
 ## Known issues
 - Due to switching to LLVM16 some Valve (source 1) games are known to be broken. A known workaround is by setting a LD_PRELOAD command as noted [here](https://github.com/ValveSoftware/Source-1-Games/issues/5043#issuecomment-1697858996) or use proton for these games. This is known to fix Team Fortress 2, however this could have VAC implications. So these workarounds are at your own risk.
 - The GPU frequency slider in OpenGamepadUI is not functional currently due to a change in the kernel of how GPU's are identified in the system. A hotfix will be released soon to resolve this issue.
-- There is currently a bug in steam that can cause the steam quick access menu to immediately close after opening it. Opening the OSK while in game or having the steam home screen open before trying to open the menu can sometimes resolve the issue temporarily.
+- There is currently a bug in Steam that can cause the Steam overlay menus to immediately close after opening them. Opening the virtual keyboard while in game or having the Steam home screen open before trying to open the menu can sometimes resolve the issue temporarily. The issue can be avoided by using the Guide/Home button to close the menu instead of using the "back" button.
 
 ## Main Components
 - linux-chimeraos 6.5.3-chos1
