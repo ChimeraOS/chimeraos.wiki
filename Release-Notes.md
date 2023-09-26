@@ -50,7 +50,7 @@ In the last few releases we have discovered multiple examples with Nvidia driver
 - Improved controller support for the ROG Ally, 7 additional hardware level key combos have been mapped.
 - Fixed back button support for GPD Win4.
 - Added full controller support for the following devices: Ayn Loki Zero, AYANEO Air Plus (Intel), and AYANEO Air 1S.
-- Most handheld devices can now hold the button mapped to Xbox/mode to enter the steam mouse mode while in GamepadUI. Devices that do not have momentary buttons (OXP, AOKZOE, ROG Ally) do not have this functionality as they only produce the keypress when released. The built in most mode for OXP and AOKZOE devices will continue to function as normal.
+- Most handheld devices can now hold the button mapped to Xbox/mode to enter the steam mouse mode while in GamepadUI. Devices that do not have momentary buttons (OXP, AOKZOE, ROG Ally) do not have this functionality as they only produce the keypress when released. The built in mouse mode for OXP and AOKZOE devices will continue to function as normal.
 
 
 # ChimeraOS 43-1 (2023-07-23)
