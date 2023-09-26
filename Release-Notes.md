@@ -1,4 +1,4 @@
-# ChimeraOS 44 (tbd)
+# ChimeraOS 44 (2023-09-25)
 This release has been a bit longer than we wanted it to be, but the groundwork we have laid out in the previous releases has been bearing fruit so you can expect more consistent releases in the future. This release has a lot of smaller bug fixes, with some bumps in major components that will also help playing (newer) games with higher performance.
 
 Note that due to a change to how the Steam client checks for and triggers OS updates, this update will actually install when Steam checks for updates. The update check will take a long time because it is actually performing the download and installation. Once the installation is complete it will appear as if nothing has installed unless dev mode is enabled, in which case, the entire output of the installer will be shown. In any case, restarting the system will boot into the newly installed version. The issue is resolved in this new release and the updater should be more robust in the face of future Steam client changes.
