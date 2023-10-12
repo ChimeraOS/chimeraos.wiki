@@ -158,7 +158,7 @@ To connect to ChimeraOS via SSH:
    ```
    cat ~/.ssh/id_rsa.pub
    ```
-4. Next, go to http://chimeraos.local and after logging in, go to system and paste this output in, click save.
+4. Next, go to http://chimeraos.local:8844 and after logging in, go to system and paste this output in, click save.
 5. On the terminal application you used, connect with 
    ```
    ssh gamer@chimeraos.local
@@ -173,7 +173,7 @@ To connect to ChimeraOS via SSH:
     1. Private key: Click set, then OK.
     1. Click "Generate snippet" and click the checkmark to save the entire identity.
     1. Press and hold on the name of the identity back on the list of them and choose "Export public key".
-2. Next, go to http://chimeraos.local and after logging in, go to system and paste this output in, click save.
+2. Next, go to http://chimeraos.local:8844 and after logging in, go to system and paste this output in, click save.
 1. Back in JuiceSSH, create a connection with the following:
     1. Nickname: anything (e.g. ChimeraOS)
     1. Type: SSH
