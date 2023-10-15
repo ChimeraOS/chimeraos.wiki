@@ -1,11 +1,5 @@
 # ChimeraOS 44-1 (2023-10-15)
 
-## Main Components
-- linux-chimeraos 6.5.6-chos1
-- mesa: 23.1.9-chos1
-
-## Fixes and improvements
-
 - Fixes No Man's Sky
 
 
