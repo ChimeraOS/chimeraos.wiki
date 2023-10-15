@@ -1,6 +1,22 @@
 # ChimeraOS 44-1 (2023-10-15)
+This is a bugfix release that resolves some regressions from v44.
 
-- Fixes No Man's Sky
+## Main Components
+- linux-chimeraos 6.5.5-chos1
+- OpenGamepadUI: v0.24.1-1
+- Mesa version: 23.1.8-chos1
+
+## Bug Fixes
+- Fix for No Man's Sky
+- The udev rule that resets gamescope when an AMGGPU crashes now correctly applies to any AMDGPU in the system.
+- Fixed a bug in OpenGamepadUI where it was not able to read from or set GPU Frequency.
+- Fixed a bug in OpenGamepadUI where in some situations the input focus was not properly set.
+- Increased the max TDP for the `AMD Athlon Silver 3050e with Radeon Graphics` in OpenGamepadUI.
+- Fixed a typo in the string match for `AMD Ryzen 7 7735HS with Radeon Graphics` in OpenGamepadUI
+- Fixed a bug in ayn-platform where the index position in the multi_intensity file was swapped for green and blue LED colors.
+
+## Other Changes
+- Screen rotation and gamepad support for the Ayn Loki MiniPro has been added. Sound still does not work properly.
 
 
 # ChimeraOS 44 (2023-09-25)
