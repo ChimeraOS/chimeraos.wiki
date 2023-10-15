@@ -1,3 +1,14 @@
+# ChimeraOS 44-1 (2023-10-15)
+
+## Main Components
+- linux-chimeraos 6.5.6-chos1
+- mesa: 23.1.9-chos1
+
+## Fixes and improvements
+
+- Fixes No Man's Sky
+
+
 # ChimeraOS 44 (2023-09-25)
 This release has been a bit longer than we wanted it to be, but the groundwork we have laid out in the previous releases has been bearing fruit so you can expect more consistent releases in the future. This release has a lot of smaller bug fixes, with some bumps in major components that will also help playing (newer) games with higher performance.
 
