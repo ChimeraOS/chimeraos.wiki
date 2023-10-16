@@ -8,7 +8,7 @@ This is a bugfix release that resolves some regressions from v44.
 
 ## Bug Fixes
 - Fix for No Man's Sky
-- The udev rule that resets gamescope when an AMGGPU crashes now correctly applies to any AMDGPU in the system.
+- The udev rule that resets gamescope when an AMD GPU crashes now correctly applies to any AMD GPU in the system.
 - Fixed a bug in OpenGamepadUI where it was not able to read from or set GPU Frequency.
 - Fixed a bug in OpenGamepadUI where in some situations the input focus was not properly set.
 - Increased the max TDP for the `AMD Athlon Silver 3050e with Radeon Graphics` in OpenGamepadUI.
