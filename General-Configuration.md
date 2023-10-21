@@ -85,9 +85,11 @@ The following options are available for adjustment in PowerControl:
 
 Use the fast install by running the following command in console:
 
-`curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh`
+```
+curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh
+```
 
-type your password when prompted.
+type your password when prompted, default password is `gamer`.
 
 Full instructions at the [Decky-Loader installation guide](https://github.com/SteamDeckHomebrew/decky-loader#-installation) on their Github.
 
