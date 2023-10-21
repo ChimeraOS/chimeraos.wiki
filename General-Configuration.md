@@ -82,7 +82,14 @@ The following options are available for adjustment in PowerControl:
 - Adjust GPU frequency
 
 ### Install DeckyLoader
-Follow the [Decky-Loader installation guide](https://github.com/SteamDeckHomebrew/decky-loader#-installation) on their Github.
+
+Use the fast install by running the following command in console:
+
+`curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh`
+
+type your password when prompted.
+
+Full instructions at the [Decky-Loader installation guide](https://github.com/SteamDeckHomebrew/decky-loader#-installation) on their Github.
 
 ### Install PowerControl
 
