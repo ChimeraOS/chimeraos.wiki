@@ -211,4 +211,4 @@ Please see our [contributing page](https://github.com/ChimeraOS/chimeraos/wiki/D
 
 ## I'm having some trouble, how can I get help?
 
-See our [Troubleshooting Guide](https://github.com/ChimeraOS/chimeraos/wiki/ChimeraOS-Troubleshooting) or join our [Discord help channel]( https://discord.gg/e3Crvnew)
+See our [Troubleshooting Guide](https://github.com/ChimeraOS/chimeraos/wiki/Troubleshooting) or join our [Discord help channel]( https://discord.gg/e3Crvnew)
