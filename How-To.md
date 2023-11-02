@@ -1,4 +1,4 @@
-### Change update channel
+## Change update channel
 
 - Go to Settings->System and turn on "Enable Developer Mode"
 - Go to Settings->Developer and turn on "Show Advanced Update Channels"
