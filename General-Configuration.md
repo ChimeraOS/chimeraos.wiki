@@ -23,10 +23,11 @@ For DSDT overrides, your system's checksum will be compared against the database
 For handheld devices, it can be useful to adjust the amount of power used by the system to help preserve the battery or improve performance over initial settings.
 The TDP controls built into the Steam client UI are hard coded by Valve to a limit of 15W. It uses the same power limit path as dedicated AMD GPU's and thus cannot be enabled in ChimeraOS as it would limit the power of all AMD dedicated GPU's to 15w as well.
 
-There are currently four methods of TDP Control in ChimeraOS:
+There are currently five methods of TDP Control in ChimeraOS:
 - The Chimera App in v42+ has support for controlling the TDP of the AYANEO 2. This is an operational test to see if this way of control is a good path forward.
 - The OpenGamepadUI Sessions can be used with AMD APU's and some Intel iGPU's.
 - The Decky-loader plugin PowerControl can be installed. There are some issues with decky-loader and its plugins breaking due to updates to the UI from Valve.
+- The Decky-loader plugin [SimpleDeckyTDP](https://github.com/aarron-lee/SimpleDeckyTDP/) can be installed.
 - [Simple Ryzen TDP](https://github.com/aarron-lee/simple-ryzen-tdp) can be installed and added as a steam library item.
 
 > *Note*
@@ -96,6 +97,9 @@ Full instructions at the [Decky-Loader installation guide](https://github.com/St
 ### Install PowerControl
 
 Navigate to https://github.com/oliverchang/PowerControl/releases/ and identify the latest release. In the example below the latest release was v0.0.5. Adjust the `curl` command below as necessary to install the latest version.
+
+**NOTE** - if your plugin has bugs, it probably means that the plugin developer hasn't added your device to the plugin yet. You can try using the latest version of the original source plugin for PowerControl, found here: https://github.com/mengmeet/PowerControl/releases 
+
 - Enter a TTY and enter the following commands:
 ```
 curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.5/PowerControl.tar.gz
@@ -106,8 +110,6 @@ reboot
 - An ElectricPlug Icon will be present at the bottom for DeckyLoader, highlight it and press `A`
 - PowerControl will now be present in the DeckyLoader list.
 
-**NOTE** - if your plugin is capped to 15W TDP, it probably means that the plugin developer hasn't added your device to the plugin yet. You can try using the latest version of the original source plugin for PowerControl, found here: https://github.com/mengmeet/PowerControl/releases 
-
 ### Update PowerControl
 If an update is released you will need to update it manually. Use the following steps:
 ```
@@ -115,6 +117,10 @@ curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.5/Po
 tar -xvzf PowerControl.tar.gz -C homebrew/plugins/ --overwrite
 reboot
 ```
+
+## SimpleDeckyTDP
+
+Follow the [Install instructions](https://github.com/aarron-lee/SimpleDeckyTDP/#install)
 
 ## Simple Ryzen TDP
 Follow the [Installation Guide](https://github.com/aarron-lee/simple-ryzen-tdp#installation) on the Simple Ryzen TDP Github.
