@@ -73,8 +73,6 @@ The software will automatically detect and enable any detected capabilities.
 > PowerControl only works on AMD APU's. It will not detect the limits of your hardware so use caution as unsafe TDP levels can be set.
 Due to DeckyLoaders method of patching the SteamDeck UI it can break frequently and require the loader and the plugins to require updates. As a result, ChimeraOS does not recommend using these tools. 
 
-![powercontrol_aya_air](https://user-images.githubusercontent.com/9145965/230819666-1f52f374-6754-4b7f-b781-f12a5bc1865f.jpg)
-
 The following options are available for adjustment in PowerControl:
 - Toggle CPU boost
 - Toggle SMT
