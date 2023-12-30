@@ -96,27 +96,17 @@ Full instructions at the [Decky-Loader installation guide](https://github.com/St
 
 ### Install PowerControl
 
-Navigate to https://github.com/oliverchang/PowerControl/releases/ and identify the latest release. In the example below the latest release was v0.0.5. Adjust the `curl` command below as necessary to install the latest version.
+Navigate to https://github.com/mengmeet/PowerControl/releases and identify the latest release.
 
-**NOTE** - if your plugin has bugs, it probably means that the plugin developer hasn't added your device to the plugin yet. You can try using the latest version of the original source plugin for PowerControl, found here: https://github.com/mengmeet/PowerControl/releases 
+Download the latest release, then extract the file.
 
-- Enter a TTY and enter the following commands:
-```
-curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.5/PowerControl.tar.gz
-tar -xvzf PowerControl.tar.gz -C homebrew/plugins/
-reboot
-```
+Then move the entire PowerControl folder to `/home/gamer/homebrew/plugins/`. Note that you might need to move it with sudo.
+
+After adding it to the correct folder, reboot your device.
+
 - Once back in the Steam Deck UI open the Quick Access Menu, either by pressing `guide + A` or if it is a device managed by HandyGCCS there is likely a dedicated QAM button.
 - An ElectricPlug Icon will be present at the bottom for DeckyLoader, highlight it and press `A`
 - PowerControl will now be present in the DeckyLoader list.
-
-### Update PowerControl
-If an update is released you will need to update it manually. Use the following steps:
-```
-curl -OL https://github.com/oliverchang/PowerControl/releases/download/v0.0.5/PowerControl.tar.gz
-tar -xvzf PowerControl.tar.gz -C homebrew/plugins/ --overwrite
-reboot
-```
 
 ## SimpleDeckyTDP
 
