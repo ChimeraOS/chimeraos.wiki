@@ -3,7 +3,7 @@ After the SteamDeck OLED release a lot of stuff has changed on Valve's side. Imp
 
 ## Main Components
 - linux-chimeraos 6.6.10-chos1
-- OpenGamepadUI: vxxxxx
+- OpenGamepadUI: v0.28.0-3
 - Mesa version: 23.3.3-chos1
 
 ## Bugfixes
