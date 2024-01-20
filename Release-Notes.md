@@ -9,7 +9,7 @@ After the SteamDeck OLED release a lot of stuff has changed on Valve's side. Imp
 ## Bugfixes
 - Fixed nightmode
 
-Note for Vega based users: Due to hardware limitations, gamescope sometimes falls back to compositing (like using FSR or opening the Quick Access Menu while in game) and reduced performance is observed. So when setting the frame limiter feature, you will need to close all overlay windows and don't use FSR for the best experience.
+Note for Vega based users: Due to hardware limitations, gamescope sometimes falls back to compositing (like using FSR or opening the Quick Access Menu while in game) and reduced performance is observed. So when setting the frame limiter feature, you will need to close all overlay windows and don't use FSR for the best experience. Also, due to hardware reasons, night mode will only work while in Steam (so not in-game).
 
 # ChimeraOS 44-1 (2023-10-15)
 This is a bugfix release that resolves some regressions from v44.
