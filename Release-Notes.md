@@ -1,5 +1,5 @@
 # ChimeraOS 45 (2024-xx-xx)
-After the SteamDeck OLED release a lot of stuff has changed on Valve's side. Implements HDR support for supported games. Switches driver to Xonedo and drops xpadneo infavor of Xpad. Kernel carries patches made by our awesome community, thanks guys!
+After the SteamDeck OLED release a lot of stuff has changed on Valve's side. Implements HDR support for supported games. Switches driver to Xonedo and drops xpadneo infavor of Xpad. Kernel carries patches made by our awesome community, thanks guys! This release also contains the new session names, so when downgrading from v45 to v44-1 and below, a chimera-session command should be required. Upgrading should have no issues.
 
 ## Main Components
 - linux-chimeraos 6.6.10-chos1
