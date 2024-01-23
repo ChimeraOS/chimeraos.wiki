@@ -8,7 +8,9 @@ After the SteamDeck OLED release a lot of stuff has changed on Valve's side. Imp
 - Mesa version: 23.3.3-chos1
 
 ## Bugfixes
-- Fixed nightmode
+- Fixed night mode
+- Fixed game artwork overrides not being applied
+- Fixed error when Epic Games credentials expire
 
 Note for Vega based users: Due to hardware limitations, gamescope sometimes falls back to compositing (like using FSR or opening the Quick Access Menu while in game) and reduced performance is observed. So when setting the frame limiter feature, you will need to close all overlay windows and don't use FSR for the best experience. Also, due to hardware reasons, night mode will only work while in Steam (so not in-game).
 
