@@ -7,7 +7,7 @@ After the SteamDeck OLED release a lot of stuff has changed on Valve's side. Imp
 - OpenGamepadUI: v0.28.0-3
 - Mesa version: 23.3.3-chos1
 
-## Bugfixes
+## Bug Fixes
 - Fixed night mode
 - Fixed game artwork overrides not being applied
 - Fixed error when Epic Games credentials expire
