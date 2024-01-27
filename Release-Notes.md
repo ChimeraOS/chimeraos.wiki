@@ -10,7 +10,7 @@ This was our longest period between releases ever so we thank you for your patie
 - Updated base kernel from 6.5.5 to 6.6.10
 - Disabled amdpstates as it was causing power draw issues.
 - Included HDR Patches
-- Included BMI323 driver 
+- Included BMI323 driver by @NeroReflex
 - Included @flukejones ROG Ally controller and audio patches.
 
 ## Core OS Changes
