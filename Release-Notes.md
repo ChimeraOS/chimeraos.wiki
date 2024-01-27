@@ -18,7 +18,7 @@ This was our longest period between releases ever. After the Steam Deck OLED rel
 - Kernel carries patches made by our awesome community, thanks everyone! 
 - Redesigned the gamescope-session package to simplify implementing quirks and bug fixes across all sessions. All sessions now use a common session script and device-quirks file. The session names have changed as well, so when downgrading from v45 to v44-1 and below, a chimera-session command is required. Upgrading should have no issues. `gamepadui` is now `steam`, `gamepadui-with-qam` is now `steam-plus`. The log for each session is now `~/.<session-name>-stdout.log`.
 - Included distrobox for awesome new possibilities.
-- Removed feral `gamemode` daemon.
+- Removed Feral `gamemode` daemon.
 - Added cpupower CLI tool for managing cpu power profiles.
 - Added controller support for AYANEO Kun, AYANEO Slide, Lenovo Legion Go, OXP OneXFly, OXP 2, OXP2 Pro, AYN Loki MiniPro, and GPD Win Mini.
 - Added optional event configuration for HandyGCCS that supports putting the controller into "Nintendo" mode. Users will need to manually edit their handygccs.conf to enable this.
