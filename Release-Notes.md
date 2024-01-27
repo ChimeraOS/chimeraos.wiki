@@ -38,7 +38,7 @@ This was our longest period between releases ever. After the Steam Deck OLED rel
 - Fixed multiple crash conditions in HandyGCCS.
 - Various fixes for devices that don't detect as "card0" have been made.
 - Fixed some scripting errors in controller-wake. This is still disabled by default. If you have this enabled and are experiencing issues with sleep, try disabling it.
-- Fixed an issue with various network cards.
+- Fixed an issue with some network cards.
 
 Note for Vega based users: Due to hardware limitations, gamescope sometimes falls back to compositing (like using FSR or opening the Quick Access Menu while in game) and reduced performance is observed. So when setting the frame limiter feature, you will need to close all overlay windows and don't use FSR for the best experience. Also, due to hardware reasons, night mode will only work while in Steam (so not in-game).
 
