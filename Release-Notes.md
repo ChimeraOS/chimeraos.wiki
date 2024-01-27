@@ -3,8 +3,8 @@ This was our longest period between releases ever. After the Steam Deck OLED rel
 
 ## Main Components
 - linux-chimeraos 6.6.10-chos1
-- OpenGamepadUI: v0.28.0-3
 - Mesa version: 23.3.3-chos1
+- OpenGamepadUI: v0.28.0-3
 
 ## Kernel changes
 - Updated base kernel from 6.5.5 to 6.6.10
