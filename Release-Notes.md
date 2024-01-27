@@ -16,7 +16,7 @@ This was our longest period between releases ever so we thank you for your patie
 ## Core OS Changes
 - Implemented HDR support for supported games. 
 - Kernel carries patches made by our awesome community, thanks guys! 
-- Redesigned the gamescope-session package to simplify implementing quirks and bug fixes across all sessions. All sessions now use a common session script and device-quirks file. The session names have changed as well, so when downgrading from v45 to v44-1 and below, a chimera-session command is required. Upgrading should have no issues. `gamepadui` is now `steam`, `gamepadui-with-qam` is now `steam-plus`. The log for each session is now ~/.<session-name)-stdout.log.
+- Redesigned the gamescope-session package to simplify implementing quirks and bug fixes across all sessions. All sessions now use a common session script and device-quirks file. The session names have changed as well, so when downgrading from v45 to v44-1 and below, a chimera-session command is required. Upgrading should have no issues. `gamepadui` is now `steam`, `gamepadui-with-qam` is now `steam-plus`. The log for each session is now `~/.<session-name)-stdout.log`.
 - Included distrobox for awesome new possibilities.
 - Removed feral `gamemode` daemon.
 - Added cpupower CLI tool for managing cpu power profiles.
