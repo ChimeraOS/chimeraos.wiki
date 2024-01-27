@@ -1,5 +1,5 @@
 # ChimeraOS 45 (2024-xx-xx)
-This was our longest period between releases ever so we thank you for your patience. After the SteamDeck OLED release there were many changes in gamescope and Steam that caused unexpected behavior in a lot of devices. This dropped right before we planned on releasing v45 originally so we had to halt the process for a bit to figure out and resolve those issues. Thank you for your patience.
+This was our longest period between releases ever. After the Steam Deck OLED release there were many changes in gamescope and Steam that caused unexpected behavior in a lot of devices. This dropped right before we planned on releasing v45 originally so we had to halt the process for a bit to figure out and resolve those issues. Thank you for your patience.
 
 ## Main Components
 - linux-chimeraos 6.6.10-chos1
@@ -14,30 +14,31 @@ This was our longest period between releases ever so we thank you for your patie
 - Included @flukejones ROG Ally controller and audio patches.
 
 ## Core OS Changes
-- Implemented HDR support for supported games. 
-- Kernel carries patches made by our awesome community, thanks guys! 
+- Implemented HDR for supported games. 
+- Kernel carries patches made by our awesome community, thanks everyone! 
 - Redesigned the gamescope-session package to simplify implementing quirks and bug fixes across all sessions. All sessions now use a common session script and device-quirks file. The session names have changed as well, so when downgrading from v45 to v44-1 and below, a chimera-session command is required. Upgrading should have no issues. `gamepadui` is now `steam`, `gamepadui-with-qam` is now `steam-plus`. The log for each session is now `~/.<session-name>-stdout.log`.
 - Included distrobox for awesome new possibilities.
 - Removed feral `gamemode` daemon.
 - Added cpupower CLI tool for managing cpu power profiles.
 - Added controller support for AYANEO Kun, AYANEO Slide, Lenovo Legion Go, OXP OneXFly, OXP 2, OXP2 Pro, AYN Loki MiniPro, and GPD Win Mini.
-- Added optional event configuration for HandyGCCS that support putting the controller in NES mode. Users will need to manually edit their handygccs.conf to enable this.
+- Added optional event configuration for HandyGCCS that supports putting the controller into "Nintendo" mode. Users will need to manually edit their handygccs.conf to enable this.
 - Added EDID override for the AIR plus that enables more refresh rates. Enable firmware overrides to use this.
-- Added equalizer settings for Lenovo Legion Go and ROG Ally that drastically improves the sound stage. For both devices, a new "device" will be present in the audio menu. Ensure the default audio device is a maximum volume before switching for the best performance.
+- Added equalizer settings for Lenovo Legion Go and ROG Ally that drastically improves the sound stage. For both devices, a new "device" will be present in the audio menu. Ensure the default audio device is at maximum volume before switching for the best performance.
 - Enabled the hid-steam driver. Steam Deck and Steam Controller users can now use their controllers on the desktop in "Lizard Mode", emulating a keyboard and mouse automatically.
 - Enabled Vulkan support for some older intel iGPU's. YMMV.
 - Added PowerStation Daemon to manage power settings and switched OpenGamepadUI to using it as a backend. Changing settings and loading power profiles in OpenGamepadUI should now be much faster and more reliable.
-- Improved support in OpenGamepadUI for PlayStation controllers. This change may cause duplicate input devices in some situations. If this occurs, manually update to v0.29.2 or above using the settings menu in OpenGamepadUI
+- Improved support in OpenGamepadUI for PlayStation controllers. This change may cause duplicate input devices in some situations. If this occurs, manually update to v0.29.2 or above using the settings menu in OpenGamepadUI.
 
 ## Bug Fixes
 - Added support for ROG Ally BIOS 330+. The ROG Ally no longer needs firmware overrides for audio to work on any BIOS version. 
-- Removed xpadneo and xone drivers and replaced them with xpad and created xonedo (xone dongle only) for managing xinput devices. This resolved most of the input related bugs we were experiencing.
+- Removed xpadneo and xone drivers and replaced them with xpad and created xonedo (xone dongle only) for managing xinput devices. This should resolve many of the input related bugs users were experiencing.
 - Fixed night mode.
 - Fixed game artwork overrides not being applied in some cases.
-- Fixed error when Epic Games credentials expire.
+- Fixed error in the Chimera web app when Epic Games credentials expire.
 - Fixed multiple crash conditions in HandyGCCS.
 - Various fixes for devices that don't detect as "card0" have been made.
 - Fixed some scripting errors in controller-wake. This is still disabled by default. If you have this enabled and are experiencing issues with sleep, try disabling it.
+- Fixed an issue with various network cards.
 
 Note for Vega based users: Due to hardware limitations, gamescope sometimes falls back to compositing (like using FSR or opening the Quick Access Menu while in game) and reduced performance is observed. So when setting the frame limiter feature, you will need to close all overlay windows and don't use FSR for the best experience. Also, due to hardware reasons, night mode will only work while in Steam (so not in-game).
 
