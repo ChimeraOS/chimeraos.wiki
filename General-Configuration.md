@@ -114,7 +114,7 @@ Note that ChimeraOS should already ship with ryzenadj pre-installed, which is on
 2. Install Simple Decky TDP: `curl -L https://github.com/aarron-lee/SimpleDeckyTDP/raw/main/install.sh | sh`
 3. Reboot, you should see SimpleDeckyTDP in your Steam QAM under the new tab for Decky plugins
 
-For full install instructions, see [here)[https://github.com/aarron-lee/SimpleDeckyTDP/#install)
+For full install instructions, see [here](https://github.com/aarron-lee/SimpleDeckyTDP/#install)
 
 ## Simple Ryzen TDP
 
