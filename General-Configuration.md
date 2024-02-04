@@ -108,9 +108,14 @@ After adding it to the correct folder, reboot your device.
 
 ## SimpleDeckyTDP
 
-Follow the [Install instructions](https://github.com/aarron-lee/SimpleDeckyTDP/#install)
+1. If not already installed, install decky loader: `curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh`
+2. Install Simple Decky TDP: `curl -L https://github.com/aarron-lee/SimpleDeckyTDP/raw/main/install.sh | sh`
+3. Reboot, you should see SimpleDeckyTDP in your Steam QAM under the new tab for Decky plugins
+
+For full install instructions, see [here)[https://github.com/aarron-lee/SimpleDeckyTDP/#install)
 
 ## Simple Ryzen TDP
+
 Follow the [Installation Guide](https://github.com/aarron-lee/simple-ryzen-tdp#installation) on the Simple Ryzen TDP Github.
 
 ## Screen Rotation
