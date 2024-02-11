@@ -5,7 +5,7 @@
 - Mesa version: 23.3.5-chos1
 - OpenGamepadUI: v0.28.0-3
 
-## Bug Fixes
+## Changes
 - Fixed an error in the Chimera web UI when editing a game with non-ascii characters in its name
 - Fixed graphical glitches in Wii games
 - Added a configuration tweak to improve Steam download speeds
