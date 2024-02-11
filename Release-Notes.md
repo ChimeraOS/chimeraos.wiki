@@ -1,3 +1,14 @@
+# ChimeraOS 45-1 (Upcoming)
+
+## Main Components
+- linux-chimeraos 6.6.10-chos1
+- Mesa version: 23.3.5-chos1
+- OpenGamepadUI: v0.28.0-3
+
+## Bug Fixes
+- Fixed graphical glitches in Wii games
+
+
 # ChimeraOS 45 (2024-01-27)
 This was our longest period between releases ever. After the Steam Deck OLED release there were many changes in gamescope and Steam that caused unexpected behavior in a lot of devices. This dropped right before we planned on releasing v45 originally so we had to halt the process for a bit to figure out and resolve those issues. Thank you for your patience.
 
