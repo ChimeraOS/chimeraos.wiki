@@ -6,7 +6,9 @@
 - OpenGamepadUI: v0.28.0-3
 
 ## Bug Fixes
+- Fixed an error in the Chimera web UI when editing a game with non-ascii characters in its name
 - Fixed graphical glitches in Wii games
+- Added a configuration tweak to improve Steam download speeds
 
 
 # ChimeraOS 45 (2024-01-27)
