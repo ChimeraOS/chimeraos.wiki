@@ -52,6 +52,27 @@ From a terminal, run `sudo frzr-deploy chimeraos/chimeraos:<channel>` where chan
 
 If forking your own build of ChimeraOS, you can switch to your own update channel by substituting the first two entries of the command with your github name and project name, e.g. `sudo frzr-deploy imadev/myfork:testing`
 
+# Mounting additional disks.
+Adding additional steam libraries can be done through the Chimera Web UI, through the Steam UI, or via the CLI. 
+
+## Steam UI
+Only SD cards can be added as additional libraries using the Steam UI.
+1. Press `Guide` on your controller to bring up the left menu.
+2. Select `Settings`
+3. Select `System`
+4. Scroll to `Format SD Card` and select `Format`
+
+## Chimera App
+1. Select the hamburger menu in the top left
+2. Select `System`
+3. Select `Configure Storage Devices`
+4. Locate the drive and select `Format` 
+- This will take a few minutes to complete, be patient until the page refreshes automatically. 
+- System volumes and devices configured in /etc/fstab are not available to the configuration utility.
+
+## Command Line Interface
+See the [steam-removable-media wiki](https://github.com/ShadowBlip/steam-removable-media/wiki) for instructions on using the CLI.
+
 # Firmware Overrides
 Some devices have bugs in their ACPI tables or display firmware that can cause issues with various devices. The device-quirks scripts are able to install overrides that resolve these issues. The ChimeraOS team intentionally disables DSDT and EDID overrides by default. This decision is made to ensure that users have full control over their firmware settings and can make an informed decision about enabling overrides. Despite the community's extensive testing and belief in the safety of the override process, it is important to note that the ChimeraOS team intentionally leaves it up to the user to decide whether to take the "risk" of enabling DSDT overrides.
 
