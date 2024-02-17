@@ -30,6 +30,28 @@ Running the `chimera-session` command with no arguments will display the full li
 
 To select a session, run `chimera-session <session-name>` and the session will be loaded, e.g. `chimera-session steam-plus` 
 
+# Update Channels
+You may want to change which channel you are using for updates if you want to test new features or revert to an older version.
+
+## Available channels
+There are three main update channels available:
+- stable | Current stable release, fully tested and bugfixed for stability and regressions
+- testing | Release candidate builds undergoing thorough testing and bug fixing. Recommended for users who wish to contribute to the continued development of ChimeraOS.
+- unstable | Untested builds that have not been vetted for regressions or stability. This channel is only recommended for advanced users and developers. Do not submit help requests on our Discord if using this channel
+
+Additionally, if a stable release misses a major regression of a feature you need, each tagged release is available. These can only be applied using the CLI method specified below
+
+## Switch using the SteamUI (Recommended)
+- Go to Settings-> System and turn on "Enable Developer Mode"
+- Go to Settings-> Developer and turn on "Show Advanced Update Channels"
+- Go to Settings-> System and set "System Update Channel" to the desired channel
+- Apply the update and then restart
+
+## Switch using the CLI (Advanced users)
+From a terminal, run `sudo frzr-deploy chimeraos/chimeraos:<channel>` where channel is one of the above options, or a tagged version. E.g. `sudo frzr-deploy chimera-session chimeraos/chimeraos:44-1`
+
+If forking your own build of ChimeraOS, you can switch to your own update channel by substituting the first two entries of the command with your github name and project name, e.g. `sudo frzr-deploy imadev/myfork:testing`
+
 # Firmware Overrides
 Some devices have bugs in their ACPI tables or display firmware that can cause issues with various devices. The device-quirks scripts are able to install overrides that resolve these issues. The ChimeraOS team intentionally disables DSDT and EDID overrides by default. This decision is made to ensure that users have full control over their firmware settings and can make an informed decision about enabling overrides. Despite the community's extensive testing and belief in the safety of the override process, it is important to note that the ChimeraOS team intentionally leaves it up to the user to decide whether to take the "risk" of enabling DSDT overrides.
 
