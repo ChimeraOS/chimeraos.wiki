@@ -1,12 +1,12 @@
 # Zero downtime updates
 
-With ChimeraOS there is no need to wait at frustrating OS update screens.
+With ChimeraOS there is no need to wait at frustrating OS update screens. Simply accept the new update in the SteamUI when you are ready and continue playing. While updating, a new version of the operating system is installed while the current version continues to operate uninterrupted. Once you reboot your system the new version of the operating system will be activated and the old version will be deleted. Thanks to this system, there is also a much lower risk of an update going wrong compared to traditional operating systems, and the entire process can be done without a keyboard and mouse. 
 
-When updating, a new version of the operating system is installed in a completely separate location while the current version continues to operate uninterrupted.
+The ChimeraOS update system is called `frzr`, which deploys pre-built btrfs snapshots. This essentially hijacks the btrfs backup system to enable seamless deployments of new system images. These images are pre-tested and bug-fixed by the development team, ensuring fewer bugs reach our users than traditional update methods.
 
-Once you reboot your system, a fresh new version of the operating system will be activated and the old version will be deleted.
+Because of this system, `pacman` is disabled by default. It is available for advanced users and developers if needed, but it is not recommended for general use and any changes you make will be replaced by the next update.
 
-Thanks to this system, there is also a much lower risk of an update going wrong compared to traditional operating systems.
+For a full technical overview of this system, see the [frzr](https://github.com/ChimeraOS/frzr) repository.
 
 
 # Game fixes
@@ -37,7 +37,7 @@ Also, thanks to our automatic game fixes feature, games that we know require GE 
 
 # Remote control
 
-ChimeraOS includes the Chimera web app which among other features, allows you to control your system from another computer or even your phone.
+ChimeraOS includes the Chimera web app which, among other features, allows you to control your system from another computer or even your phone.
 
 You can install or uninstall non-Steam games, change the volume, control some emulator functionality, and even power off your system.
 
