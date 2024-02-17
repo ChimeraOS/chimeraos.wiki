@@ -1,29 +1,26 @@
 == Resources
 The main set of repositories can be found https://github.com/orgs/ChimeraOS/repositories[here].
-
+=== Core Components
 * https://github.com/ChimeraOS/chimeraos[chimeraos]: Primary repository for the operating system.
-* https://github.com/ChimeraOS/chimera-data[chimera-data]: Holds frequently changing data used by chimera (Proton GE lists, game tweaks, game compatibility db); chimera automatically downloads this data at the start of the gaming session through hooks in steamos-compositor-plus. This repo is separated from the chimera repo so we can update the data without rolling new releases of Chimera or ChimeraOS.
-* https://github.com/ChimeraOS/chimeraos.github.io[chimeraos.github.io]: Web page content
 * https://github.com/ChimeraOS/chimera[chimera]: The ChimeraOS web interface. Formerly known as "Steam Buddy".
-* https://github.com/ChimeraOS/steamos-compositor-plus[steamos-compositor-plus]:  A fork of the steamos compositor with some game compatibility fixes
+* https://github.com/ChimeraOS/gamescope[gamescope-plus]:  A fork of the steamos compositor with new features and compatibly fixes
+* https://github.com/ChimeraOS/gamescope-session[gamescope-session-plus]: Based on the SteamOS gamescope session, modified for general usage. 
+* https://github.com/ChimeraOS/gamescope-session-steam[gamescope-session-steam]: Component that hooks into gamescope-session-plus to run the steam interface.
+* https://github.com/ChimeraOS/device-quirks[device-quirks]: Device specific fixes that will automatically be applied after the image is built, enabling greater support for hardware with conflicting fixes.
+* https://github.com/ChimeraOS/mesa-chimeraos[mesa-chiemraos]: Fork of mesa with ChimeraOS specific fixes.
+* https://github.com/ChimeraOS/frzr[frzr]: Our deployment and automatic update mechanism for operating systems that utilizes btrfs snapshots hosted on GitHub.
+* https://github.com/ChimeraOS/linux-chimeraos[linux-chimeraos]: Our custom kernel tuned for gaming.
+
+=== Support Data
+* https://github.com/ChimeraOS/chimeraos.github.io[chimeraos.github.io]: Web page content
+* https://github.com/ChimeraOS/chimera-data[chimera-data]: Holds frequently changing data used by chimera (Proton GE lists, game tweaks, game compatibility db); chimera automatically downloads this data at the start of the gaming session through hooks in gamescope-session. This repo is separated from the chimera repo so we can update the data without rolling new releases of Chimera or ChimeraOS.
 * https://github.com/ChimeraOS/install-media[install-media]: Defines and builds the installation media through GitHub Actions
-* https://github.com/ChimeraOS/frzr[frzr]:  A deployment and automatic update mechanism for operating systems 
 
 == Videos
 * https://www.youtube.com/watch?v=5a-PI6IeykM&t=1077s[ArchConf 2020 talk]
 
 == Sprint/Kanban Board
 The current list of backlog and current task can be found https://github.com/orgs/ChimeraOS/projects/2[here].
-
-== How ChimeraOS Works
-
-* Installation...
-* chimera app...
-* Update mechanism
-  * Uses frzr to pull down a compressed image
-  * User reboots and the image is put into place
-  * Packages and traditional package management system are not used to simplify the user experience and make it as seamless as possible, mimicking a console environment.
-* ChimeraOS boots directly to Steam Big Picture mode with a custom window manager.
 
 == ChimeraOS Components
 
@@ -50,7 +47,7 @@ This repository houses the main underpinnings of how the OS comes together.
     │   ├── mkinitcpio.conf
     │   ├── modprobe.d
     │   ├── modules-load.d: Contains system tweaks
-    │   ├── polkit-1: Rules for polkit (controlls system-wide privileges)
+    │   ├── polkit-1: Rules for polkit (controls system-wide privileges)
     │   ├── resolv.conf
     │   ├── sudoers.d: Sudo rule files
     │   ├── suspend-modules.conf
@@ -106,9 +103,6 @@ Update Mechanism
 ==== Proton
 See: https://github.com/ValveSoftware/Proton
 
-==== SteamOS Compositor Plus
-* Forked version of steamcompmgr to work around some issues.
-
 ==== Steam Tweaks
 * Additional features available to bolster game usability with Proton
 * Gamepad support
@@ -126,6 +120,16 @@ See: https://github.com/ValveSoftware/Proton
 * Toggle performance overlay (MangoHUD)
 
 == Setting Up a Development System
+Run the prep-devmode.sh script from [this repository](https://github.com/ruineka/chimeraos-hack-tools/blob/main/hacks/prep-devmode.sh)
+This script will do the following:
+- Unlock the filesystem
+- Remove outdated gnpupkg and fakeroot configurations
+- Rebuild the archlinux keyring
+- Install basic build tools
+- Download and install the ChimeraOS Kernel Headers
+
+> Note: Occasionally the GitHub actions produce inconsistent naming conventions for kernel releases. If thus happens you will need to manually install the headers from the [releases page](https://github.com/ChimeraOS/linux-chimeraos/releases/tag/v6.6.13-chos1-1) with `sudo pacman -U <link to headers>
+> You can identify your current kernel with `uname -r`
 
 === Building an image locally
 
@@ -169,31 +173,11 @@ Steps:
 
 There are three channels that are available with ChimeraOS images. Two of them are used for testing and development. Be aware that these are much less stable channel and things may break from time to time. Be prepared to have to re-install your system from scratch.
 
-- stable, contains the most recent release revision available. Fully tested software.
-- testing, contains release candidate software. Partially tested software undergoing validation.
-- unstable, contains untested development software. This branch is only recommended for developers testing new features.
-- additionally, previous versions can be manually set. This is useful if a major bug or regression made it to stable release, or for testing upgrade paths. 
-
-If you still want to participate, you can switch to the `testing` channel like so:
-
-1. Access the terminal. See https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-terminal-from-chimeraos
-2. run the command `sudo frzr-deploy ChimeraOS/chimeraos:testing` to switch to the `testing` channel and update the system (NOTE: there may not be an update if there is no testing version currently available)
-3. restart the system once the update is complete
-
-Switching to the unstable branch is much the same, run the command `sudo frzr-deploy ChimeraOS/chimeraos:unstable`
-
-To go back to the stable channel, run: `sudo frzr-deploy ChimeraOS/chimeraos:stable`
-
-To go to a previous release, use the version number you want: `sudo frzr-deploy ChimeraOS/chimeraos:32`
-
-=== Pull Request
-
-=== Major Feature work
+For details on how to switch sessions, see the [General Configuration](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#session-switching) page. 
 
 == Collaboration
 
-Most musing and technical chit chat on current/future ongoings takes place on the discord channel: https://discord.gg/e3Crvnew
-
+Most musing and technical chit chat on current/future on-goings take place on the discord channel: https://discord.gg/e3Crvnew
 
 == Unlocking the filesystem
 
