@@ -1,11 +1,3 @@
-= ChimeraOS Development
-:homepage: https://gamer-os.github.io/
-:imagesdir: assets/images
-:toc: left
-
-== About
-This page is for holding development documentation and how to get involved
-
 == Resources
 The main set of repositories can be found https://github.com/orgs/ChimeraOS/repositories[here].
 
