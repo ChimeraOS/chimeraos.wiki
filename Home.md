@@ -18,6 +18,7 @@ This is the ChimeraOS wiki.
 - [Website](https://chimeraos.org)
 
 ## Contributing
+- [Development](https://github.com/ChimeraOS/chimeraos/wiki/Development)
 - [Project board](https://github.com/orgs/ChimeraOS/projects/2)
 - [All open issues](https://github.com/search?q=is%3Aissue+user%3Achimeraos+is%3Aopen)
 - [All open pull requests](https://github.com/search?q=is%3Apr+user%3Achimeraos+is%3Aopen)
