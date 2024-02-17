@@ -57,28 +57,29 @@ Currently, games and apps from GOG, Epic Game Store, and Flathub can all be inst
 
 
 # Resources
-The main set of repositories can be found https://github.com/orgs/ChimeraOS/repositories[here].
+The main set of repositories can be found [here](https://github.com/orgs/ChimeraOS/repositories).
+
 ## Core Components
-* https://github.com/ChimeraOS/chimeraos[chimeraos]: Primary repository for the operating system.
-* https://github.com/ChimeraOS/chimera[chimera]: The ChimeraOS web interface. Formerly known as "Steam Buddy".
-* https://github.com/ChimeraOS/gamescope[gamescope-plus]:  A fork of the steamos compositor with new features and compatibly fixes
-* https://github.com/ChimeraOS/gamescope-session[gamescope-session-plus]: Based on the SteamOS gamescope session, modified for general usage. 
-* https://github.com/ChimeraOS/gamescope-session-steam[gamescope-session-steam]: Component that hooks into gamescope-session-plus to run the steam interface.
-* https://github.com/ChimeraOS/device-quirks[device-quirks]: Device specific fixes that will automatically be applied after the image is built, enabling greater support for hardware with conflicting fixes.
-* https://github.com/ChimeraOS/mesa-chimeraos[mesa-chiemraos]: Fork of mesa with ChimeraOS specific fixes.
-* https://github.com/ChimeraOS/frzr[frzr]: Our deployment and automatic update mechanism for operating systems that utilizes btrfs snapshots hosted on GitHub.
-* https://github.com/ChimeraOS/linux-chimeraos[linux-chimeraos]: Our custom kernel tuned for gaming.
+* [chimeraos](https://github.com/ChimeraOS/chimeraos): Primary repository for the operating system.
+* [chimera](https://github.com/ChimeraOS/chimera): The ChimeraOS web interface. Formerly known as "Steam Buddy".
+* [gamescope-plus](https://github.com/ChimeraOS/gamescope):  A fork of the steamos compositor with new features and compatibly fixes
+* [gamescope-session-plus](https://github.com/ChimeraOS/gamescope-session): Based on the SteamOS gamescope session, modified for general usage. 
+* [gamescope-session-steam](https://github.com/ChimeraOS/gamescope-session-steam): Component that hooks into gamescope-session-plus to run the steam interface.
+* [device-quirks](https://github.com/ChimeraOS/device-quirks): Device specific fixes that will automatically be applied after the image is built, enabling greater support for hardware with conflicting fixes.
+* [mesa-chiemraos](https://github.com/ChimeraOS/mesa-chimeraos): Fork of mesa with ChimeraOS specific fixes.
+* [frzr](https://github.com/ChimeraOS/frzr): Our deployment and automatic update mechanism for operating systems that utilizes btrfs snapshots hosted on GitHub.
+* [linux-chimeraos](https://github.com/ChimeraOS/linux-chimeraos): Our custom kernel tuned for gaming.
 
 ## Support Data
-* https://github.com/ChimeraOS/chimeraos.github.io[chimeraos.github.io]: Web page content
-* https://github.com/ChimeraOS/chimera-data[chimera-data]: Holds frequently changing data used by chimera (Proton GE lists, game tweaks, game compatibility db). Chimera automatically downloads this data at the start of the gaming session through hooks in gamescope-session. This repo is separated from the chimera repo so we can update the data without rolling new releases of Chimera or ChimeraOS.
-* https://github.com/ChimeraOS/install-media[install-media]: Defines and builds the installation media through GitHub Actions
+* [chimeraos.github.io](https://github.com/ChimeraOS/chimeraos.github.io): Web page content
+* [chimera-data](https://github.com/ChimeraOS/chimera-data): Holds frequently changing data used by chimera (Proton GE lists, game tweaks, game compatibility db). Chimera automatically downloads this data at the start of the gaming session through hooks in gamescope-session. This repo is separated from the chimera repo so we can update the data without rolling new releases of Chimera or ChimeraOS.
+* [install-media](https://github.com/ChimeraOS/install-media): Defines and builds the installation media through GitHub Actions
 
 # Videos
-* https://www.youtube.com/watch?v=5a-PI6IeykM&t=1077s[ArchConf 2020 talk]
+* [ArchConf 2020 talk](https://www.youtube.com/watch?v=5a-PI6IeykM&t=1077s)
 
 # Sprint/Kanban Board
-The current list of backlog and current task can be found https://github.com/orgs/ChimeraOS/projects/2[here].
+The current list of backlog and current task can be found [here](https://github.com/orgs/ChimeraOS/projects/2.)
 
 # ChimeraOS Components
 
