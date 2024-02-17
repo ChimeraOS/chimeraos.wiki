@@ -1,4 +1,4 @@
-#EmuDeck Installation
+# EmuDeck Installation
 > :warning: **Warning**
 >
 > EmuDeck is not officially supported on ChimeraOS. EmuDeck may have assumptions about running on the Steam Deck.
