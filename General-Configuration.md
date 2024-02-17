@@ -52,7 +52,7 @@ From a terminal, run `sudo frzr-deploy chimeraos/chimeraos:<channel>` where chan
 
 If forking your own build of ChimeraOS, you can switch to your own update channel by substituting the first two entries of the command with your github name and project name, e.g. `sudo frzr-deploy imadev/myfork:testing`
 
-# Mounting additional disks.
+# Mounting additional disks
 Adding additional steam libraries can be done through the Chimera Web UI, through the Steam UI, or via the CLI. 
 
 ## Steam UI
