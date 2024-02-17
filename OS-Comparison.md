@@ -6,7 +6,7 @@
 | Desktop                           | Gnome              | KDE Plasma         | KDE Plasma        | KDE Plasma       | KDE Plasma       |
 | Atomic updates                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|:x:               |:heavy_check_mark:|
 | Read-write root filesystem        | :x:                | :x:                | :x:               |:heavy_check_mark:|:x:               |
-| Custom partitioning               | :x:                | :x:                | :heavy_check_mark:|:heavy_check_mark:|
+| Custom partitioning               | :x:                | :x:                | :x:               |:heavy_check_mark:|
 | General hardware support          | :heavy_check_mark: | :x:                | :heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 | Up-to-date base packages          | :heavy_check_mark: | :x:                | :x:               |:heavy_check_mark:|:heavy_check_mark:|
 | Remote app installation           | :heavy_check_mark: | :x:                | :x:               |                  |                  |
