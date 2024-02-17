@@ -8,10 +8,12 @@ While we do our best to thoroughly test each device quirk that is listed here, a
 # Tweaks
 
 ## AOKZOE A1/Pro
-### Issue: The display EDID is incomplete leading to certain refresh rates not working properly. [Firmware Overrides](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#firmware-overrides) can be enabled that resolve the screen refresh rates.
+- Issue: The display EDID is incomplete leading to certain refresh rates not working properly. 
+- Solution:
+[Firmware Overrides](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#firmware-overrides) can be enabled that resolve the screen refresh rates.
 
 ## AYANEO AIR
-### Issue: Speakers are out of phase, causing distorted audio. 
+- Issue: Speakers are out of phase, causing distorted audio. 
 This is due to a hardware defect from the factory
 - Identification: [Watch this video.](https://www.youtube.com/watch?v=2NWazG1T7ps) If the in/out of phase sections seem backwards, apply this fix.
 - Solutions:
@@ -25,4 +27,5 @@ This is due to a hardware defect from the factory
 2.) AYANEO are offering a hardware kit with updated speakers. This will require disassembly of the unit. Contact service@ayaneo.com for information on a replacement.
 
 ## AYANEO AIR Plus (AMD Variants)
-### Issue: The display EDID is incomplete leading to certain refresh rates not working properly. [Firmware Overrides](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#firmware-overrides) can be enabled that resolve the screen refresh rates.
+- Issue: The display EDID is incomplete leading to certain refresh rates not working properly. 
+- Solution: [Firmware Overrides](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#firmware-overrides) can be enabled that resolve the screen refresh rates.
