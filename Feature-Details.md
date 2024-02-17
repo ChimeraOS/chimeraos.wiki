@@ -133,7 +133,7 @@ frzr is the A/B https://wiki.archlinux.org/title/btrfs[btrfs] update system whic
 
 The design is split into a physical and user-facing file system design:
 
-image::https://user-images.githubusercontent.com/3931917/157566339-e23ad330-8a69-4949-9ef7-bdd1bbfe1981.png[filesystem]
+![Filesystem](https://user-images.githubusercontent.com/3931917/157566339-e23ad330-8a69-4949-9ef7-bdd1bbfe1981.png)
 
 Physical filesystem
 
@@ -160,7 +160,7 @@ Update Mechanism
 ## Game Compatibility
 
 ### Proton
-See: https://github.com/ValveSoftware/Proton
+See: [https://github.com/ValveSoftware/Proton](https://github.com/ValveSoftware/Proton)
 
 ### Steam Tweaks
 * Additional features available to bolster game usability with Proton
