@@ -28,7 +28,7 @@ Running the `chimera-session` command with no arguments will display the full li
 ```
 > Note: If no \* is indicated, no session override has been done and you are using the default `steam` session
 
-To select a session, run `chimera-session <session-name>` and the session will be loaded.
+To select a session, run `chimera-session <session-name>` and the session will be loaded, e.g. `chimera-session steam-plus` 
 
 # Firmware Overrides
 Some devices have bugs in their ACPI tables or display firmware that can cause issues with various devices. The device-quirks scripts are able to install overrides that resolve these issues. The ChimeraOS team intentionally disables DSDT and EDID overrides by default. This decision is made to ensure that users have full control over their firmware settings and can make an informed decision about enabling overrides. Despite the community's extensive testing and belief in the safety of the override process, it is important to note that the ChimeraOS team intentionally leaves it up to the user to decide whether to take the "risk" of enabling DSDT overrides.
