@@ -1,5 +1,33 @@
 # Introduction
-ChimeraOS's design philosophy is to cast a wide net when it comes to compatibility of hardware. The ability to install on as many configurations as possible sometimes presents the opportunity for conflicts with necessary quirks or workarounds for some devices. As such, these are not normally enabled by default but if well understood they can be included in the image in a disabled state or documented with steps to reproduce. This page attempts to document general quirks and how to enable them.
+ChimeraOS's design philosophy is to cast a wide net when it comes to compatibility of hardware. The ability to install on as many configurations as possible sometimes presents the opportunity for conflicts with necessary quirks or workarounds for some devices. As such, these are not normally enabled by default but if well understood they can be included in the image in a disabled state or documented with 
+steps to reproduce. This page attempts to document general quirks and how to enable them.
+
+# Session Switching
+Multiple sessions come pre-installed in ChimeraOS. A session is the selected user interface that you want to enable at boot time. 
+
+## Available Sessions
+### steam-plus 
+Provides the Steam Big Picture UI with an additional OpenGamepadUI overlay. This is a transitional mode while we work on getting OpenGamepadUI feature complete. For many handhelds a button has been mapped on the built in controller to open the overlay. If using a controller the button combination `guide + b` will open the overlay.
+### opengamepadui
+Provides a full replacement UI. It is intended as a multi-library launcher ecosystem with built in plugin support. Currently only the Steam plugin is available, but GOG and EGS are in development with plans for emulator support as well. This session also allows for updates to the client without the need for full OS releases.
+### steam
+The default vanilla Steam user session.
+### desktop
+Switch to desktop mode if for some reason "switch to desktop mode" is not working, or you always want to boot directly to the desktop
+
+## Identifying and Selecting a Session
+Running the `chimera-session` command with no arguments will display the full list of sessions. The session with a \* preceding it is the currently selected one
+> Note: If no \* is indicated, no session override has been done and you are using the default `steam` session
+```
+[gamer@lego ~]$ chimera-session
+  desktop
+  desktop-xorg
+* steam
+  steam-plus
+  opengamepadui
+```
+
+To select a session, run `chimera-session <session-name>` and the session will be loaded.
 
 # Firmware Overrides
 Some devices have bugs in their ACPI tables or display firmware that can cause issues with various devices. The device-quirks scripts are able to install overrides that resolve these issues. The ChimeraOS team intentionally disables DSDT and EDID overrides by default. This decision is made to ensure that users have full control over their firmware settings and can make an informed decision about enabling overrides. Despite the community's extensive testing and belief in the safety of the override process, it is important to note that the ChimeraOS team intentionally leaves it up to the user to decide whether to take the "risk" of enabling DSDT overrides.
@@ -30,23 +58,10 @@ There are currently five methods of TDP Control in ChimeraOS:
 - The Decky-loader plugin [SimpleDeckyTDP](https://github.com/aarron-lee/SimpleDeckyTDP/) can be installed.
 - [Simple Ryzen TDP](https://github.com/aarron-lee/simple-ryzen-tdp) can be installed and added as a steam library item.
 
-> *Note*
-> In v41 and below, 6800U devices will need `iomem=relaxed` added to their boot parameters. Execute the following commands to update the bootloader.
-
-```
-mkdir -p /run/media/boot
-mount -L frzr_efi /run/media/boot
-sed -i "s/quiet splash/quiet splash loglevel=3 rd.systemd.show_status=auto rd.udev.log_priority=3 ibt=off split_lock_detect=off iomem=relaxed/g" /run/media/boot/loader/entries/frzr.conf
-umount -l /run/media/boot
-rm -r /run/media/boot
-```
-
 ## Chimera WebUI
-- Intructions to come
+- Instructions to come
 
 ## OpenGamepadUI
-> OpenGamepadUI should be considered early alpha software and is not intended for daily use at this time. If you would like to assist in testing it has been made available in the image for easier switching. Please report any bugs you discover in the #opengamepadui channel on the ChimeraOS Discord or on the [OpenGamepadui Github Issues Page.](https://github.com/ShadowBlip/OpenGamepadUI/issues)
-
 OpengamepadUI supports most AMD APU's and some Intel iGPU's. It is available in v42+ of ChimeraOS
 If available for your hardware it can control the following settings:
 - Toggle CPU Boosting
@@ -56,17 +71,9 @@ If available for your hardware it can control the following settings:
 - Adjust peak TDP
 - Adjust Tjunction temperature limit
 - Adjust GPU Min/Max Clock
-- Adjust screen brightness
-- Adjust screen saturation
-- Adjust audio levels
+- Adjust power profiles
 
 The software will automatically detect and enable any detected capabilities.
-
-### Selecting a session
-* From a TTY, `chimera-session gamepadui-with-qam` provides the Steam Big Picture UI with an additional overlay. This is a transitional mode while we work on getting OpenGamepadUI feature complete. For many handhelds a button has been mapped on the built in controller to open the overlay. If using a controller the button combination `guide + b` will open the overlay.
-* From a TTY, `chimera-session opengamepadui` provides a full replacement UI. It is intended as a multi-library launcher ecosystem with built in plugin support. Currently only the Steam plugin is available, but GOG and EGS are in development with plans for emulator support as well. This session also allows for updates to the client without the need for full OS releases.
-* From a TTY, `chimera-session gamepadui` will bring you back to the default vanilla Steam GamepadUI (or Steam Deck) user interface, if you have a need to do so.
-* From a TTY, `chimera-session desktop` is a way to switch to desktop mode if for some reason "switch to desktop mode" is not working in any UX
 
 ## PowerControl with DeckyLoader
 > ⚠️ **Warning**
