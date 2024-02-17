@@ -17,7 +17,7 @@ Switch to desktop mode if for some reason "switch to desktop mode" is not workin
 
 ## Identifying and Selecting a Session
 Running the `chimera-session` command with no arguments will display the full list of sessions. The session with a \* preceding it is the currently selected one
-> Note: If no \* is indicated, no session override has been done and you are using the default `steam` session
+
 ```
 [gamer@lego ~]$ chimera-session
   desktop
@@ -26,6 +26,7 @@ Running the `chimera-session` command with no arguments will display the full li
   steam-plus
   opengamepadui
 ```
+> Note: If no \* is indicated, no session override has been done and you are using the default `steam` session
 
 To select a session, run `chimera-session <session-name>` and the session will be loaded.
 
