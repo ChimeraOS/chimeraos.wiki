@@ -31,3 +31,13 @@ Solutions:
 Issue: The display EDID is incomplete leading to certain refresh rates not working properly.
 
 Solution: [Firmware Overrides](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#firmware-overrides) can be enabled that resolve the screen refresh rates.
+
+
+
+# Entering BIOS/boot menu for specific devices
+
+## OneXPlayer Mini AMD
+Press the orange button and volume up button at the OneXPlayer logo at boot.
+
+## AyaNeo Air1S
+Hold down volume down as the device powers on.  You will need a USB keyboard to page through settings.
