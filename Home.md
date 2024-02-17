@@ -10,6 +10,7 @@ This is the ChimeraOS wiki.
 - [Device Specific Configurations](https://github.com/ChimeraOS/chimeraos/wiki/Device-Specific-Configurations)
 - [Frequently Asked Questions](https://github.com/ChimeraOS/chimeraos/wiki/FAQ)
 - [Troubleshooting](https://github.com/ChimeraOS/chimeraos/wiki/Troubleshooting)
+- [Community Guides](https://github.com/ChimeraOS/chimeraos/wiki/Community-Guides)
 
 ## General Info
 - [OS Comparison](https://github.com/ChimeraOS/chimeraos/wiki/OS-Comparison)
