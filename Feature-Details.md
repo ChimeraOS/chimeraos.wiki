@@ -79,7 +79,7 @@ The main set of repositories can be found [here](https://github.com/orgs/Chimera
 * [ArchConf 2020 talk](https://www.youtube.com/watch?v=5a-PI6IeykM&t=1077s)
 
 # Sprint/Kanban Board
-The current list of backlog and current task can be found [here](https://github.com/orgs/ChimeraOS/projects/2.)
+The current list of backlog and current task can be found [here](https://github.com/orgs/ChimeraOS/projects/2).
 
 # ChimeraOS Components
 
