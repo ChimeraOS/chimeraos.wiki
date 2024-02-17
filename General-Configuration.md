@@ -7,7 +7,7 @@ Multiple sessions come pre-installed in ChimeraOS. A session is the selected use
 
 ## Available Sessions
 ### steam-plus 
-Provides the Steam Big Picture UI with an additional OpenGamepadUI overlay. This is a transitional mode while we work on getting OpenGamepadUI feature complete. For many handhelds a button has been mapped on the built in controller to open the overlay. If using a controller the button combination `guide + b` will open the overlay.
+Provides the Steam Big Picture UI with an additional OpenGamepadUI overlay. Primarily for TDP control, this is a transitional mode while we work on getting OpenGamepadUI feature complete. For many handhelds a button has been mapped on the built in controller to open the overlay. If using a controller the button combination `guide + b` will open the overlay.
 ### opengamepadui
 Provides a full replacement UI. It is intended as a multi-library launcher ecosystem with built in plugin support. Currently only the Steam plugin is available, but GOG and EGS are in development with plans for emulator support as well. This session also allows for updates to the client without the need for full OS releases.
 ### steam
