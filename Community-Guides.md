@@ -1,9 +1,10 @@
-# EmuDeck Installation
+# EmuDeck
 > :warning: **Warning**
 >
 > EmuDeck is not officially supported on ChimeraOS. EmuDeck may have assumptions about running on the Steam Deck.
 > ChimeraOS highly recommends using our built-in emulation solution. It is much easier to use and setup, especially since there is no need to use Desktop mode. See the [Getting Started](https://github.com/ChimeraOS/chimeraos/wiki/Getting-Started) guide for more details.
 
+## Installation
 The installation instructions on the EmuDeck website do not work on ChimeraOS.
 
 To install EmuDeck on ChimeraOS:
@@ -14,7 +15,7 @@ To install EmuDeck on ChimeraOS:
 
 NOTE: Launching Steam ROM Manager from the Desktop menu does not work, launch Steam ROM Manager from the EmuDeck application as a workaround.
 
-### EmulationStation-DE and RetroArch
+## EmulationStation-DE and RetroArch
 
 EmuDeck downloads EmulationStation-DE (AppImage) and RetroArch (Flatpak). In order to use EmuDeck's pre-configured RetroArch with its bundled EmulationStation-DE, you will need to create a custom `es_find_rules.xml` and place it in `/home/gamer/.emulationstation/custom_systems`.
 
@@ -37,7 +38,7 @@ To create a custom `es_find_rules.xml`:
 4. Save and exit out of the file
 5. Place the `es_find_rules.xml` file in the `/home/gamer/.emulationstation/custom_systems` folder
 
-### RetroArch Controls
+## RetroArch Controls
 
 **Note:** This section is specifically referring to the RetroArch Flatpak installed by EmuDeck. 
 
