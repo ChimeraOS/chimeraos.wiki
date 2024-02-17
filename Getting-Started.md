@@ -129,3 +129,46 @@ However, when entering the name, you must omit the file extension.
 The final filename of the BIOS file is a combination of the name entered when uploading the file, plus the extension of the uploaded file itself. This combined file name must match what the emulator is expecting.
 
 Some BIOSes are region-specific, in which case you must upload the BIOS for each region you will be using ROMs for. 
+
+# Terminal Access
+There are multiple ways to access a terminal in ChimeraOS. You can use a TTY, SSH, or the Chimera app. Use of the CLI will require you to log in. The default username is `gamer` and the password is `gamer`.
+
+## TTY
+Plug in a keyboard and press `ctrl+alt+f3`. To switch back to the UI, press `ctrl+alt+f7` or `reboot`.
+
+## SSH
+
+**Windows/Mac/Linux**
+
+1. Open up the terminal (Use Powershell on Windows) application on the host you want to use to connect. 
+2. If you have not generated a public SSH key before this, you can do so with the below command. Using a password is optional.
+   ```
+   ssh-keygen
+   ```
+3. Now, display the key by using the path from the above command, typically:
+   ```
+   cat ~/.ssh/id_rsa.pub
+   ```
+4. Next, go to http://chimeraos.local:8844 and after logging in, go to system and paste this output in, click save.
+5. On the terminal application you used, connect with 
+   ```
+   ssh gamer@chimeraos.local
+   ```
+
+**Android with JuiceSSH**
+
+1. Create an identity with the following:
+    1. Nickname: gamer
+    1. Username: gamer
+    1. Password: "gamer" (no quotes, this is the default password)
+    1. Private key: Click set, then OK.
+    1. Click "Generate snippet" and click the checkmark to save the entire identity.
+    1. Press and hold on the name of the identity back on the list of them and choose "Export public key".
+2. Next, go to http://chimeraos.local:8844 and after logging in, go to system and paste this output in, click save.
+1. Back in JuiceSSH, create a connection with the following:
+    1. Nickname: anything (e.g. ChimeraOS)
+    1. Type: SSH
+    1. Address: chimeraos.local
+    1. Identity: choose the `gamer` identity
+
+You should now be able to connect via JuiceSSH on Android.
