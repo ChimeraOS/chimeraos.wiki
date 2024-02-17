@@ -151,7 +151,7 @@ It is strongly recommended to not sync ROM collections with the cloud or any oth
 
 
 # Dual booting Windows and ChimeraOS on the same Disk
-Dual booting is not officially supported by ChimeraOS, however it is possible. This is a general outline of how to complete this.
+> Warning: Dual booting is not officially supported by ChimeraOS, however it is possible. This is a general outline of how to complete this. The stability of this method has not been evaluated by ChimeraOS developers.
 
 Some considerations first:
 
