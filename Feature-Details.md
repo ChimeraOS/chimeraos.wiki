@@ -54,3 +54,125 @@ ChimeraOS is built around Steam and Steam games, but our goal is to make as many
 To further that goal, ChimeraOS supports third-party PC game stores where possible.
 
 Currently, games and apps from GOG, Epic Game Store, and Flathub can all be installed via the included Chimera web app.
+
+
+== Resources
+The main set of repositories can be found https://github.com/orgs/ChimeraOS/repositories[here].
+=== Core Components
+* https://github.com/ChimeraOS/chimeraos[chimeraos]: Primary repository for the operating system.
+* https://github.com/ChimeraOS/chimera[chimera]: The ChimeraOS web interface. Formerly known as "Steam Buddy".
+* https://github.com/ChimeraOS/gamescope[gamescope-plus]:  A fork of the steamos compositor with new features and compatibly fixes
+* https://github.com/ChimeraOS/gamescope-session[gamescope-session-plus]: Based on the SteamOS gamescope session, modified for general usage. 
+* https://github.com/ChimeraOS/gamescope-session-steam[gamescope-session-steam]: Component that hooks into gamescope-session-plus to run the steam interface.
+* https://github.com/ChimeraOS/device-quirks[device-quirks]: Device specific fixes that will automatically be applied after the image is built, enabling greater support for hardware with conflicting fixes.
+* https://github.com/ChimeraOS/mesa-chimeraos[mesa-chiemraos]: Fork of mesa with ChimeraOS specific fixes.
+* https://github.com/ChimeraOS/frzr[frzr]: Our deployment and automatic update mechanism for operating systems that utilizes btrfs snapshots hosted on GitHub.
+* https://github.com/ChimeraOS/linux-chimeraos[linux-chimeraos]: Our custom kernel tuned for gaming.
+
+=== Support Data
+* https://github.com/ChimeraOS/chimeraos.github.io[chimeraos.github.io]: Web page content
+* https://github.com/ChimeraOS/chimera-data[chimera-data]: Holds frequently changing data used by chimera (Proton GE lists, game tweaks, game compatibility db). Chimera automatically downloads this data at the start of the gaming session through hooks in gamescope-session. This repo is separated from the chimera repo so we can update the data without rolling new releases of Chimera or ChimeraOS.
+* https://github.com/ChimeraOS/install-media[install-media]: Defines and builds the installation media through GitHub Actions
+
+== Videos
+* https://www.youtube.com/watch?v=5a-PI6IeykM&t=1077s[ArchConf 2020 talk]
+
+== Sprint/Kanban Board
+The current list of backlog and current task can be found https://github.com/orgs/ChimeraOS/projects/2[here].
+
+== ChimeraOS Components
+
+Below is a list of packages/repositories and how they fit together
+
+=== chimeraos
+This repository houses the main underpinnings of how the OS comes together.
+
+```
+├── BUILDING.md: Basic instructions on building ChimeraOS yourself  
+├── build.sh: Main build script for the OS  
+├── Dockerfile: Dockerfile build recipe for the OS.  
+├── index.html
+├── LICENSE
+├── manifest
+├── README.md
+├── repos: Artifact of an old build process, not used anymore.
+└── rootfs
+    ├── etc
+    │   ├── bluetooth
+    │   ├── initcpio
+    │   ├── locale.conf
+    │   ├── locale.gen
+    │   ├── mkinitcpio.conf
+    │   ├── modprobe.d
+    │   ├── modules-load.d: Contains system tweaks
+    │   ├── polkit-1: Rules for polkit (controls system-wide privileges)
+    │   ├── resolv.conf
+    │   ├── sudoers.d: Sudo rule files
+    │   ├── suspend-modules.conf
+    │   ├── systemd
+    │   └── udev: Device rules
+    ├── extra_certs
+    └── usr: User files
+```
+
+=== frzr
+
+==== Overview
+frzr is the A/B https://wiki.archlinux.org/title/btrfs[btrfs] update system which downloads system images from the ChimeraOS repo. Available channels are unstable, testing, stable. Unstable has completely untested builds directly from GitHub Actions and most poeple should never use it. Testing images have at least been verified to boot, but might contain problems that require manual intervention to recover from. Stable are fully tested images that should be used by everyday users.
+
+* Compressed image is delivered to user containing the entire basic OS
+* btrfs subvolumes
+* rootfs is read only
+* Additional software
+  * Flatpak
+  * custom images you can create
+* No usage of pacman (changes are reverted at next update)
+
+=== File system
+
+The design is split into a physical and user-facing file system design:
+
+image::https://user-images.githubusercontent.com/3931917/157566339-e23ad330-8a69-4949-9ef7-bdd1bbfe1981.png[filesystem]
+
+Physical filesystem
+
+* `/` (root)
+** `/deployments`: Here you'll find deployments that are downloaded for updates / upgrades.
+** `/deployments/gameros_<verzion>`: ChimeraOS versions (the entire filesytem for a given version). 
+
+* State volumes: Handle a base state in-between updates
+** `/etc`: Overlay. Needed to maintain settings (timezone, preferences, and so on)
+** `/home`: btrfs subvolume
+** `/var`: btrfs subvolume
+
+User-facing filesystem
+* Exposed the user
+* `/home` and `/var` mounted
+* Actual `/` mounted to `/fzr_root` for the user (for update machanisms)
+
+Update Mechanism
+* Update is downloaded into `/deployments`, extracted into it's specific `/deployments/chimeraos_<version>` subfolder
+* Boot loader is updated to point to this new subvolume (e.g. /deployments/chimeraos_20`)
+* User reboots at time of their choosing
+* New state is mounted to the user-facing filesystem side as it was initially upon installation.
+
+=== Game Compatibility
+
+==== Proton
+See: https://github.com/ValveSoftware/Proton
+
+==== Steam Tweaks
+* Additional features available to bolster game usability with Proton
+* Gamepad support
+* Proton configuration
+* Launch options
+* Patches
+
+==== Chimera app 
+* Formerly known as "Steam Buddy".
+* Web frontend
+* Install games (ROMs, Flathub, EPIC Store)
+* System Actions
+* Shortcut management
+* Steam session / system event handling (restart Steam, volume, restart system etc...)
+* Toggle performance overlay (MangoHUD)
