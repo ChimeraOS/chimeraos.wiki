@@ -63,7 +63,7 @@ There are currently five methods of TDP Control in ChimeraOS:
 - Instructions to come
 
 ## OpenGamepadUI
-OpengamepadUI supports most AMD APU's and some Intel iGPU's. It is available in v42+ of ChimeraOS
+OpengamepadUI supports most AMD APU's and some Intel iGPU's. It is available in v42+ of ChimeraOS.
 If available for your hardware it can control the following settings:
 - Toggle CPU Boosting
 - Toggle SMT
@@ -74,7 +74,7 @@ If available for your hardware it can control the following settings:
 - Adjust GPU Min/Max Clock
 - Adjust power profiles
 
-The software will automatically detect and enable any detected capabilities.
+The software will automatically detect and enable any detected capabilities. See session switching above to use one of the two methods OpenGamepadUI provides
 
 ## PowerControl with DeckyLoader
 > ⚠️ **Warning**
