@@ -150,14 +150,6 @@ New commits on this branch will trigger a build and pushed to the `testing` chan
 
 When the testing passes all release criteria release the build as `stable` channel as usual. Don't forget to add the same fixes to `master` if appropriate.
 
-== Entering BIOS/boot menu for specific devices
-
-=== OneXPlayer Mini AMD
-Press the orange button and volume up button at the OneXPlayer logo at boot.
-
-=== AyaNeo Air1S
-Hold down volume down as the device powers on.  You will need a USB keyboard to page through settings.
-
 == Debugging Mesa
 
 Use `downgrade` to test out older versions of `mesa` and `lib32-mesa`.
