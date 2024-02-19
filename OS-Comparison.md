@@ -3,7 +3,7 @@
 |                                   | ChimeraOS          | SteamOS 3.x        | HoloISO           |Nobara            |Bazzite
 | --------------------------------- | ------------------ | ------------------ | ------------------|------------------|------------------|
 | Based on                          | Arch Linux         | Arch Linux         | Arch Linux        | Fedora Linux     | Fedora Atomic    |
-| Desktop                           | Gnome              | KDE Plasma         | KDE Plasma        | KDE Plasma       | KDE Plasma       |
+| Desktop                           | Gnome              | KDE Plasma         | KDE Plasma        | KDE Plasma       | Gnome/KDE Plasma |
 | Atomic updates                    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|:x:               |:heavy_check_mark:|
 | Read-write root filesystem        | :x:                | :x:                | :x:               |:heavy_check_mark:|:x:               |
 | Custom partitioning               | :x:                | :x:                | :x:               |:heavy_check_mark:|:x:               |
