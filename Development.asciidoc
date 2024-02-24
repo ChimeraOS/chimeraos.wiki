@@ -10,7 +10,7 @@ This script will do the following:
 - Install basic build tools
 - Download and install the ChimeraOS Kernel Headers
 
-> Note: Occasionally the GitHub actions produce inconsistent naming conventions for kernel releases. If thus happens you will need to manually install the headers from the https://github.com/ChimeraOS/linux-chimeraos/releases/tag/v6.6.13-chos1-1[releases page] with `sudo pacman -U <link to headers>
+> Note: Occasionally the GitHub actions produce inconsistent naming conventions for kernel releases. If thus happens you will need to manually install the headers from the https://github.com/ChimeraOS/linux-chimeraos/releases/tag/v6.6.13-chos1-1[releases page] with `sudo pacman -U <link to headers>`
 > You can identify your current kernel with `uname -r`
 
 === Building an image locally
