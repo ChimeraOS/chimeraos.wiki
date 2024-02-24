@@ -1,5 +1,5 @@
 == Sprint/Kanban Board
-The current list of backlog and current task can be found [here](https://github.com/orgs/ChimeraOS/projects/2).
+The current list of backlog and current task can be found [here]https://github.com/orgs/ChimeraOS/projects/2.
 
 == Setting Up a Development System
 Run the prep-devmode.sh script from [this repository](https://github.com/ruineka/chimeraos-hack-tools/blob/main/hacks/prep-devmode.sh)
