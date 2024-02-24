@@ -134,10 +134,8 @@ New builds will automatically be put on the `unstable` channel on the `master` b
 To move a release form `unstable` to `testing`, simply remove the "[UNSTABLE]" text from the release name.
 To move a release from `testing` to `stable`, simply uncheck the "Set as a pre-release" option on the release.
 
-For example:
-```
-sudo frzr-deploy chimeraos/chimeraos:testing
-```
+See [update channels](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#update-channels) section for information of switching between these channels.
+
 
 === Release process and chores
 All the development of new features for major releases are made in the `master` branch with each new commit pushed triggering a build.
