@@ -16,7 +16,7 @@ This script will do the following:
 
 > You can identify your current kernel with:
 
->`uname -r`
+> `uname -r`
 
 === Building an image locally
 
