@@ -104,7 +104,7 @@ Note that GitHub has an individual file size limit of 2GB. Be mindful of this wh
 
 
 === Fork the GitHub repository
-Go to https://github.com/chimeraos/chimeraos[the ChimeraOS GitHub main page] and click the "Fork" button on the top right of the screen.
+Go to https://github.com/chimeraos/chimeraos[the ChimeraOS repository] and click the "Fork" button on the top right of the screen.
 On the "Create a new fork" page that appears, customize the values as needed and click "Create fork".
 
 This repository is what builds the operating system image.
