@@ -124,6 +124,27 @@ There is also a `rootfs` directory that contains any additional files that need 
 
 You may also find the need to make changes to `build.sh` which controls the system image build process.
 
+=== Updating or adding new AUR packages to a stable channel for a hotfix release ===
+You may need to add or update a new AUR package when releasing a "hotfix" version. These are typically built on top of the current "stable" release channel. Pushing to the stable branch will trigger a build that is sent to the "testing" channel.
+
+- For new packages:
+```
+cd aur-pkgs
+git submodule add https://aur.archlinux.org/<pkgname>
+```
+This will automatically initialize the new module and add it to staging for a commit. Be sure to add the new package to the `manifest` as above and add it to the same commit.
+
+- For existing packages:
+```
+cd aur-pkgs
+git submodule init <pkgname>
+cd <pkgname>
+git pull
+cd ../..
+git add <pkgname>
+git commit -m "Updated AUR package <pkgname>."
+```
+
 === Install your custom version
 You first need to install ChimeraOS.
 
