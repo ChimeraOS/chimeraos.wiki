@@ -70,7 +70,9 @@ Most musing and technical chit chat on current/future on-goings take place on th
 
 By default the root file system is read-only. It is sometimes useful to unlock the filesystem to be able to install additional Arch Linux packages for development or testing purposes.
 
-To do this, run the following command:
+*Under no circumstances should you run an upgrade through pacman (or any AUR helper) witch an unlocked filesystem. ChimeraOS locks the archive_date for the official repositories to prevent build conflicts. This can lead to package and dependency drift. Installing updates through the normal arch method can make your system unbootable.*
+
+To unlock, run the following command:
 `sudo frzr-unlock`
 
 Note that this cannot be undone until the next system update.
