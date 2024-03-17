@@ -3,12 +3,28 @@
 ## Main Components
 - linux-chimeraos 6.6.10-chos1
 - Mesa version: 23.3.5-chos1
-- OpenGamepadUI: v0.28.0-3
+- OpenGamepadUI: v0.30.3-1
 
 ## Changes
+- Added a configuration tweak to improve Steam download speeds
+- Added BMI260 DKMS driver.
+- Replaced ayaled with ayaneo-platform DKMS driver. RGD LED's will be off by default at boot.
+- Updated ayn-platform driver. RGD LED's will be off by default at boot. The mode switch character file has moved up a directory into /sys/class/led/multicolor:chassis/
+- Added acpi_call dkms package
+- Added AYANEO NEXT Lite, AYANEO AIR 1S Ultra, and AYANEO AIR Plus 7320u support to HandyGCCS
+- Enabled samba access in the file browser
+- Added localization support to OpenGamepadUI. Currently French and Spanish translations are available.
+
+## Bug Fixes
+- Fixed a bug when using steam-plus session where input devices were being duplicated in steam
+- Improved performance on lower end devices such as the Loki Zero when using the steam-plus and OpenGamepadUI sessions
+- Fixed an issue with some AOKZOE A1 Pro's not fully detecting all input devices in HandyGCCS or OpenGamepadUI
 - Fixed an error in the Chimera web UI when editing a game with non-ascii characters in its name
 - Fixed graphical glitches in Wii games
-- Added a configuration tweak to improve Steam download speeds
+- Fixed a bug where some newer ROG Ally devices were not being detected for device quirks due to a change in DMI strings.
+- Fixed an issue with the suspend-mods script that prevented mt7921e WiFi modules from sleeping/waking correctly during suspend.
+- Fixed device address for convolver script for the Legion Go. Improved audio soundstage should now be working properly.
+- Fixed an issue with the HandyGCCS on the ROG Ally starting before the controller fully initialized in some cases.
 
 
 # ChimeraOS 45 (2024-01-27)
