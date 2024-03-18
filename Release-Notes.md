@@ -1,4 +1,4 @@
-# ChimeraOS 45-1 (Upcoming)
+# ChimeraOS 45-1 (2024-03-17)
 
 ## Main Components
 - linux-chimeraos 6.6.10-chos1
