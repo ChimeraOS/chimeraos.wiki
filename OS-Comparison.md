@@ -56,7 +56,7 @@
  - May require additional infrastructure to fork or customize, including your own build system and hosted Arch Linux package repositories.
 
 
-## [HoloISO](https://github.com/theVakhovskeIsTaken/holoiso)
+## [HoloISO](https://github.com/HoloISO)
  - Arch Linux based.
  - Uses KDE Plasma for desktop mode.
  - Uses the SteamOS A/B atomic update system. 
