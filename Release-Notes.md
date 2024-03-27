@@ -1,3 +1,9 @@
+# ChimeraOS 46 (TBD)
+
+## Changes
+- GOG now always downloads the Windows version for new game installs
+- GOG and Epic now default to Proton 8 for new game installs
+
 # ChimeraOS 45-1 (2024-03-17)
 
 ## Main Components
