@@ -203,5 +203,5 @@ If the Steam Deck or Steam controller are the only controllers you will use, you
 
 1. Remove the existing link to the controller configuration directory with: `rm -f ~/.config/retroarch/autoconfig`
 2. Create a new controller configuration directory with: `mkdir -p ~/.config/retroarch/autoconfig`
-3. Download the Steam Virtual controller RetroArch config file.
+3. Download the https://gist.githubusercontent.com/alkazar/8f487a3c62909918b9d437322629cd18/raw/f1fc25f1d0fc43ef6cf0b08cbcff6d11f063a104/steam-virtual-controller.cfg[Steam Virtual controller RetroArch config file].
 4. Place the downloaded config file under `~/.config/retroarch/autoconfig`
