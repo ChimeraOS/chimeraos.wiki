@@ -193,11 +193,11 @@ We are currently investigating this issue and trying to figure out the fix. You 
 === The Steam Deck / Steam controller do not work with the built-in RetroArch/emulators
 This is a known limitation. The Steam Deck and the Steam controller require the use of Steam Input, Steam's virtual controller.
 
-If Steam's virtual controller is configured in RetroArch non-Steam Deck/Steam controller devices will experience duplicated input.
+If Steam's virtual controller is configured in RetroArch, then non-Steam Deck/Steam controller devices will experience duplicated input.
 
 If we remove the configuration for other controllers, then RetroArch still picks up these other physical non-configured controllers and prioritizes them over the Steam Virtual controller resulting in controller input not working.
 
-In order to support the widest possible set of controllers, the Steam Deck and Steam controller are not supported.
+In order to support the widest possible set of controllers, the Steam Deck and Steam controller are not configured and thus not supported.
 
 If the Steam Deck or Steam controller are the only controllers you will use, you can work around this issue by following the directions below.
 
