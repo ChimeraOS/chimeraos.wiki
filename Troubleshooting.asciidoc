@@ -188,3 +188,20 @@ Find line 8 and add a # to comment out the line and make it look like this.
 
 === Poor performance on AMD GPU after upgrading
 We are currently investigating this issue and trying to figure out the fix. You might want to downgrade to v42 for now until we can provide a fix. To do this you will run `sudo frzr-deploy chimeraos/chimeraos:42` from any terminal window.
+
+
+=== The Steam Deck / Steam controller do not work with the built-in RetroArch/emulators
+This is a known limitation. The Steam Deck and the Steam controller require the use of Steam Input, Steam's virtual controller.
+
+If Steam's virtual controller is configured in RetroArch non-Steam Deck/Steam controller devices will experience duplicated input.
+
+If we remove the configuration for other controllers, then RetroArch still picks up these other physical non-configured controllers and prioritizes them over the Steam Virtual controller resulting in controller input not working.
+
+In order to support the widest possible set of controllers, the Steam Deck and Steam controller are not supported.
+
+If the Steam Deck or Steam controller are the only controllers you will use, you can work around this issue by following the directions below.
+
+1. Remove the existing link to the controller configuration directory with: `rm -f ~/.config/retroarch/autoconfig`
+2. Create a new controller configuration directory with: `mkdir -p ~/.config/retroarch/autoconfig`
+3. Download the Steam Virtual controller RetroArch config file.
+4. Place the downloaded config file under `~/.config/retroarch/autoconfig`
