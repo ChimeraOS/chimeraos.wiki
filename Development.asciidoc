@@ -211,3 +211,7 @@ To build `linux-chimeraos`, there are a few things you need to know.
 5. Update the `pkgver=6.8.chos1` line of the PKGBUILD at the `linux-chimeraos` GitHub and update the `b2sums` of the source files that should be in the `linux` repo's tagged release page. This will fetch the source from the `linux` repo under tagged releases and build it.
 
 6. Once this finishes, you will need to update the manifest in the chimeraos GitHub to grab the packages to be installed into the image during build.
+
+## Building mesa-chimeraos
+
+1. Create a new branch following the `mesa-24.0.1` style and apply your mesa patches. Use the `make-tag.sh` script provided in the repo to make a commit to push that will trigger a build.
