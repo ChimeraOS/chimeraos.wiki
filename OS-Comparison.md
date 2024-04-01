@@ -9,7 +9,7 @@
 | Custom partitioning               | :x:                | :x:                | :x:               |:heavy_check_mark:|:x:               |
 | General hardware support          | :heavy_check_mark: | :x:                | :heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 | Up-to-date base packages          | :heavy_check_mark: | :x:                | :x:               |:heavy_check_mark:|:heavy_check_mark:|
-| Remote app installation           | :heavy_check_mark: | :x:                | :x:               |                  |:x:               |
+| Remote app installation           | :heavy_check_mark: | :x:                | :x:               |:heavy_check_mark:|:x:               |
 | Built-in EGS & GOG support        | :heavy_check_mark: | :x:                | :x:               |                  |:heavy_check_mark:|
 | Built-in emulation support        | :heavy_check_mark: | :x:                | :x:               |                  |:x:               |
 | Additional game tweaks            | :heavy_check_mark: | :x:                | :x:               |                  |:heavy_check_mark:|
