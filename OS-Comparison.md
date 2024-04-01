@@ -67,7 +67,7 @@
  - Additional software must be installed from desktop mode and added to Steam manually.
  - No out-of-the-box support for Epic Games Store and GOG.
  - No pre-installed emulators.
- - Missing Chimera provided game tweaks.
+ - Missing Chimera progvided game tweaks.
  - Has missing artwork for many Steam games in Gamepad UI mode.
  - No GE Proton included.
  - Source code for many components does not appear to be hosted on any public repositories.
