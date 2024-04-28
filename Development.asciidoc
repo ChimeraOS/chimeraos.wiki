@@ -200,15 +200,15 @@ Also see: https://wiki.archlinux.org/title/Bisecting_bugs_with_Git
 
 To build `linux-chimeraos`, there are a few things you need to know.
 
-1. The `linux-chimeraos` GitHub repository contains the PKGBUILD that will extract the pre-built kernel that you will create using the `linux` repo.
+1. The `linux-chimeraos` https://github.com/chimeraos/linux-chimeraos[repo] contains the PKGBUILD that will extract the source tarball that you will create using the `linux` https://github.com/chimeraos/linux[repo].
    
-2. When you want to apply patches to a kernel, you can do so by creating a new branch for your changes. For example, if you want to add the 6.9 kernel, create a branch named `6.9/chimeraos` based on the base-unmodified kernel that you will be patching.
+2. We will want to take a look at the `linux` repo when you want to apply patches to a kernel, you can do so by creating a new branch for your changes. For example, if you want to add the 6.9 kernel, create a branch named `6.9/chimeraos`. (Not to be confused with `linux-chimeraos`).
 
 3. Make sure you commit your version changes in the `Makefile`. Each patch series you create should increment the version by one: `EXTRAVERSION = -chos1`.
 
-4. To trigger a build, you will need to commit the tags using this command: `git tag -a v6.8.2-chos1 -m "linux-chimeraos v6.8.2-chos1"`. This command will create an annotated tag with the name `v6.8.2-chos1` and a message indicating the version. Make sure to replace `"linux-chimeraos v6.8.2-chos1"` message with your specific kernel name you are building.
+4. To trigger a tag release, you will need to commit the tags using this command: `git tag -a v6.8.2-chos1 -m "linux-chimeraos v6.8.2-chos1"`. This command will create an annotated tag with the name `v6.8.2-chos1` and a message indicating the version. Make sure to replace `"linux-chimeraos v6.8.2-chos1"` message with your specific kernel name you are building.
 
-5. Update the `pkgver=6.8.chos1` line of the PKGBUILD at the `linux-chimeraos` GitHub and update the `b2sums` of the source files that should be in the `linux` repo's tagged release page. This will fetch the source from the `linux` repo under tagged releases and build it.
+5. Now we need to take our attention over to `linux-chimeraos` repo and update the `pkgver=6.8.chos1` line of the PKGBUILD. Save your changes and run `updpkgsums` to update the checksums. Commit these changes and run `./make-tags.sh` to generate your tags. Now all you need to do is run `git push --tags` and this will trigger a new kernel build.
 
 6. Once this finishes, you will need to update the manifest in the chimeraos GitHub to grab the packages to be installed into the image during build.
 
