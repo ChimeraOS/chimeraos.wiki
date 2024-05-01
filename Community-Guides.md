@@ -230,11 +230,11 @@ This technique has successfully enabled modern sleep on the following devices:
 The first step is to create a UEFI compatible EFI bootloader on a USB drive.
 
 1. If you're on Arch you can get an EFI shell by installing `edk2-shell` which will install to `/usr/share/edk2-shell/x64/Shell_Full.bin`. This can be sourced other places as well if you don't have arch using a simple google search. Place the EFI shell bin file in a blank FAT32 formatted USB at `/EFI/BOOT/BOOTx64.EFI`
-2. Download Smokeless UMAF for [this link](https://github.com/DavidS95/Smokeless_UMAF/blob/main/UMAF_BETA.zip), Then extract `UMAF_Beta.zip` in the same USB into a folder called `UMAF`.
+2. Download Smokeless UMAF at [this link](https://github.com/DavidS95/Smokeless_UMAF/blob/main/UMAF_BETA.zip), Then extract `UMAF_Beta.zip` in the same USB into a folder called `UMAF`.
 3. reboot into the BIOS and select to boot from the USB which will give you a DOS-like shell, enter `fs1:` to change to the USB drive directory.
 4. type `UMAF\UiApp.efi` and press enter to open the UMAF EFI BIOS. This will look similarly to your default BIOS.
 5. Navigate to the `Front Page` tab and select `Device Manager` then `AMD PBS` then `Power Saving Configurations`
-6. Under `S3/Modern Standby Support` change the entry to "Modern Standby" (or `Mondern Standby Enable` on some devices)
+6. Under `S3/Modern Standby Support` change the entry to `Modern Standby` (or `Mondern Standby Enable` on some devices)
 7. Under `Modern Standby Type` select `Modern Standby + S0i2 + S0i3`
 8. Save changes and exit. This will drop you back to the EFI shell. Type `exit` and you will drop to your default bios. Save changes and exit again to restart.
 
