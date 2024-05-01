@@ -234,7 +234,7 @@ The first step is to create a UEFI compatible EFI bootloader on a USB drive.
 3. reboot into the BIOS and select to boot from the USB which will give you a DOS-like shell, enter `fs1:` to change to the USB drive directory.
 4. type `UMAF\UiApp.efi` and press enter to open the UMAF EFI BIOS. This will look similarly to your default BIOS.
 5. Navigate to the `Front Page` tab and select `Device Manager` then `AMD PBS` then `Power Saving Configurations`
-6. Under `S3/Modern Standby Support` change the entry to `Modern Standby` (or `Mondern Standby Enable` on some devices)
+6. Under `S3/Modern Standby Support` change the entry to `Modern Standby` (or `Modern Standby Enable` on some devices)
 7. Under `Modern Standby Type` select `Modern Standby + S0i2 + S0i3`
 8. Save changes and exit. This will drop you back to the EFI shell. Type `exit` and you will drop to your default bios. Save changes and exit again to restart.
 
