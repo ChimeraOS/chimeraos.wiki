@@ -209,3 +209,34 @@ Although it might seem redundant now (on the Ally, more information bellow), ins
    - Configure rEFInd. There are many documents available to guide you, and the sample configuration file provided is comprehensive. Perhaps someone can provide examples at a later stage.
 
 - IMPORTANT: On the Ally, currently, the D-pad and touchscreen will only work in rEFInd if you boot manually from BIOS. We are hoping for a solution from ASUS to address this issue.
+
+
+# Enabling Modern Sleep on 7000 Series AMD Hardware.
+
+The 7000 series AMD APU's removed S3 sleep. Unfortunately, many handheld manufacturers don't properly set up the PBS firmware to take advantage of S0i2/S0i3 Modern sleep properly. However, this can be manually enabled.
+
+> :warning: **Warning**
+>
+> The following tool has been known to brick devices even by reading values in the BIOS. There is a good chance that setting something incorrectly in the BIOS with this tool will brick your device and void your warranty. This article is posted for informational purposes only and ChimeraOS makes no recommendation to utilize this information and takes no responsibility for any harm caused by following these steps. By following this guide you acknowledge that you are solely responsible for the outcome.
+
+## Tested devices
+This technique has successfully enabled modern sleep on the following devices:
+- AYANEO 2S
+- AYANEO AIR 1S
+- AYANEO KUN
+- AYANEO FLIP KB
+
+## Enable Modern Sleep
+The first step is to create a UEFI compatible EFI bootloader on a USB drive.
+
+1. If you're on Arch you can get an EFI shell by installing `edk2-shell` which will install to `/usr/share/edk2-shell/x64/Shell_Full.bin`. This can be sourced other places as well if you don't have arch using a simple google search. Place the EFI shell bin file in a blank FAT32 formatted USB at `/EFI/BOOT/BOOTx64.EFI`
+2. Download Smokeless UMAF for [this link](https://github.com/DavidS95/Smokeless_UMAF/blob/main/UMAF_BETA.zip), Then extract `UMAF_Beta.zip` in the same USB into a folder called `UMAF`.
+3. reboot into the BIOS and select to boot from the USB which will give you a DOS-like shell, enter `fs1:` to change to the USB drive directory.
+4. type `UMAF\UiApp.efi` and press enter to open the UMAF EFI BIOS. This will look similarly to your default BIOS.
+5. Navigate to the `Front Page` tab and select `Device Manager` then `AMD PBS` then `Power Saving Configurations`
+6. Under `S3/Modern Standby Support` change the entry to "Modern Standby" (or `Mondern Standby Enable` on some devices)
+7. Under `Modern Standby Type` select `Modern Standby + S0i2 + S0i3`
+8. Save changes and exit. This will drop you back to the EFI shell. Type `exit` and you will drop to your default bios. Save changes and exit again to restart.
+
+> note: The first restart after this change may take longer than ususal.
+
