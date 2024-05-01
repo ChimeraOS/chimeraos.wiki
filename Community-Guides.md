@@ -238,5 +238,5 @@ The first step is to create a UEFI compatible EFI bootloader on a USB drive.
 7. Under `Modern Standby Type` select `Modern Standby + S0i2 + S0i3`
 8. Save changes and exit. This will drop you back to the EFI shell. Type `exit` and you will drop to your default bios. Save changes and exit again to restart.
 
-> note: The first restart after this change may take longer than ususal.
+> note: The first restart after this change may take longer than usual.
 
