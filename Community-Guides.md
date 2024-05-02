@@ -221,6 +221,7 @@ The 7000 series AMD APU's removed S3 sleep. Unfortunately, many handheld manufac
 
 ## Tested devices
 This technique has successfully enabled modern sleep on the following devices:
+- AYANEO GEEK 1S
 - AYANEO 2S
 - AYANEO AIR 1S
 - AYANEO KUN
