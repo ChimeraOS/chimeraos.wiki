@@ -11,6 +11,9 @@
 ## Chimera logs
 - **/home/gamer/.steam-tweaks.log**: Log of the `steam-tweaks` command that is run at the start of steam-based sessions
 
+## Steam logs
+- **/home/gamer/.local/share/Steam/logs/**: Various Steam logs
+
 ## General logs
 General Linux logs can be redirected from stdout to a file using the redirect `>` argument.
 - The `journalctl` command is fully supported.
