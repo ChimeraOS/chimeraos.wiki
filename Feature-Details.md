@@ -116,7 +116,7 @@ This repository houses the main underpinnings of how the OS comes together.
 ## frzr
 
 ### Overview
-frzr is the A/B https://wiki.archlinux.org/title/btrfs[btrfs] update system which downloads system images from the ChimeraOS repo. Available channels are unstable, testing, stable. Unstable has completely untested builds directly from GitHub Actions and most poeple should never use it. Testing images have at least been verified to boot, but might contain problems that require manual intervention to recover from. Stable are fully tested images that should be used by everyday users.
+frzr is the A/B https://wiki.archlinux.org/title/btrfs[btrfs] update system which downloads system images from the ChimeraOS repo. Available channels are unstable, testing, stable. Unstable has completely untested builds directly from GitHub Actions and most people should never use it. Testing images have at least been verified to boot, but might contain problems that require manual intervention to recover from. Stable are fully tested images that should be used by everyday users.
 
 * Compressed image is delivered to user containing the entire basic OS
 * btrfs subvolumes
@@ -136,7 +136,7 @@ Physical filesystem
 
 * `/` (root)
 ** `/deployments`: Here you'll find deployments that are downloaded for updates / upgrades.
-** `/deployments/gameros_<verzion>`: ChimeraOS versions (the entire filesytem for a given version). 
+** `/deployments/gameros_<verzion>`: ChimeraOS versions (the entire filesystem for a given version). 
 
 * State volumes: Handle a base state in-between updates
 ** `/etc`: Overlay. Needed to maintain settings (timezone, preferences, and so on)
@@ -146,7 +146,7 @@ Physical filesystem
 User-facing filesystem
 * Exposed the user
 * `/home` and `/var` mounted
-* Actual `/` mounted to `/fzr_root` for the user (for update machanisms)
+* Actual `/` mounted to `/fzr_root` for the user (for update mechanisms)
 
 Update Mechanism
 * Update is downloaded into `/deployments`, extracted into it's specific `/deployments/chimeraos_<version>` subfolder
