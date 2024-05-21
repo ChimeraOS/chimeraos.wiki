@@ -31,3 +31,9 @@ Example on how to set what register to read and what to set to write. In this in
 ## Sending USB Packets To A Device
 ## Setting Up Wireshark To Filter USB-HID Events
 # HIDRAW
+
+# Writing A Kernel Patch
+
+### Setting Up Git
+
+### Setting Up Thunderbird To Manage MBOX
