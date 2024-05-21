@@ -32,6 +32,15 @@ Example on how to set what register to read and what to set to write. In this in
 ## Setting Up Wireshark To Filter USB-HID Events
 # HIDRAW
 
+# I2C
+
+# SPI
+
+# ACPI
+
+### DSDT
+### SSDT
+
 # Writing A Kernel Patch
 
 ### Setting Up Git
