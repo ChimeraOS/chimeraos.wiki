@@ -239,5 +239,21 @@ The first step is to create a UEFI compatible EFI bootloader on a USB drive.
 7. Under `Modern Standby Type` select `Modern Standby + S0i2 + S0i3`
 8. Save changes and exit. This will drop you back to the EFI shell. Type `exit` and you will drop to your default bios. Save changes and exit again to restart.
 
-> note: The first restart after this change may take longer than usual.
+> Note: The first restart after this change may take longer than usual.
 
+
+# Firmware Update
+## Lenovo Legion Go
+The Lenovo Legion Go is compatible with the `fwupd` tool. To use it follow the following steps:
+
+> Note: Ensure your device is plugged into AC power before beginning.
+
+1.) Download the latest BIOS exe from https://pcsupport.lenovo.com/us/en/products/laptops-and-netbooks/legion-series/legion-go-8apu1/downloads/driver-list
+
+2.) Extract the `isflash.bin` from the exe archive using file roller or some other archive tool.
+
+3.) Run `sudo fwupdtool install-blob isflash.bin`
+
+4.) Select `System Firmware` from the options menu.
+
+5.) It will ask you to reboot, Select `y`. The system will reboot multiple times. Leave the AC plugged in and wait for it to return to the OS.
