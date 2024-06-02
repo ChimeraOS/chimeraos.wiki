@@ -175,6 +175,15 @@ At the command line, run the following command:
 
 Now in the Steam Audio settings, select the "AYANEO" output device.
 
+== 4k @ 120 Hz does not work over HDMI with AMD GPUs
+
+HDMI is a closed spec controlled by the HDMI Forum.
+They do not allow 4k @ 120 Hz to be implemented in open source code.
+https://www.techpowerup.com/319797/hdmi-forum-rejects-amds-hdmi-2-1-open-source-driver-proposal-no-4k-120-hz-or-5k-240-hz-on-linux
+
+This is not an issue specific to ChimeraOS, but affects all Linux operating systems.
+A workaround is to use DisplayPort or a DisplayPort to HDMI adapter.
+
 
 == Known issues and fixes for the current stable release of ChimeraOS
 === My emulators and other non-steam apps stopped working!
@@ -205,11 +214,3 @@ If the Steam Deck or Steam controller are the only controllers you will use, you
 2. Create a new controller configuration directory with: `mkdir -p ~/.config/retroarch/autoconfig`
 3. Download the https://gist.githubusercontent.com/alkazar/8f487a3c62909918b9d437322629cd18/raw/f1fc25f1d0fc43ef6cf0b08cbcff6d11f063a104/steam-virtual-controller.cfg[Steam Virtual controller RetroArch config file].
 4. Place the downloaded config file under `~/.config/retroarch/autoconfig`
-
-=== 4k @ 120 Hz does not work over HDMI with AMD GPUs
-
-HDMI is a closed spec controlled by the HDMI Forum.
-They do not allow 4k @ 120 Hz to be implemented in open source code.
-https://www.techpowerup.com/319797/hdmi-forum-rejects-amds-hdmi-2-1-open-source-driver-proposal-no-4k-120-hz-or-5k-240-hz-on-linux
-
-A workaround is to use DisplayPort or a DisplayPort to HDMI adapter.
