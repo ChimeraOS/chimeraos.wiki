@@ -1,0 +1,7 @@
+ChimeraOS provides its own version of retroarch.  By default, EmulationStation-DE will include the ChimeraOS version in its search path when it needs to start a retroarch emulation core.  This can lead to ES-DE launching ChimeraOS's version of retroarch instead of EmuDeck's under certain conditions.
+
+This can be prevented with a simple workaround. Remove the entry in ES-DE's es_find_rules.xml that allows it to find ChimeraOS's default version of retroarch.  This file can be found at `~/ES-DE/custom_systems/es_find_rules.xml`
+
+![image](https://github.com/ChimeraOS/chimeraos/assets/43149038/782f1c76-4561-493d-8351-58dc917f3275)
+
+Please see [this issue on the EmuDeck github](https://github.com/dragoonDorise/EmuDeck/issues/1261) for more details.
