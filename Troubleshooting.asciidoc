@@ -28,15 +28,6 @@ We've seen this issue reported a few times and in one occasion it was related to
 === The installer said the installation failed, what do I do?
 Unfortunately these issues are hard to isolate and give an easy answer too. It could be as simple as the Github servers are having problems and the download you received was corrupted so the install failed. Multiple users have reported that the installation worked after waiting a while and trying again or by trying a different network connection.
 
-== Logs
-
-=== Steam Client Logs
-Steam client log can be found at:
-
-```
-${HOME}/.steam-stdout.log
-```
-
 == ChimeraOS system maintenance
 
 === [[shell]] How can I access a shell?
@@ -71,13 +62,14 @@ terminal. When you're finished, to switch back to the GUI, hit `CTRL+ALT+F7`.
 The default username/password is `gamer`/`gamer`.
 
 
-=== After Steam logs me in, I get a blank blue screen
+=== I'm stuck at a blank screen or the ChimeraOS logo
 
-First, try waiting at least a few minutes. This can be the result of Steam waiting for an internet connection and may resolve itself after a short time.
+First, try waiting at least a few minutes. This can be the result of Steam waiting for an internet connection and may resolve itself after a short time, or it may be downloading an update over a slow connection.
 
-Connect a controller and try pressing some buttons. The 'B' button (Circle button on PS controllers) can bring you back to the home screen sometimes.
+Second, check the Gamescope and Steam logs to see if you can identify an error or behavior that is causing the problem. A list of log files can be found https://github.com/ChimeraOS/chimeraos/wiki/Log-file-locations[here.] Use the `tail -f <logname>` command to follow the log in real time, or `less <logname>` to look through the entire log.
 
-If you are still unable to see the Steam UI, access a shell (<<shell>>) and run the following command:
+If you're unable to resolve the issue try resetting Steam. This will erase all games installed to the main drive through Steam so this should be a last resort. 
+Access a shell (<<shell>>) and run the following command:
 ```
 steam-runtime --reset
 ```
@@ -185,19 +177,7 @@ This is not an issue specific to ChimeraOS, but affects all Linux operating syst
 A workaround is to use DisplayPort or a DisplayPort to HDMI adapter.
 
 
-== Known issues and fixes for the current stable release of ChimeraOS
-=== My emulators and other non-steam apps stopped working!
-Flatpaks, and maybe more non-steam apps may no longer work. When fixing an issue that the Nvidia driver caused with steam games we accidentally created a problem for non-steam games. To undo these changes you will need to comment out the line 8 of {gamescope-session}[gamescope-session]. The easiest way to do this is using `nano` to edit the file with sudo permissions. We will also need to unlock the filesystem to do this using `sudo frzr-unlock`. Here is an example of what you would need to type into the terminal window from the desktop or from the TTY.
-
-`sudo nano /usr/share/gamescope-session/device-quirks`
-
-Find line 8 and add a # to comment out the line and make it look like this.
-
-`#  export VK_DRIVER_FILES=$(ls -1 -d /usr/share/vulkan/icd.d/* | grep -v nvidia | tr '\n' ':' | sed 's/:$//')`
-
-=== Poor performance on AMD GPU after upgrading
-We are currently investigating this issue and trying to figure out the fix. You might want to downgrade to v42 for now until we can provide a fix. To do this you will run `sudo frzr-deploy chimeraos/chimeraos:42` from any terminal window.
-
+== Common Workarounds 
 
 === The Steam Deck / Steam controller do not work with the built-in RetroArch/emulators
 This is a known limitation. The Steam Deck and the Steam controller require the use of Steam Input, Steam's virtual controller.
