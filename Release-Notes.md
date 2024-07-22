@@ -39,6 +39,8 @@ This has been another long development cycle and we intend to have more frequent
 - Fixed an issue where a fix for MT7921e WiFi devices would cause MT7922 WiFi devices to fail. (Legion Go, ROG Ally)
 - Removed lib32 gamescope, which caused issues with HDR enabled displays and WSI.
 
+## Known issues
+- Gamescope screen recording used by Steam is limited and hardcoded to 1280x720 resolution. You might need to limit the screen resolution to capture Fullscreen or you'll end up with only the top-left of the game in recording.
 
 # ChimeraOS 45-1 (2024-03-17)
 
