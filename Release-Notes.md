@@ -1,8 +1,44 @@
 # ChimeraOS 46 (TBD)
+This has been another long development cycle and we intend to have more frequent updates in the coming months. Some of the delay was related to a full rewrite of our deployment software known as frzr. Those changes won't make it into this release unfortunately, as we needed to push out a version that isn't affected by the recent [SSH vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2006-5051) and there wasn't enough time to fully test it. We also rewrote our input management software from the ground up. HandyGCCS is now retired and we are proud to introduce InputPlumber. InputPlumber is an open source input routing and control daemon for Linux written in Rust. It can be used to combine any number of input devices (like gamepads, mice, gyros, and keyboards) and translate their input to a variety of virtual device formats. Think of it as a fully open source version of Steam input. It is fully integrated into the latest OpenGamepadUI which will allow you to fully customize your inputs per game but t also works without OpenGamepadUI, see the [documentation](https://github.com/ShadowBlip/InputPlumber?tab=readme-ov-file#documentation) for how to best take advantage of the new system.
+
+## Main Components
+- Kernel: linux-chimeraos v6.9.9.chos2-1
+- Mesa: v24.1.3.chos1-1
+- Gamescope Plus v3.14.24.plus1-1
+- OpenGamepadUI: v0.33.1-1
+- InputPlumber: v0.29.0-1
 
 ## Changes
+
+### Drivers
+- The ayaneo-platform driver brightness scaling has been fixed, response time from the driver has been improved by 20x, and there is now a "suspend_mode" attribute that can be used to control the LED's behavior during sleep. Suspend mode is not currently available on the AIR Plus variants. See the [readme](https://github.com/ShadowBlip/ayaneo-platform?tab=readme-ov-file#changing-startup-defaults) for guidance on how best to set your preferred settings.
+- ayn-platform is now compatible with HHFC for multi-temperature based fan curves.
+- Added AW87xxx driver. Audio will now work properly on the AYANEO AIR 1S, AYANEO Flip, and AYN Loki Mini Pro.
+- Fan control is now enabled for the following devices: GPD Win Mini. AYANEO 2S, AIR 1S, GEEK 1S,and KUN. OneXPlayer 2 and OneXFly. OrangePi NEO.
+- Replaced BMI160 and BMI260 DKMS drivers with kernel patches.
+
+
+### Hardware
+- Added full support for the OrangePi NEO.
+- Added partial support to the AYANEO Flip models. Touchscreen support is still in progress.
+- Gyroscope input can now be used on most handheld devices using the DS5 Edge Target Device in InputPlumber.
+- The Steam frame limit slider will now properly function for many handheld systems.
+- Enabled the built-in TDP control for the Steam Deck. Desktop GPU's can also be adjusted with this slider for undervolting.
+- Added TDP control support for the AMD 8000 series into PowerStation.
+- Reduced the default resolution on many handhelds. This can be overwritten with environment variables. [#Add link before publishing#]().
+
+### Misc
 - GOG now always downloads the Windows version for new game installs
 - GOG and Epic now default to Proton 8 for new game installs
+- Included multiple fixes for gamescope and gamescope-session up-streamed from our friends over at BazziteOS. Additionally, gamescope-session has been refactored to be more flexible.
+- Formatting or adding Steam libraries to removable media and additional internal drives can now be managed through OpenGamepadUI. The Chimera app interface is still enabled for this as well.
+- Fixed a bug where wireplumber configurations could break first boot after installing or an update.
+
+## Bug Fixes
+- Fixed issue on some GPD devices caused by the fingerprint scanner.
+- Fixed issue where a fix for MT7921e WiFi devices would cause MT7922 WiFi devices to fail. (Legion Go, ROG Ally)
+- Removed lib32 gamescope, which caused issues with HDR enabled displays and WSI.
+
 
 # ChimeraOS 45-1 (2024-03-17)
 
