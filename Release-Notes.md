@@ -33,6 +33,7 @@ This has been another long development cycle and we intend to have more frequent
 - Included multiple fixes for gamescope and gamescope-session up-streamed from our friends over at BazziteOS. Additionally, gamescope-session has been refactored to be more flexible.
 - Formatting or adding Steam libraries to removable media and additional internal drives can now be managed through OpenGamepadUI. The Chimera app interface is still enabled for this as well.
 - Fixed a bug where wireplumber configurations could break first boot after installing or an update.
+- Chimera splash screen will show a message with current step instead of a generic "Downloading game configuration updates".
 
 ## Bug Fixes
 - Fixed a suspend issue on some GPD devices caused by the fingerprint scanner.
