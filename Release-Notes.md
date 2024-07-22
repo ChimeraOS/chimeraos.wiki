@@ -35,8 +35,8 @@ This has been another long development cycle and we intend to have more frequent
 - Fixed a bug where wireplumber configurations could break first boot after installing or an update.
 
 ## Bug Fixes
-- Fixed issue on some GPD devices caused by the fingerprint scanner.
-- Fixed issue where a fix for MT7921e WiFi devices would cause MT7922 WiFi devices to fail. (Legion Go, ROG Ally)
+- Fixed a suspend issue on some GPD devices caused by the fingerprint scanner.
+- Fixed an issue where a fix for MT7921e WiFi devices would cause MT7922 WiFi devices to fail. (Legion Go, ROG Ally)
 - Removed lib32 gamescope, which caused issues with HDR enabled displays and WSI.
 
 
