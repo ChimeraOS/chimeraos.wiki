@@ -41,6 +41,7 @@ This has been another long development cycle and we intend to have more frequent
 
 ## Known issues
 - Gamescope screen recording used by Steam is limited and hardcoded to 1280x720 resolution. You might need to limit the screen resolution to capture Fullscreen or you'll end up with only the top-left of the game in recording.
+- On some displays color calibration can be misconfigured by the Steam client and shows green-ish/yellow-ish tint when a cursor is present. Enable "Native colors" in the Display section to correct.
 
 # ChimeraOS 45-1 (2024-03-17)
 
