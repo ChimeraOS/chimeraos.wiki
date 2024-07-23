@@ -14,7 +14,7 @@ We also rewrote our input management software from the ground up, and that did m
 
 ### Chimera app & Emulation
 - Added an emulation content sharing feature. [See here for more details.](https://github.com/ChimeraOS/chimeraos/wiki/Getting-Started#content-sharing)
-- Added remote launch feature (TODO)
+- Added a remote game launch feature. [See here for more details.](https://github.com/ChimeraOS/chimeraos/wiki/Getting-Started#remote-launch)
 - Added an integration with the GB Operator. [See here for more details.](https://github.com/ChimeraOS/chimeraos/wiki/GB-Operator)
 - Emulation now uses Steam Input which improves controller support and allows per-game controller configuration.
 
