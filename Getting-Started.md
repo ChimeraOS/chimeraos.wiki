@@ -144,7 +144,7 @@ Content sharing allows a single ChimeraOS device to act as a host for ROM files 
 4. Click the Save button.
 5. Restart the device.
 
-You will also need to have uploaded ROMs to the host device as explained in the Emulation section above.
+You will also need to have uploaded ROMs to the host device as [explained in the Emulation section above](https://github.com/ChimeraOS/chimeraos/wiki/Getting-Started#Emulation).
 
 Please make sure to only enable this feature on a single device in your network, otherwise you may experience issues with connecting to the wrong host.
 
