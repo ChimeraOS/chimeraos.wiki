@@ -5,9 +5,11 @@ The [GB Operator](https://www.epilogue.co/product/gb-operator) is a device which
 ChimeraOS offers a plug and play integration with the GB Operator device.
 
 
-# Details
+# Setup
 
 Simply plug in the GB Operator while your ChimeraOS device is turned off. Turn on your device and ChimeraOS will detect the GB Operator and automatically add a Steam shortcut called "Cart Loader".
+
+# Launching carts
 
 You can launch game carts simply by plugging them in to the GB Operator device, or by manually running the "Cart Loader" shortcut.
 
