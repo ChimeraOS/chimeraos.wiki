@@ -134,7 +134,7 @@ Some BIOSes are region-specific, in which case you must upload the BIOS for each
 
 # Content Sharing
 
-Content sharing allows a single ChimeraOS device to act as a host for ROM files and related artwork. Other ChimeraOS devices can then install games directly from the host device.
+Content sharing allows a single ChimeraOS device to act as a host for ROM files and related artwork. Other ChimeraOS devices can then install games directly from the host device without having to re-upload ROM files and select artwork.
 
 ## Enable content sharing
 
