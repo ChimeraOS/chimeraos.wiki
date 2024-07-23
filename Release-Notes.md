@@ -43,7 +43,7 @@ We also rewrote our input management software from the ground up, and that did m
 - Formatting or adding Steam libraries to removable media and additional internal drives can now be managed through OpenGamepadUI. The Chimera app interface is still enabled for this as well.
 - Fixed a bug where wireplumber configurations could break first boot after installing or an update.
 - Chimera splash screen will show a message with current step instead of a generic "Downloading game configuration updates".
-- Allowing hiding and customizing the splash screen.
+- Implemented hiding and customizing the splash screen.
 
 ## Bug Fixes
 - Fixed a suspend issue on some GPD devices caused by the fingerprint scanner.
