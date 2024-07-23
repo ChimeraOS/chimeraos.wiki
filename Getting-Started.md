@@ -161,6 +161,41 @@ Please make sure to only enable this feature on a single device in your network,
 7. Click on "Restart Steam" to allow Steam to load the newly installed game.
 
 
+
+# Remote Launch
+
+The remote launch feature allows you to launch any game, including Steam, GOG, Epic, and Emulated games via a URL.
+The feature is disabled by default since to launch a game, no authentication is required.
+
+## Enable remote launch
+
+1. [Open the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) on the intended host device.
+2. Open the main menu and select "System".
+3. Scroll down and check the "Enable Remote Launch" check box.
+4. Click the Save button.
+
+
+## Launching games remotely
+
+1. [Open the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) on a second device.
+2. Open the main menu and select "Library".
+3. Click on the platform for which you want to launch a game.
+4. Click on the game you wish to launch.
+5. Click on the "Launch" button
+
+Once you click the "Launch" button, the browser will open a URL which triggers launching the game. You can copy-paste that URL for reference or to bookmark it.
+
+## Launching Steam games remotely
+
+Steam games are not listed in the Chimera web app, but you can still launch them remotely through the following URL:
+http://chimeraos.local:8844/launch/<steam app id>
+
+Replace `<steam app id>` with the app id of the game you wish to launch. You can easily obtain the app id, by searching [this site](https://steamdb.info).
+
+If your device has a different host name, replace `chimeraos.local` with `myhostname.local`. You can also use the IP address of the device instead of `chimeraos.local`.
+
+
+
 # Terminal Access
 There are multiple ways to access a terminal in ChimeraOS. You can use a TTY, SSH, or the Chimera app. Use of the CLI will require you to log in. The default username is `gamer` and the password is `gamer`.
 
