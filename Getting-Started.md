@@ -138,11 +138,11 @@ Content sharing allows a single ChimeraOS device to act as a host for ROM files 
 
 ## Enable content sharing
 
-1. [Connect to the host device's Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app)
-2. Open the main menu and select "System"
-3. Scroll down and check the "Enable Content Sharing" check box
-4. Click the Save button
-5. Restart the device
+1. [Open the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) on the intended host device.
+2. Open the main menu and select "System".
+3. Scroll down and check the "Enable Content Sharing" check box.
+4. Click the Save button.
+5. Restart the device.
 
 You will also need to have uploaded ROMs to the host device as explained in the Emulation section above.
 
