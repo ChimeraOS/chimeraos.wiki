@@ -25,7 +25,7 @@ This has been another long development cycle and we intend to have more frequent
 - The Steam frame limit slider will now properly function for many handheld systems.
 - Enabled the built-in TDP control for the Steam Deck. Desktop GPU's can also be adjusted with this slider for undervolting.
 - Added TDP control support for the AMD 8000 series into PowerStation.
-- Reduced the default resolution on many handhelds to improve performance. This can be overwritten with environment variables. [#Add link before publishing#]().
+- Reduced the default resolution on many handhelds to improve performance. This can be overwritten with [environment variables](https://github.com/ChimeraOS/gamescope-session?tab=readme-ov-file#user-configuration).
 
 ### Misc
 - GOG now always downloads the Windows version for new game installs
