@@ -169,7 +169,7 @@ The feature is disabled by default since to launch a game, no authentication is 
 
 ## Enable remote launch
 
-1. [Open the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) on the intended host device.
+1. [Open the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) on the device you wish to launch games from.
 2. Open the main menu and select "System".
 3. Scroll down and check the "Enable Remote Launch" check box.
 4. Click the Save button.
@@ -177,20 +177,20 @@ The feature is disabled by default since to launch a game, no authentication is 
 
 ## Launching games remotely
 
-1. [Open the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) on a second device.
+1. [Open the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) on the device you wish to launch games from.
 2. Open the main menu and select "Library".
 3. Click on the platform for which you want to launch a game.
 4. Click on the game you wish to launch.
 5. Click on the "Launch" button
 
-Once you click the "Launch" button, the browser will open a URL which triggers launching the game. You can copy-paste that URL for reference or to bookmark it.
+Once you click the "Launch" button, the browser will open a URL which triggers launching the game. You can copy-paste that URL for reference or bookmark it.
 
 ## Launching Steam games remotely
 
 Steam games are not listed in the Chimera web app, but you can still launch them remotely through the following URL:
-http://chimeraos.local:8844/launch/<steam app id>
+`http://chimeraos.local:8844/launch/<steam app id>`
 
-Replace `<steam app id>` with the app id of the game you wish to launch. You can easily obtain the app id, by searching [this site](https://steamdb.info).
+Replace `<steam app id>` with the app id of the game you wish to launch. You can easily obtain the app id, by searching for the game [on this site](https://steamdb.info).
 
 If your device has a different host name, replace `chimeraos.local` with `myhostname.local`. You can also use the IP address of the device instead of `chimeraos.local`.
 
