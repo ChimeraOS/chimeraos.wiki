@@ -9,7 +9,7 @@ ChimeraOS offers a plug and play integration with the GB Operator device.
 
 Simply plug in the GB Operator while your ChimeraOS device is turned off. Turn on your device and ChimeraOS will detect the GB Operator and automatically add a Steam shortcut called "Cart Loader".
 
-You can launch game carts simply by plugging them in to the GB Operator device, or by manually running the "Cart Launcher" shortcut.
+You can launch game carts simply by plugging them in to the GB Operator device, or by manually running the "Cart Loader" shortcut.
 
 Game saves are supported, but to avoid possible corruption, game saves are not read from nor written to the cartridge itself. Instead they are stored separately on the ChimeraOS system.
 
