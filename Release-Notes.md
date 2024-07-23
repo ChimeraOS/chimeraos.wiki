@@ -57,6 +57,7 @@ We also rewrote our input management software from the ground up, and that did m
 - Gamescope screen recording used by Steam is limited and hardcoded to 1280x720 resolution. You might need to limit the screen resolution to capture Fullscreen or you'll end up with only the top-left of the game in recording.
 - On some displays color calibration can be misconfigured by the Steam client and shows green-ish/yellow-ish tint when a cursor is present. Enable "Native colors" in the Display section to correct.
 - Some Wii and GameCube games experience stability issues.
+- There is an infrequent bug where input focus will not return to Steam when exiting a game. It will appear as though the controller has stopped working, but pressing the guide button will open up the steam menu and normal input will resume. The specific cause of this bug is still being investigated.
 
 # ChimeraOS 45-1 (2024-03-17)
 
