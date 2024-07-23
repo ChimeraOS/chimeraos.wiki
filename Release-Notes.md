@@ -12,6 +12,12 @@ We also rewrote our input management software from the ground up, and that did m
 
 ## Changes
 
+### Chimera app & Emulation
+- Added an emulation content sharing feature. [See here for more details.](https://github.com/ChimeraOS/chimeraos/wiki/Getting-Started#content-sharing)
+- Added remote launch feature (TODO)
+- Added an integration with the GB Operator. [See here for more details.](https://github.com/ChimeraOS/chimeraos/wiki/GB-Operator)
+- Emulation now uses Steam Input which improves controller support and allows per-game controller configuration.
+
 ### Drivers
 - The ayaneo-platform driver brightness scaling has been fixed, response time from the driver has been improved by 20x, and there is now a "suspend_mode" attribute that can be used to control the LED's behavior during sleep. Suspend mode is not currently available on the AIR Plus variants. See the [readme](https://github.com/ShadowBlip/ayaneo-platform?tab=readme-ov-file#changing-startup-defaults) for guidance on how best to set your preferred settings.
 - ayn-platform is now compatible with HHFC for multi-temperature based fan curves.
@@ -28,13 +34,6 @@ We also rewrote our input management software from the ground up, and that did m
 - Enabled the built-in TDP control for the Steam Deck. Desktop GPU's can also be adjusted with this slider for undervolting.
 - Added TDP control support for the AMD 8000 series into PowerStation.
 - Reduced the default resolution on many handhelds to improve performance. This can be overwritten with [environment variables](https://github.com/ChimeraOS/gamescope-session?tab=readme-ov-file#user-configuration).
-
-### Chimera app & Emulation
-- Added an emulation content sharing feature. [See here for more details.](https://github.com/ChimeraOS/chimeraos/wiki/Getting-Started#content-sharing)
-- Added remote launch feature (TODO)
-- Added an integration with the GB Operator. [See here for more details.](https://github.com/ChimeraOS/chimeraos/wiki/GB-Operator)
-- Emulation now uses Steam Input which improves controller support and allows per-game controller configuration.
-
 
 ### Misc
 - GOG now always downloads the Windows version for new game installs
