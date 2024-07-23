@@ -27,6 +27,13 @@ This has been another long development cycle and we intend to have more frequent
 - Added TDP control support for the AMD 8000 series into PowerStation.
 - Reduced the default resolution on many handhelds to improve performance. This can be overwritten with [environment variables](https://github.com/ChimeraOS/gamescope-session?tab=readme-ov-file#user-configuration).
 
+### Chimera app & Emulation
+- Added content sharing feature (TODO)
+- Added remote launch feature (TODO)
+- Added GB Operator integration (TODO)
+- Emulation now uses Steam Input which improves controller support and allows per-game controller configuration.
+
+
 ### Misc
 - GOG now always downloads the Windows version for new game installs
 - GOG and Epic now default to Proton 8 for new game installs
@@ -34,15 +41,20 @@ This has been another long development cycle and we intend to have more frequent
 - Formatting or adding Steam libraries to removable media and additional internal drives can now be managed through OpenGamepadUI. The Chimera app interface is still enabled for this as well.
 - Fixed a bug where wireplumber configurations could break first boot after installing or an update.
 - Chimera splash screen will show a message with current step instead of a generic "Downloading game configuration updates".
+- Allowing hiding and customizing the splash screen.
 
 ## Bug Fixes
 - Fixed a suspend issue on some GPD devices caused by the fingerprint scanner.
 - Fixed an issue where a fix for MT7921e WiFi devices would cause MT7922 WiFi devices to fail. (Legion Go, ROG Ally)
 - Removed lib32 gamescope, which caused issues with HDR enabled displays and WSI.
+- Fixed Chimera password screen not appearing in desktop mode.
+- Fixed custom Proton and configurations not being applied correctly.
+- Fixed an issue with shortcut artwork assets not updating.
 
 ## Known issues
 - Gamescope screen recording used by Steam is limited and hardcoded to 1280x720 resolution. You might need to limit the screen resolution to capture Fullscreen or you'll end up with only the top-left of the game in recording.
 - On some displays color calibration can be misconfigured by the Steam client and shows green-ish/yellow-ish tint when a cursor is present. Enable "Native colors" in the Display section to correct.
+- Some Wii and GameCube games experience stability issues.
 
 # ChimeraOS 45-1 (2024-03-17)
 
