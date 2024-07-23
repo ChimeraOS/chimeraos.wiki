@@ -28,7 +28,7 @@ This has been another long development cycle and we intend to have more frequent
 - Reduced the default resolution on many handhelds to improve performance. This can be overwritten with [environment variables](https://github.com/ChimeraOS/gamescope-session?tab=readme-ov-file#user-configuration).
 
 ### Chimera app & Emulation
-- Added content sharing feature (TODO)
+- Added content sharing feature, [see details here](https://github.com/ChimeraOS/chimeraos/wiki/Getting-Started#content-sharing)
 - Added remote launch feature (TODO)
 - Added GB Operator integration (TODO)
 - Emulation now uses Steam Input which improves controller support and allows per-game controller configuration.
