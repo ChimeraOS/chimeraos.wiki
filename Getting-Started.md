@@ -59,7 +59,7 @@ Consult our [compatibility page](https://chimeraos.org/games) for details on how
 
 Emulation is handled by [RetroArch](https://www.retroarch.com).
 
-The Chimera web app makes it easy to add your retro games collection. Simply upload your ROM files and restart your computer. The games will appear in Steam automatically.
+The Chimera web app makes it easy to add your retro games collection. Simply upload your ROM files and restart your computer. The games will appear in Steam automatically. You can also share your ROM files between multiple ChimeraOS devices, making it even easier to get started with Emulation on a new device. See the Content Sharing feature section for details.
 
 Emulators for the following retro consoles are included and supported out of the box:
  - 32X
@@ -129,6 +129,37 @@ However, when entering the name, you must omit the file extension.
 The final filename of the BIOS file is a combination of the name entered when uploading the file, plus the extension of the uploaded file itself. This combined file name must match what the emulator is expecting.
 
 Some BIOSes are region-specific, in which case you must upload the BIOS for each region you will be using ROMs for. 
+
+
+
+# Content Sharing
+
+Content sharing allows a single ChimeraOS device to act as a host for ROM files and related artwork. Other ChimeraOS devices can then install games directly from the host device.
+
+## Enable content sharing
+
+1. [Connect to the host device's Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app)
+2. Open the main menu and select "System"
+3. Scroll down and check the "Enable Content Sharing" check box
+4. Click the Save button
+5. Restart the device
+
+You will also need to have uploaded ROMs to the host device as explained in the Emulation section above.
+
+Please make sure to only enable this feature on a single device in your network, otherwise you may experience issues with connecting to the wrong host.
+
+
+## Installing shared content
+
+1. [Open the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) on a second device.
+2. Open the main menu and select "Library".
+3. Click on the Emulation platform for which you want to install a game.
+4. Click the blue '+' button with a radio/transmitter logo in the top right corner (NOTE: this button will only appear if a content sharing enabled ChimeraOS host is found on the same network).
+4. A list of available games to install will appear, click the game to be installed.
+5. Click the install button and allow the game to be installed.
+6. Open the main menu again and select "Actions".
+7. Click on "Restart Steam" to allow Steam to load the newly installed game.
+
 
 # Terminal Access
 There are multiple ways to access a terminal in ChimeraOS. You can use a TTY, SSH, or the Chimera app. Use of the CLI will require you to log in. The default username is `gamer` and the password is `gamer`.
