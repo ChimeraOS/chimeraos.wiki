@@ -1,6 +1,6 @@
 **ChimeraOS is an operating system dedicated to bringing the console gaming experience to PC.**
 
-This is the ChimeraOS(Originally GamerOS) wiki.
+This is the ChimeraOS wiki.
 
 # Links
 
