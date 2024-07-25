@@ -165,7 +165,7 @@ Please make sure to only enable this feature on a single device in your network,
 # Remote Launch
 
 The remote launch feature allows you to launch any game, including Steam, GOG, Epic, and Emulated games via a URL.
-This enables some fun use cases, such as writing the URL to an NFC tag or card and launching games by tapping the NFC tag or card with your phone.
+This enables some fun use cases, such as writing the URL to an NFC tag/card or a QR code.
 
 The feature is disabled by default since to launch a game, no authentication is required.
 
