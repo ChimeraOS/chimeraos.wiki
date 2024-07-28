@@ -131,6 +131,28 @@ The final filename of the BIOS file is a combination of the name entered when up
 Some BIOSes are region-specific, in which case you must upload the BIOS for each region you will be using ROMs for. 
 
 
+# Switch Emulation
+
+### Pre-requisites
+1. You have an AppImage of Yuzu (or another Yuzu compatible emulator)
+2. You have prod and title key files
+3. You have a zipped archive of firmware files (optional, but many popular games do not function without it)
+
+To enable Switch emulation, follow these steps:
+1. [Open the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) of the device you wish to enable emulation on.
+2. Click on the Switch icon.
+3. Upload the following files by clicking on the blue '+' button:
+  - Upload the Yuzu `.AppImage` file with the name `yuzu`
+  - Upload the `title.keys` file with the name `title`
+  - Upload the `prod.keys` file with the name `prod`
+  - Upload the `Firmware X.Y.Z.zip` file with the name `firmware` (optional)
+  - Upload any games in `.nsp` or `.xci` format.
+5. Restart the computer, otherwise the `.AppImage` fails to launch.
+
+Note: It is recommended to set the AppImage, key, and firmware files as `hidden` so that they do not appear in your library.
+
+Default settings are automatically applied which configure controllers. Make sure that Steam Input is enabled for controllers to function correctly. You can adjust emulation settings by connecting a keyboard and pressing `esc` while a game is running to access the emulator menus.
+
 
 # Emulation Content Sharing
 
