@@ -86,6 +86,21 @@ To apply firmware overrides, as well as other configuration tweaks for your devi
 
 For DSDT overrides, your system's checksum will be compared against the database of "fixed" DSDT's. If your checksum matches, the DSDT override will be installed and metadata from your BIOS is recorded. During upgrades, if the metadata information matches your current BIOS, the previously used DSDT can be loaded. Upgrading your BIOS will cause this check to fail and after the next boot your system will load without an override. If your new BIOS is supported by a quirk it will be applied by running `frzr-tweaks` again manually. If it is not supported but still requires an override, please open an [issue](https://github.com/ChimeraOS/device-quirks/issues) on the device quirks GitHub page.
 
+
+# Setting environment variables
+
+You can set environment variables by creating any file with a `.conf` extension in the directory `~/.config/environment.d/`.
+
+
+# Splash screen
+
+You can customize the splash screen logo by placing a PNG file at this location:
+`~/.config/chimera/splash.png`
+
+You can also hide the splash screen, by setting the environment variable `HIDE_CHIMERA_SPLASH` to any value.
+Note that this does not disable the operations that are performed at startup, it simply hides the logo and information display.
+
+
 # TDP Controls 
 
 > :warning: **Warning**
