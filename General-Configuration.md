@@ -92,7 +92,7 @@ For DSDT overrides, your system's checksum will be compared against the database
 You can set environment variables by creating any file with a `.conf` extension in the directory `~/.config/environment.d/`.
 
 
-# Splash screen
+# Splash screen customization
 
 You can customize the splash screen logo by placing a PNG file at this location:
 `~/.config/chimera/splash.png`
