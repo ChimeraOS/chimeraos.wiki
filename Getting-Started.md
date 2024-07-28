@@ -140,6 +140,7 @@ Some BIOSes are region-specific, in which case you must upload the BIOS for each
 3. You have a zipped archive of firmware files (optional, but many popular games do not function without it)
 
 Note: Do not ask for these files. We cannot provide them for legal reasons. You are on your own in obtaining them.
+
 Side note: F*** Nintendo for making it so difficult for their customers to enjoy their games in the highest available quality and comfort of a unified game library.
 
 ### Enable
