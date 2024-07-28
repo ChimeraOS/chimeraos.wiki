@@ -134,6 +134,9 @@ Some BIOSes are region-specific, in which case you must upload the BIOS for each
 # Switch Emulation
 
 ### Pre-requisites
+
+Do not ask for these files. We cannot provide them for legal reasons. You are on your own in obtaining them.
+
 1. You have an AppImage of Yuzu (or another Yuzu compatible emulator)
 2. You have prod and title key files
 3. You have a zipped archive of firmware files (optional, but many popular games do not function without it)
