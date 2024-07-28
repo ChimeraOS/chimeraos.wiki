@@ -66,7 +66,7 @@ The main set of repositories can be found [here](https://github.com/orgs/Chimera
 * [gamescope-session-plus](https://github.com/ChimeraOS/gamescope-session): Based on the SteamOS gamescope session, modified for general usage. 
 * [gamescope-session-steam](https://github.com/ChimeraOS/gamescope-session-steam): Component that hooks into gamescope-session-plus to run the steam interface.
 * [device-quirks](https://github.com/ChimeraOS/device-quirks): Device specific fixes that will automatically be applied after the image is built, enabling greater support for hardware with conflicting fixes.
-* [mesa-chiemraos](https://github.com/ChimeraOS/mesa-chimeraos): Fork of mesa with ChimeraOS specific fixes.
+* [mesa-chimeraos](https://github.com/ChimeraOS/mesa-chimeraos): Fork of mesa with ChimeraOS specific fixes.
 * [frzr](https://github.com/ChimeraOS/frzr): Our deployment and automatic update mechanism for operating systems that utilizes btrfs snapshots hosted on GitHub.
 * [linux-chimeraos](https://github.com/ChimeraOS/linux-chimeraos): Our custom kernel tuned for gaming.
 
