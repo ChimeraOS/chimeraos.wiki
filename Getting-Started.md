@@ -158,7 +158,9 @@ To enable Switch emulation, follow these steps:
 
 Note: It is recommended to set the AppImage, key, and firmware files as `hidden` so that they do not appear in your library.
 
-Default settings are automatically applied which configure controllers. Make sure that Steam Input is enabled for controllers to function correctly. You can adjust emulation settings by connecting a keyboard and pressing `esc` while a game is running to access the emulator menus.
+Default settings are automatically applied which configure 4 connected Pro controllers. Any Steam supported gamepad can be used. Make sure that Steam Input is enabled for controllers to function correctly.
+
+You can further adjust emulation settings by connecting a keyboard and pressing `esc` while a game is running to access the emulator menus.
 
 
 # Emulation Content Sharing
