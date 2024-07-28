@@ -97,7 +97,7 @@ You can set environment variables by creating any file with a `.conf` extension 
 You can customize the splash screen logo by placing a PNG file at this location:
 `~/.config/chimera/splash.png`
 
-You can also hide the splash screen, by setting the environment variable `HIDE_CHIMERA_SPLASH` to any value.
+You can also hide the splash screen, by [setting the environment variable](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#setting-environment-variables) `HIDE_CHIMERA_SPLASH` to any value.
 Note that this does not disable the operations that are performed at startup, it simply hides the logo and information display.
 
 
