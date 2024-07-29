@@ -90,6 +90,7 @@ For DSDT overrides, your system's checksum will be compared against the database
 # Setting environment variables
 
 You can set environment variables by creating any file with a `.conf` extension in the directory `~/.config/environment.d/`.
+Create this folder if it does not already exist.
 
 
 # Splash screen customization
