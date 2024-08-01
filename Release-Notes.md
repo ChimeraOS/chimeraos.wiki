@@ -6,6 +6,7 @@ A small patch release to address a few issues.
 - Restores support for RX 400/500 series GPUs with a workaround for gamescope (Thank you to the Bazzite team).
 - Reverted Aya Neo 2/2S to use full resolution by default.
 - A fix for automatic recovery when the filesystem is corrupted.
+- Fix sound on some AYN and AYANEO devices broken by v46
 
 
 # ChimeraOS 46 (2024-07-23)
