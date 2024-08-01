@@ -2,6 +2,13 @@
 
 A small patch release to address a few issues.
 
+## Main Components
+- Kernel: linux-chimeraos v6.9.12.chos2-1
+- Mesa: v24.1.3.chos1-1
+- Gamescope Plus v3.14.24.plus1-1
+- OpenGamepadUI: v0.33.1-1
+- InputPlumber: v0.32.0-1
+
 ## Changes
 - Restores support for RX 400/500 series GPUs with a workaround for gamescope (Thank you to the Bazzite team).
 - Reverted Aya Neo 2/2S to use full resolution by default.
