@@ -1,3 +1,13 @@
+# ChimeraOS 46-1 (TBD)
+
+A small patch release to address a few issues.
+
+## Changes
+- Restores support for RX 400/500 series GPUs with a workaround for gamescope (Thank you to the Bazzite team).
+- Reverted Aya Neo 2/2S to use full resolution by default.
+- A fix for automatic recovery when the filesystem is corrupted.
+
+
 # ChimeraOS 46 (2024-07-23)
 This has been another long development cycle and we intend to have more frequent updates in the coming months. Some of the delay was related to a full rewrite of our deployment software known as frzr. Those changes won't make it into this release unfortunately, as we needed to push out a version that isn't affected by the recent [SSH vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2006-5051) and there wasn't enough time to fully test it.
 
