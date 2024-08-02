@@ -2,6 +2,14 @@
 
 A small patch release to address a few issues.
 
+If you were affected by the RX 400/500 GPU black screen issues, you will have to manually update from the command line using the following instructions:
+1. Make sure your computer is connected to the internet
+2. Attach a keyboard and hit ctrl-alt-f3
+3. Login with the username 'gamer' and password also 'gamer'
+4. Type `sudo frzr-deploy`, hit Enter and enter the password 'gamer' to perform the update
+5. Type `reboot` and hit Enter to restart into the new OS version
+
+
 ## Main Components
 - Kernel: linux-chimeraos v6.9.12.chos2-1
 - Mesa: v24.1.3.chos1-1
