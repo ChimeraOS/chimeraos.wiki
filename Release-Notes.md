@@ -6,7 +6,7 @@ If you were affected by the RX 400/500 GPU black screen issues, you will have to
 1. Make sure your computer is connected to the internet
 2. Attach a keyboard and hit ctrl-alt-f3
 3. Login with the username 'gamer' and password also 'gamer'
-4. Type `sudo frzr-deploy`, hit Enter and enter the password 'gamer' to perform the update
+4. To perform the update, type `sudo frzr-deploy`, hit Enter and when prompted for a password, type 'gamer' and hit Enter
 5. Type `reboot` and hit Enter to restart into the new OS version
 
 
