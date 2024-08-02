@@ -1,4 +1,4 @@
-# ChimeraOS 46-1 (TBD)
+# ChimeraOS 46-1 (2024-08-01)
 
 A small patch release to address a few issues.
 
