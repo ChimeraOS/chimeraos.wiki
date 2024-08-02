@@ -2,7 +2,7 @@
 
 A small patch release to address a few issues.
 
-If you were affected by the RX 400/500 GPU black screen issues, you will have to manually update from the command line using the following instructions:
+If you were affected by the AMD RX 400/500 GPU black screen issues, you will have to manually update from the command line using the following instructions:
 1. Make sure your computer is connected to the internet
 2. Attach a keyboard and hit ctrl-alt-f3
 3. Login with the username 'gamer' and password also 'gamer'
@@ -18,7 +18,7 @@ If you were affected by the RX 400/500 GPU black screen issues, you will have to
 - InputPlumber: v0.32.0-1
 
 ## Changes
-- Restores support for RX 400/500 series GPUs with a workaround for gamescope (Thank you to the Bazzite team).
+- Restores support for AMD RX 400/500 series GPUs with a workaround for gamescope (Thank you to the Bazzite team).
 - Reverted Aya Neo 2/2S to use full resolution by default.
 - A fix for automatic recovery when the filesystem is corrupted.
 - Fix sound on some AYN and AYANEO devices broken by v46
