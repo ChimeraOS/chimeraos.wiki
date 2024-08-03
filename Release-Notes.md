@@ -1,4 +1,4 @@
-# ChimeraOS 46-2 (2024-08-TDB)
+# ChimeraOS 46-2 (2024-08-TBD)
 
 Another hotfix for bugs.
 
