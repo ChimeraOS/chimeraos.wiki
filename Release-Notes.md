@@ -1,3 +1,18 @@
+# ChimeraOS 46-2 (2024-08-TDB)
+
+Another hotfix for bugs.
+
+## Main Components
+- Kernel: linux-chimeraos v6.9.12.chos2-1
+- Mesa: v24.1.3.chos1-1
+- Gamescope Plus v3.14.24.plus1-1
+- OpenGamepadUI: v0.33.1-1
+- InputPlumber: v0.32.2-1
+
+## Changes
+- Resolved a bug in InputPlumber that could, in some rare cases, cause controls to become unresponsive after a rumble event.
+- Resolved a bug that caused new installations to fail on Lenovo Legion Go and ROG Ally devices.
+
 # ChimeraOS 46-1 (2024-08-01)
 
 A small patch release to address a few issues.
