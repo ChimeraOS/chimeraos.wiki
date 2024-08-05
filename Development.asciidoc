@@ -141,7 +141,8 @@ This will automatically initialize the new module and add it to staging for a co
 cd aur-pkgs
 git submodule update --init <pkgname>
 cd <pkgname>
-git pull
+ls -al | grep .git
+git pull origin master
 cd ../..
 git add <pkgname>
 git commit -m "Updated AUR package <pkgname>."
