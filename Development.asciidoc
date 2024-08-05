@@ -139,7 +139,7 @@ This will automatically initialize the new module and add it to staging for a co
 - For existing packages:
 ```
 cd aur-pkgs
-git submodule init <pkgname>
+git submodule update --init <pkgname>
 cd <pkgname>
 git pull
 cd ../..
