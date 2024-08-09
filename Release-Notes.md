@@ -16,6 +16,9 @@
 - Resolved a bug in InputPlumber returning from suspend where the back paddles on the ROG Ally and ROG Ally X would no longer function.
 - Resolved a bug in InputPlumber that could, in some rare cases, cause controls to become unresponsive after a rumble event.
 - Resolved a bug that caused new installations to fail on devices with the MT7922 WiFi card, such as the Lenovo Legion Go and ROG Ally devices.
+- Added kernel patch to fix HDMI audio on AMD
+- Added AyaNeo 2S screen rotation quirk to the kernel.
+- Mesa fixes from 24.1 series
 
 # ChimeraOS 46-1 (2024-08-01)
 
