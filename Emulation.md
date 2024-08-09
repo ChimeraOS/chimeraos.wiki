@@ -79,7 +79,7 @@ You can play any region game with any region BIOS.
 
 Below is a list of known working and not working bios files.
 
-| Status | Name | Region | MD5SUM
+| Status | Name | Region | MD5SUM |
 | :white_check_mark: | SCPH-39001 | USA | d5ce2c7d119f563ce04bc04dbc3a323e |
 | :white_check_mark: | SCPH-30004R | Europe | 28922c703cc7d2cf856f177f2985b3a9 |
 | :x: | SCPH-10000 | Japan | acf4730ceb38ac9d8c7d8e21f2614600 |
