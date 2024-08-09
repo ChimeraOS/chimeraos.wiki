@@ -1,17 +1,21 @@
 # ChimeraOS 46-2 (2024-08-TBD)
 
-Another hotfix for bugs.
-
 ## Main Components
-- Kernel: linux-chimeraos v6.9.12.chos2-1
-- Mesa: v24.1.3.chos1-1
+- Kernel: linux-chimeraos v6.9.12.chos7-1
+- Mesa: v24.1.5.chos1-1
 - Gamescope Plus v3.14.24.plus1-1
-- OpenGamepadUI: v0.33.1-1
-- InputPlumber: v0.32.2-1
+- OpenGamepadUI: v0.33.3-1
+- InputPlumber: v0.34.4-1
 
 ## Changes
+- Added full support for the ROG Ally X.
+- Improved power saving while suspended for the ROG Ally and ROG Ally X.
+- Experimental support for emulating the Steam Deck controller has been added to InputPlumber and OpenGamepadUI. There is a known issue that suspending the system while using the emulated Steam Deck controller will cause the system to freeze. Users are encouraged to try this mode and report any additional bugs they find so it can be further improved. You can switch to the new mode using the OpenGampadUI gamepad settings in the Quick Bar.
+- Touch-pads on the Lenovo Legion Go, OrangePi Neo, and the Steam Deck will now automatically map to a touch-pad device on the selected target device when using the steam-plus or full OpenGamepadUI sessions. Emulated Xbox target devices will spawn a virtual touch-pad and the emulated DS5 and Steam Deck controllers will use their native touch-pads.
+- Added support for some Xbox Series controllers in Bluetooth mode to InputPlumber. Additional Xbox Bluetooth controllers are planned for the next release.
+- Resolved a bug in InputPlumber returning from suspend where the back paddles on the ROG Ally and ROG Ally X would no longer function.
 - Resolved a bug in InputPlumber that could, in some rare cases, cause controls to become unresponsive after a rumble event.
-- Resolved a bug that caused new installations to fail on Lenovo Legion Go and ROG Ally devices.
+- Resolved a bug that caused new installations to fail on devices with the MT7922 WiFi card, such as the Lenovo Legion Go and ROG Ally devices.
 
 # ChimeraOS 46-1 (2024-08-01)
 
