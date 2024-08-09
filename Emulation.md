@@ -54,12 +54,12 @@ gamerom.sfc.zip
 
 # BIOS files
 
-The following retro console platforms require BIOS files to function. Follow the links for details on the required BIOS files:
+The following retro console platforms require BIOS files to function. Follow the links for details on the required BIOS files or see the individual platform sections below:
  - 32X
  - [3DO](https://docs.libretro.com/library/opera/#bios)
  - Neo Geo
  - [PlayStation](https://docs.libretro.com/library/beetle_psx_hw/#bios)
- - [Playstation 2](https://docs.libretro.com/library/pcsx2/#bios)
+ - Playstation 2
  - [Saturn](https://docs.libretro.com/library/kronos/#bios)
  - [Sega/Mega CD](https://docs.libretro.com/library/genesis_plus_gx/#bios)
  - [Super Game Boy](https://docs.libretro.com/library/mesen-s/#bios) - Only SGB2.sfc is needed
