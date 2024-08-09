@@ -52,7 +52,7 @@ gamerom.sfc.zip
 |- gamerom-999.pcm
 ```
 
-# Emulation BIOS files
+# BIOS files
 
 The following retro console platforms require BIOS files to function. Follow the links for details on the required BIOS files:
  - 32X
@@ -72,7 +72,7 @@ The final filename of the BIOS file is a combination of the name entered when up
 Some BIOSes are region-specific, in which case you must upload the BIOS for each region you will be using ROMs for. 
 
 
-# Switch Emulation
+# Switch
 
 ### Pre-requisites
 
