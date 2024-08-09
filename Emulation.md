@@ -77,15 +77,17 @@ Supported PlayStation 2 BIOS files are single file `.bin` files. Multi-file bios
 
 You can play any region game with any region BIOS.
 
+When uploading a BIOS file, the name you use does not matter. You can call the entry "bios", for example, or anything else that you like.
+
 Below is a list of known working and not working bios files.
 
 
-|Status|Name|Region|MD5SUM|
+| Status | Name | Region | MD5SUM |
 |----|----|----|----|
-|:white_check_mark:|SCPH-39001|USA|d5ce2c7d119f563ce04bc04dbc3a323e|
-|:white_check_mark:|SCPH-30004R|Europe|28922c703cc7d2cf856f177f2985b3a9|
 |:x:|SCPH-10000|Japan|acf4730ceb38ac9d8c7d8e21f2614600|
 |:x:|SCPH-30003|UK|b7fa11e87d51752a98b38e3e691cbf17|
+|:white_check_mark:|SCPH-30004R|Europe|28922c703cc7d2cf856f177f2985b3a9|
+|:white_check_mark:|SCPH-39001|USA|d5ce2c7d119f563ce04bc04dbc3a323e|
 |:x:|SCPH-50000|Japan|312ad4816c232a9606e56f946bc0678a|
 |:x:|SCPH-70012|USA|d333558cc14561c1fdc334c75d5f37b7|
 
