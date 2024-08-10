@@ -82,7 +82,7 @@ When uploading a BIOS file, the name you use does not matter. You can call the e
 Below is a list of known working and not working bios files.
 
 
-| Status | Name | Region | MD5SUM |
+| Working | Name | Region | MD5SUM |
 |----|----|----|----|
 |:x:|SCPH-10000|Japan|acf4730ceb38ac9d8c7d8e21f2614600|
 |:x:|SCPH-30003|UK|b7fa11e87d51752a98b38e3e691cbf17|
