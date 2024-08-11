@@ -1,4 +1,4 @@
-# ChimeraOS 46-2 (2024-08-TBD)
+# ChimeraOS 46-2 (2024-08-10)
 
 ## Main Components
 - Kernel: linux-chimeraos v6.9.12.chos7-1
