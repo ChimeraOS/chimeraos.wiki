@@ -1,3 +1,15 @@
+# ChimeraOS 46-3 (Upcoming)
+
+## Main Components
+- Kernel: linux-chimeraos v6.9.12.chos9-1
+- Mesa: v24.1.5.chos1-1
+- Gamescope Plus v3.14.24.plus1-1
+- OpenGamepadUI: v0.33.3-1
+- InputPlumber: v0.34.4-1
+
+## Changes
+- Address an issue with powersave killing input on suspend/resume on ROG Ally/Ally X.
+
 # ChimeraOS 46-2 (2024-08-10)
 
 ## Main Components
