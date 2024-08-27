@@ -175,13 +175,26 @@ After adding it to the correct folder, reboot your device.
 
 ## SimpleDeckyTDP
 
-Note that ChimeraOS should already ship with ryzenadj pre-installed, which is one of the requirements for SimpleDeckyTDP.
+> Note that ChimeraOS should already ship with ryzenadj pre-installed, which is one of the requirements for SimpleDeckyTDP.
 
 1. If not already installed, install decky loader: `curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh`
 2. Install Simple Decky TDP: `curl -L https://github.com/aarron-lee/SimpleDeckyTDP/raw/main/install.sh | sh`
 3. Reboot, you should see SimpleDeckyTDP in your Steam QAM under the new tab for Decky plugins
 
 For full install instructions, see [here](https://github.com/aarron-lee/SimpleDeckyTDP/#install)
+
+### SimpleDeckyTDP + PowerControl (fan controls only)
+If you want to use SimpleDeckyTDP while still being able to keep the fan control of PowerControl,
+install the following PowerControl fork [here](https://github.com/aarron-lee/PowerControl)
+
+Use the fast install by running the following command in console after you have already installed SimpleDeckyTDP:
+
+```
+curl -L https://github.com/aarron-lee/PowerControl/raw/main/install.sh | sh
+```
+Reboot. You should see both SimpleDeckyTDP and PowerControl in your Steam QAM under the new tab for Decky plugins.
+
+They should be able to both run without conflict.
 
 ## Simple Ryzen TDP
 
@@ -230,3 +243,18 @@ Type `export-gpu` and follow the simple instructions to create the configuration
 Sometimes plugging into the motherboard is all you need to do to get things working, but you may find that session-switching does not work. This is the time where you need to use the export-gpu utility to make sure gamescope always uses the iGPU and not use the dedicated GPU by mistake.
 
 This is useful for desktops AND laptops alike. If you have a Ryzen CPU with an iGPU and a RTX 4090 this is your way of using Nvidia with ChimeraOS with excellent performance and as trouble free as it can be! You can use an Intel CPU as well, and it will be fine, but AMD is the preferred option.
+
+# LED RGB Controls
+You can customize the RGB of SOME of your handheld devices with HueSync.
+
+> NOTE: This required DeckyLoader to have already been installed. Please follow the guide above to install it.
+
+To install HueSync, use the fast install by running the following command in console:
+
+```
+curl -L https://raw.githubusercontent.com/honjow/huesync/main/install.sh | sh
+```
+
+Reboot. You should see HueSync in your Steam QAM under the new tab for Decky plugins.
+
+For more information, see [here](https://github.com/honjow/HueSync).
