@@ -276,7 +276,7 @@ For more information, see [here](https://github.com/honjow/HueSync).
 # Fan Controls
 ## SimpleDeckyTDP + PowerControl (fan controls only)
 If you want to use SimpleDeckyTDP while still being able to keep the fan control of PowerControl,
-install the following PowerControl fork [here](https://github.com/aarron-lee/PowerControl)
+install the following PowerControl fork [here](https://github.com/aarron-lee/PowerControl).
 
 Use the fast install by running the following command in console after you have already installed SimpleDeckyTDP:
 
