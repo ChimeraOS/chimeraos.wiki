@@ -313,7 +313,7 @@ echo 80 | sudo tee /sys/class/power_supply/BAT0/charge_start_threshold
 echo 90 | sudo tee /sys/class/power_supply/BAT0/charge_stop_threshold
 ```
 
-Some notebooks come with more than one battery. Since the Linux kernel names batteries progressively, a second one would be named “BAT1”. To set the same thresholds on all available batteries at once, we would shell filename expansion (“globbing”), and run:
+Some notebooks come with more than one battery. Since the batteries are named progressively, a second one would be named “BAT1”. To set the same thresholds on all available batteries at once, we would shell filename expansion (“globbing”), and run:
 
 ```
 echo 80 | sudo tee /sys/class/power_supply/BAT*/charge_start_threshold
