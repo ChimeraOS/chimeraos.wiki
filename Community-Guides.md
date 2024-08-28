@@ -287,7 +287,7 @@ Reboot. You should see both SimpleDeckyTDP and PowerControl in your Steam QAM un
 
 They should be able to both run without conflict.
 
-# Setting battery charge thresholds using command lines
+# Setting Battery Charge Thresholds Using Command Lines
 > NOTE: This can be applied for both KDE and GNOME desktop, but I wrote this guide specifically because GNOME has no built-in battery control.
 
 If you want to stop charging the battery at a certain level, or start charging the battery after it has decreased to a certain level,
