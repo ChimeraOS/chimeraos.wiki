@@ -286,3 +286,39 @@ curl -L https://github.com/aarron-lee/PowerControl/raw/main/install.sh | sh
 Reboot. You should see both SimpleDeckyTDP and PowerControl in your Steam QAM under the new tab for Decky plugins.
 
 They should be able to both run without conflict.
+
+# Setting battery charge thresholds using command lines
+> NOTE: This can be applied for both KDE and GNOME desktop, but I wrote this guide specifically because GNOME has no built-in battery control.
+
+If you want to stop charging the battery at a certain level, or start charging the battery after it has decreased to a certain level,
+follow the below instruction:
+
+In desktop mode, navigate to `/sys/class` directory.
+
+There should be one or multiple folders in format of BAT# (where # is the battery number, starting with 0)
+
+Supposing our battery to be named BAT0, the files we should write charge thresholds values would be: 
+
+`/sys/class/power_supply/BAT0/charge_start_threshold` and `/sys/class/power_supply/BAT0/charge_stop_threshold`
+
+Confirm that both of those files existed inside the battery BAT0 directory.
+
+Suppose we want the battery to start charging when the charge level drops under 80%, and stop when it reaches 90%. We would run the following commands
+
+```
+echo 80 | sudo tee /sys/class/power_supply/BAT0/charge_start_threshold
+```
+
+```
+echo 90 | sudo tee /sys/class/power_supply/BAT0/charge_stop_threshold
+```
+
+Some notebooks come with more than one battery. Since the Linux kernel names batteries progressively, a second one would be named “BAT1”. To set the same thresholds on all available batteries at once, we would shell filename expansion (“globbing”), and run:
+
+```
+echo 80 | sudo tee /sys/class/power_supply/BAT*/charge_start_threshold
+```
+
+```
+echo 90 | sudo tee /sys/class/power_supply/BAT*/charge_stop_threshold
+```
