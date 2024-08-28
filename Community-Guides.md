@@ -257,3 +257,32 @@ The Lenovo Legion Go is compatible with the `fwupd` tool. To use it follow the f
 4.) Select `System Firmware` from the options menu.
 
 5.) It will ask you to reboot, Select `y`. The system will reboot multiple times. Leave the AC plugged in and wait for it to return to the OS.
+
+# LED RGB Controls
+You can customize the RGB of SOME of your handheld devices with HueSync.
+
+> NOTE: This required DeckyLoader to have already been installed. Please follow the guide above to install it.
+
+To install HueSync, use the fast install by running the following command in console:
+
+```
+curl -L https://raw.githubusercontent.com/honjow/huesync/main/install.sh | sh
+```
+
+Reboot. You should see HueSync in your Steam QAM under the new tab for Decky plugins.
+
+For more information, see [here](https://github.com/honjow/HueSync).
+
+# Fan Controls
+## SimpleDeckyTDP + PowerControl (fan controls only)
+If you want to use SimpleDeckyTDP while still being able to keep the fan control of PowerControl,
+install the following PowerControl fork [here](https://github.com/aarron-lee/PowerControl)
+
+Use the fast install by running the following command in console after you have already installed SimpleDeckyTDP:
+
+```
+curl -L https://github.com/aarron-lee/PowerControl/raw/main/install.sh | sh
+```
+Reboot. You should see both SimpleDeckyTDP and PowerControl in your Steam QAM under the new tab for Decky plugins.
+
+They should be able to both run without conflict.
