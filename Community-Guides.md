@@ -1,3 +1,14 @@
+- [Emudeck](#emudeck)
+- [EmulationStation DE and Retroarch](#emulationstation-de-and-retroarch)
+- [Retroarch Controls](#retroarch-controls)
+- [Rclone](#rclone)
+- [Dual booting Windows and ChimeraOS on the same Disk](#dual-booting-windows-and-chimeraos-on-the-same-disk)
+- [Enabling Modern Sleep on 7000 Series AMD Hardware](#enabling-modern-sleep-on-7000-series-amd-hardware)
+- [Firmware Update](#firmware-update)
+- [InputPlumber controller management via Decky](#inputplumber-controller-management-via-decky)
+- [LED RGB Controls](#led-rgb-controls)
+- [Fan Controls](#fan-controls)
+
 # EmuDeck
 > :warning: **Warning**
 >
@@ -211,7 +222,7 @@ Although it might seem redundant now (on the Ally, more information bellow), ins
 - IMPORTANT: On the Ally, currently, the D-pad and touchscreen will only work in rEFInd if you boot manually from BIOS. We are hoping for a solution from ASUS to address this issue.
 
 
-# Enabling Modern Sleep on 7000 Series AMD Hardware.
+# Enabling Modern Sleep on 7000 Series AMD Hardware
 
 The 7000 series AMD APU's removed S3 sleep. Unfortunately, many handheld manufacturers don't properly set up the PBS firmware to take advantage of S0i2/S0i3 Modern sleep properly. However, this can be manually enabled.
 
@@ -257,6 +268,16 @@ The Lenovo Legion Go is compatible with the `fwupd` tool. To use it follow the f
 4.) Select `System Firmware` from the options menu.
 
 5.) It will ask you to reboot, Select `y`. The system will reboot multiple times. Leave the AC plugged in and wait for it to return to the OS.
+
+# InputPlumber controller management via Decky
+
+You can enable per-game controller modes with InputPlumber via the DeckyPlumber plugin: https://github.com/aarron-lee/DeckyPlumber
+
+> NOTE: This required DeckyLoader to have already been installed. Please follow the guide above to install it.
+
+You can install it via the following:
+
+`curl -L https://github.com/aarron-lee/DeckyPlumber/raw/main/install.sh | sh`
 
 # LED RGB Controls
 You can customize the RGB of SOME of your handheld devices with HueSync.
