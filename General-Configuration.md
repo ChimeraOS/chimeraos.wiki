@@ -98,6 +98,8 @@ Create this folder if it does not already exist.
 You can customize the ChimeraOS splash screen logo by placing a PNG file at this location:
 `~/.config/chimera/splash.png`
 
+For best results, the image dimensions should be roughly 800 x 900.
+
 You can also hide the splash screen by [setting the environment variable](https://github.com/ChimeraOS/chimeraos/wiki/General-Configuration#setting-environment-variables) `HIDE_CHIMERA_SPLASH` to any value.
 Note that this does not disable the operations that are performed at startup, it simply hides the logo and information display.
 
