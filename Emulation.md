@@ -110,11 +110,11 @@ To enable Switch emulation, follow these steps:
 1. [Open the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) of the device you wish to enable emulation on.
 2. Click on the Switch icon.
 3. Upload the following files by clicking on the blue '+' button:
-  - Upload the Yuzu `.AppImage` file with the name `yuzu`
-  - Upload the `title.keys` file with the name `title`
-  - Upload the `prod.keys` file with the name `prod`
-  - Upload the `Firmware X.Y.Z.zip` file with the name `firmware` (optional)
-  - Upload any games in `.nsp` or `.xci` format.
+   - Upload the Yuzu `.AppImage` file with the name `yuzu`
+   - Upload the `title.keys` file with the name `title`
+   - Upload the `prod.keys` file with the name `prod`
+   - Upload the `Firmware X.Y.Z.zip` file with the name `firmware` (optional)
+   - Upload any games in `.nsp` or `.xci` format.
 5. Restart the computer, otherwise the `.AppImage` fails to launch.
 
 Note: It is recommended to set the AppImage, key, and firmware files as `hidden` so that they do not appear in your library.
