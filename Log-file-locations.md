@@ -7,6 +7,7 @@
 - **/home/gamer/.steam-stdout.log**: Steam session logs
 - **/home/gamer/.steam-plus-stdout.log**: Steam-plus session logs
 - **/home/gamer/.opengamepagui-stdout.log**: OpenGamepadUI session logs
+- **/run/user/1000/gamescope-session-plus.log**: Gamescope session logs
 
 ## Chimera logs
 - **/home/gamer/.steam-tweaks.log**: Log of the `steam-tweaks` command that is run at the start of steam-based sessions
