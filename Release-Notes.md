@@ -4,6 +4,9 @@
 - Address an issue with powersave killing input on suspend/resume on ROG Ally/Ally X.
 - Improved reliability of game session when the OS is installed on slow media.
 - Fixed issue with duplicated controllers.
+- Fixed no Flathub apps being listed in Chimera web app.
+- Fixed swapfile not being created for new installs.
+- Fixed an issue with installing some GOG games causing unnecessary file duplication.
 
 # ChimeraOS 46-2 (2024-08-10)
 
