@@ -2,9 +2,10 @@
 
 ## Changes
 - Address an issue with powersave killing input on suspend/resume on ROG Ally/Ally X.
-- Improved reliability of game session when the OS is installed on slow media.
-- Fixed issue with duplicated controllers.
-- Fixed no Flathub apps being listed in Chimera web app.
+- Improved reliability of the game session when the OS is installed on slow media.
+- Fixed an issue where first boot would fall back to the desktop session due to Steam restarting too many times.
+- Fixed an issue where virtual controller devices would sometimes be duplicated.
+- Fixed Flathub in Chimera web app not showing any available apps.
 - Fixed swapfile not being created for new installs.
 - Fixed an issue with installing some GOG games causing unnecessary file duplication.
 
