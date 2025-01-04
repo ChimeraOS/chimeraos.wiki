@@ -73,6 +73,19 @@ Only SD cards can be added as additional libraries using the Steam UI.
 ## Command Line Interface
 See the [steam-removable-media wiki](https://github.com/ShadowBlip/steam-removable-media/wiki) for instructions on using the CLI.
 
+# Wireless Country
+By default linux attempts to respect broad wireless regulations: this means not all available wireless frequencies will be supported.
+
+To overcome this limitation de-comment (remove the trailing #) from the file /etc/conf.d/wireless-regdom
+
+```sh
+sudo nano /etc/conf.d/wireless-regdom
+Ctrl+O # to save the modified file
+Ctrl+X # to close the editor
+```
+
+After editing the file reboot the PC for modifications to take effects.
+
 # Firmware Overrides
 Some devices have bugs in their ACPI tables or display firmware that can cause issues with various devices. The device-quirks scripts are able to install overrides that resolve these issues. The ChimeraOS team intentionally disables DSDT and EDID overrides by default. This decision is made to ensure that users have full control over their firmware settings and can make an informed decision about enabling overrides. Despite the community's extensive testing and belief in the safety of the override process, it is important to note that the ChimeraOS team intentionally leaves it up to the user to decide whether to take the "risk" of enabling DSDT overrides.
 
