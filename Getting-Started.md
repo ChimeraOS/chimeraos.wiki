@@ -32,7 +32,7 @@ Out of the box, ChimeraOS supports installing software from Epic Games Store, GO
 
 This is all done through a web app that allows you to remotely connect and install software onto your ChimeraOS computer. 
 
-You can [connect to the Chimera web app](https://github.com/ChimeraOS/chimeraos/wiki/FAQ#how-can-i-access-the-chimera-app) via any browser on a phone or another computer.
+You can [connect to the Chimera web app](https://github.com/ChimeraOS/chimera/blob/master/README.md) via any browser on a phone or another computer.
 
 Navigate to the Library screen and select the platform for which you want to install software.
 
