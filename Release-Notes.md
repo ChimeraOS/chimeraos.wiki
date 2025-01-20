@@ -2,12 +2,13 @@
 
 ## Changes
 - Address an issue with powersave killing input on suspend/resume on ROG Ally/Ally X.
-- Improved reliability of the game session when the OS is installed on slow media.
+- Improved reliability of the game session in general and when the OS is installed on slow media.
 - Fixed an issue where first boot would fall back to the desktop session due to Steam restarting too many times.
 - Fixed an issue where virtual controller devices would sometimes be duplicated.
 - Fixed Flathub in Chimera web app not showing any available apps.
 - Fixed swapfile not being created for new installs.
 - Fixed an issue with installing some GOG games causing unnecessary file duplication.
+- Nvidia drivers are back after a 1.5 year absence! However, there are still some significant performance and stability issues and Nvidia is not yet officially supported.
 
 # ChimeraOS 46-2 (2024-08-10)
 
