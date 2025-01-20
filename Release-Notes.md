@@ -15,6 +15,7 @@
 - Fixed an issue where virtual controller devices would sometimes be duplicated.
 - Fixed Flathub in Chimera web app not showing any available apps.
 - Fixed swapfile not being created for new installs.
+- Increased default swapfile size from 1 GB to 4 GB to fix crashing in some games.
 - Fixed an issue with installing some GOG games causing unnecessary file duplication.
 - Nvidia drivers are back after a 1.5 year absence! However, there are still some significant performance and stability issues and Nvidia is not yet officially supported.
 
