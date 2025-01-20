@@ -1,4 +1,4 @@
-# ChimeraOS 47 (Upcoming)
+# ChimeraOS 47 (2025-01-20)
 
 ## Changes
 - Address an issue with powersave killing input on suspend/resume on ROG Ally/Ally X.
