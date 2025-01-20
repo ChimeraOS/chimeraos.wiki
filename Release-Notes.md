@@ -1,5 +1,13 @@
 # ChimeraOS 47 (2025-01-20)
 
+## Main Components
+- Kernel: linux-chimeraos 6.12.9.chos1-1
+- Mesa: 24.3.3.chos1-2
+- Gamescope Plus 3.15.13.plus1-1
+- OpenGamepadUI: 0.35.7-1
+- InputPlumber: 0.40.0-1
+- RetroArch: 1.19.1-3
+
 ## Changes
 - Address an issue with powersave killing input on suspend/resume on ROG Ally/Ally X.
 - Improved reliability of the game session in general and specifically when the OS is installed on slow media.
