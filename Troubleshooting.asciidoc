@@ -82,9 +82,6 @@ rm ~/.steam/steam/config/config.vdf
 WARNING: This will clear your login credentials and general configs, so you will need to adjust your preferences again after doing this.
 
 
-
-== Emulators
-
 == Chimera app
 
 === [[mdns]] I can't access the Chimera web app through `chimeraos.local`
