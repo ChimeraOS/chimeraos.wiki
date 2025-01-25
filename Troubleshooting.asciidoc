@@ -131,16 +131,17 @@ A workaround is to use DisplayPort or a DisplayPort to HDMI adapter.
 == The Steam UI is laggy with Nvidia GPUs
 
 To reduce lag in the Steam UI when using an Nvidia GPU, do the following:
- - Open the Steam menu
- - Select "Power"
- - Select "Switch to Desktop"
- - Click on the "Show Apps" button (the icon with 9 dots)
- - Launch Steam
- - Open the "Steam" menu in the top left of the main window
- - Select "Settings"
- - Select "Interface"
- - Toggle "Enable GPU accelerated rendering in web views"
- - Exit Steam
- - Click on the top right menu
- - Click on the power button icon
- - Select "Log Out..."
+
+- Open the Steam menu
+- Select "Power"
+- Select "Switch to Desktop"
+- Click on the "Show Apps" button (the icon with 9 dots)
+- Launch Steam
+- Open the "Steam" menu in the top left of the main window
+- Select "Settings"
+- Select "Interface"
+- Toggle "Enable GPU accelerated rendering in web views"
+- Exit Steam
+- Click on the top right menu
+- Click on the power button icon
+- Select "Log Out..."
