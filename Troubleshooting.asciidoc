@@ -142,6 +142,6 @@ To reduce lag in the Steam UI when using an Nvidia GPU, do the following:
 - Select "Interface"
 - Toggle "Enable GPU accelerated rendering in web views"
 - Exit Steam
-- Click on the top right menu
+- Click on the top right menu with the power button icon
 - Click on the power button icon
 - Select "Log Out..."
