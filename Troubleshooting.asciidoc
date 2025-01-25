@@ -85,51 +85,6 @@ WARNING: This will clear your login credentials and general configs, so you will
 
 == Emulators
 
-=== My gamepad is not working in emulators
-
-==== Issue
-
-When launching an emulator game, for example
-_Super Mario 64_, you get a message similar to the following :
-
-image::retroarch-controller_not_configured.png[Retroarch controller warning, 500]
-
-==== Cause
-
-Your controller is not supported out-of-the-box by Retroarch, despite their
-{retroarch-autoconfig-github}[very large list] of
-supported controllers.
-
-==== Workaround
-
-Try another controller instead. You can try to find one that suits you in
-their {retroarch-autoconfig-github}[compatibility list]. Otherwise the
-following controllers are well supported in most situations on PC :
-
-* Playstation 3 (or later) gamepad
-* Xbox 360 (or later) gamepad
-* Steam controller
-
-==== Solution
-
-The solution is to generate the config file for your controller on a computer
-running {retroarch-download}[Retroarch] :
-
-. Generate the autoconfig file on your computer by following
-{retroarch-autoconfig-website}[these steps]
-. Using <<ssh,SSH>>, login to your ChimeraOS box
-. Delete the symlink with: `rm /home/gamer/.config/retroarch/autoconfig` to 
-. Create the necessary directories with: `mkdir -p /home/gamer/.config/retroarch/autoconfig/udev`
-. Upload the autoconfig file to your ChimeraOS box and place it under `/home/gamer/.config/retroarch/autoconfig/udev/`
-. Launch the game and test again
-. Restore the original content:
-    * `rm -rf /home/gamer/.config/retroarch/autoconfig`
-    * `ln -s /usr/share/libretro/autoconfig /home/gamer/.config/retroarch/autoconfig`
-
-If it works properly, {retroarch-autoconfig-pr-instructions}[submit a pull request]
-to contribute your file so that other ChimeraOS or Retroarch users who have the same
-controller can benefit from it.
-
 == Chimera app
 
 === [[mdns]] I can't access the Chimera web app through `chimeraos.local`
@@ -175,22 +130,3 @@ https://www.techpowerup.com/319797/hdmi-forum-rejects-amds-hdmi-2-1-open-source-
 
 This is not an issue specific to ChimeraOS, but affects all Linux operating systems.
 A workaround is to use DisplayPort or a DisplayPort to HDMI adapter.
-
-
-== Common Workarounds 
-
-=== The Steam Deck / Steam controller do not work with the built-in RetroArch/emulators
-This is a known limitation. The Steam Deck and the Steam controller require the use of Steam Input, Steam's virtual controller.
-
-If Steam's virtual controller is configured in RetroArch, then non-Steam Deck/Steam controller devices will experience duplicated input.
-
-If we remove the configuration for other controllers, then RetroArch still picks up these other physical non-configured controllers and prioritizes them over the Steam Virtual controller resulting in controller input not working.
-
-In order to support the widest possible set of controllers, the Steam Deck and Steam controller are not configured and thus not supported.
-
-If the Steam Deck or Steam controller are the only controllers you will use, you can work around this issue by following the directions below.
-
-1. Remove the existing link to the controller configuration directory with: `rm -f ~/.config/retroarch/autoconfig`
-2. Create a new controller configuration directory with: `mkdir -p ~/.config/retroarch/autoconfig`
-3. Download the https://gist.githubusercontent.com/alkazar/8f487a3c62909918b9d437322629cd18/raw/f1fc25f1d0fc43ef6cf0b08cbcff6d11f063a104/steam-virtual-controller.cfg[Steam Virtual controller RetroArch config file].
-4. Place the downloaded config file under `~/.config/retroarch/autoconfig`
