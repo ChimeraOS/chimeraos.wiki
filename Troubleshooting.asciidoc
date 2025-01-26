@@ -145,3 +145,16 @@ To reduce lag in the Steam UI when using an Nvidia GPU, do the following:
 - Click on the top right menu with the power button icon
 - Click on the power button icon
 - Select "Log Out..."
+
+== Audio output device is reset every boot
+
+This appears to be an issue with Steam resetting the default audio device every time it starts.
+
+You can work around this by doing the following:
+
+- Switch to a TTY with ctrl-alt-F3 or open the Terminal program on the desktop
+- Run `pactl list short sinks` to list your audio devices
+- Take note of the audio device sink names in the second column of the output
+- Run `pactl set-default-sink <sink-name>` replacing `<sink-name>` with the desired audio device name, testing to make sure you have found the right one
+- Run `mkdir -p ~/.config/environment.d` to create the configuration directory
+- Run `echo "PULSE_SINK=<sink-name>" > ~/.config/environment.d/default-audio.conf`, replacing `<sink-name>` with the chosen audio device
