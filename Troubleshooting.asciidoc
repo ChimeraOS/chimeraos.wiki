@@ -160,5 +160,5 @@ You can work around this by doing the following:
 - Run `echo "PULSE_SINK=<sink-name>" > ~/.config/environment.d/default-audio.conf`, replacing `<sink-name>` with the chosen audio device
 
 == Black screen on boot
-- Make sure your GPU is supported. Check the requirements [listed on the website](https://chimeraos.org/download).
+- Make sure your GPU is supported. Check the requirements https://chimeraos.org/download[listed on the website].
 - Make sure your TV/monitor is turned on BEFORE you start your computer.
