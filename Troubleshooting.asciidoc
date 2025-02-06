@@ -158,3 +158,7 @@ You can work around this by doing the following:
 - Run `pactl set-default-sink <sink-name>` replacing `<sink-name>` with the desired audio device name, testing to make sure you have found the right one
 - Run `mkdir -p ~/.config/environment.d` to create the configuration directory
 - Run `echo "PULSE_SINK=<sink-name>" > ~/.config/environment.d/default-audio.conf`, replacing `<sink-name>` with the chosen audio device
+
+== Black screen on boot
+- Make sure your GPU is supported. Check the requirements [listed on the website](https://chimeraos.org/download).
+- Make sure your TV/monitor is turned on BEFORE you start your computer.
