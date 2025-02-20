@@ -116,7 +116,7 @@ This repository houses the main underpinnings of how the OS comes together.
 ## frzr
 
 ### Overview
-frzr is the A/B https://wiki.archlinux.org/title/btrfs[btrfs] update system which downloads system images from the ChimeraOS repo. Available channels are unstable, testing, stable. Unstable has completely untested builds directly from GitHub Actions and most people should never use it. Testing images have at least been verified to boot, but might contain problems that require manual intervention to recover from. Stable are fully tested images that should be used by everyday users.
+frzr is the A/B [btrfs](https://wiki.archlinux.org/title/btrfs) update system which downloads system images from the ChimeraOS repo. Available channels are unstable, testing, stable. Unstable has completely untested builds directly from GitHub Actions and most people should never use it. Testing images have at least been verified to boot, but might contain problems that require manual intervention to recover from. Stable are fully tested images that should be used by everyday users.
 
 * Compressed image is delivered to user containing the entire basic OS
 * btrfs subvolumes
