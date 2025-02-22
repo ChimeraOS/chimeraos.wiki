@@ -12,3 +12,4 @@ This can be corrected with a small workaround.  Add an entry for Dolphin to ES-D
 
 ![image](https://github.com/user-attachments/assets/18cef644-2ab2-4b15-a921-1667727719ff)
 
+Please refer to [this issue on the EmuDeck github](https://github.com/dragoonDorise/EmuDeck/issues/1405) for updates
