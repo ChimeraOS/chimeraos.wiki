@@ -1,3 +1,18 @@
+# ChimeraOS 48 (Upcoming)
+
+## Changes
+- Added support for AMD RX 9070 and 9070 XT
+- Fixed Xbox button not functioning on Xbox Series controllers connected via Bluetooth (Xbox One S controllers are still affected)
+- Fixed custom images, configurations, and patches failing to apply
+- Worked around Steam running the boxtron compatibility tool at startup
+- Disabled creation of status collections by default (i.e. ChimeraOS Verified, Playable, Unsupported)
+- Added a limited work around for the Steam client selecting non-HDMI/DisplayPort audio output by default
+- Added support for launching games via a connected USB NFC device (ACR122U)
+- Added support for launching games directly from the MIG Flash Dumper device (emulator needs to be installed and configured separately)
+
+
+
+
 # ChimeraOS 47 (2025-01-20)
 
 ## Main Components
