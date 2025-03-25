@@ -11,7 +11,7 @@
 - Expanded support for launching games through physical media:
   - Added support for USB NFC readers
   - Added support for the MIG Flash Dumper
-  - See details on our [Physical media](https://github.com/ChimeraOS/chimeraos/wiki/Physical-media) wiki page
+  - See details on the [Physical media](https://github.com/ChimeraOS/chimeraos/wiki/Physical-media) wiki page
 
 
 
