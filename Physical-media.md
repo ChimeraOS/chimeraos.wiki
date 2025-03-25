@@ -33,7 +33,7 @@ Make sure to plug in your MIG Flash Dumper BEFORE starting your ChimeraOS system
 
 # NFC
 
-ChimeraOS allows you to launch any game via NFC tags. This allows some fun use cases, such as creating NFC cards to physically represent your digital games, or if you have retro game cartridges, you can open them up and apply an NFC sticker to the inside so you can scan your game cartridges.
+ChimeraOS allows you to launch any game via NFC tags. This allows some fun use cases, such as creating NFC cards to physically represent your digital games, or applying NFC stickers to your physical retro games or boxes.
 
 ## Enable remote launch
 Follow the instructions [here](https://github.com/ChimeraOS/chimeraos/wiki/Getting-Started#remote-launch) to enable remote launch.
