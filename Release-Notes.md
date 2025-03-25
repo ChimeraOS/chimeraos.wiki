@@ -3,10 +3,11 @@
 ## Changes
 - Added support for AMD RX 9070 and 9070 XT
 - Added support for ROG XG Mobile external GPUs
+- Added a limited work around for the Steam client selecting non-HDMI/DisplayPort audio output by default
 - Fixed Xbox button not functioning on Xbox Series controllers connected via Bluetooth (Xbox One S controllers are still affected)
+- Fixed wifi not working after wake from sleep on MSI Claw
 - Worked around Steam running the boxtron compatibility tool at startup
 - Disabled creation of status collections by default (i.e. ChimeraOS Verified, Playable, Unsupported)
-- Added a limited work around for the Steam client selecting non-HDMI/DisplayPort audio output by default
 - Added support for launching games via a connected USB NFC reader, and the MIG Flash Dumper
   - See details on our [Physical media](https://github.com/ChimeraOS/chimeraos/wiki/Physical-media) wiki page
 
