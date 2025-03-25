@@ -6,8 +6,7 @@
 - Worked around Steam running the boxtron compatibility tool at startup
 - Disabled creation of status collections by default (i.e. ChimeraOS Verified, Playable, Unsupported)
 - Added a limited work around for the Steam client selecting non-HDMI/DisplayPort audio output by default
-- Added support for launching games via a connected USB NFC device (ACR122U)
-- Added support for launching games directly from the MIG Flash Dumper device (emulator needs to be installed and configured separately)
+- Added support for launching games via a connected USB NFC reader, and the MIG Flash Dumper. See details on our [Physical media](https://github.com/ChimeraOS/chimeraos/wiki/Physical-media) wiki page.
 
 
 
