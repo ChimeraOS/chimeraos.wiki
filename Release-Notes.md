@@ -1,4 +1,4 @@
-# ChimeraOS 48 (Upcoming)
+# ChimeraOS 48 (2025-03-25)
 
 ## Changes
 - Added support for AMD Radeon RX 9070 and 9070 XT
