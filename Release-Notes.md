@@ -1,7 +1,7 @@
 # ChimeraOS 48 (Upcoming)
 
 ## Changes
-- Added support for AMD RX 9070 and 9070 XT
+- Added support for AMD Radeon RX 9070 and 9070 XT
 - Added support for ROG XG Mobile external GPUs
 - Added a limited work around for the Steam client selecting non-HDMI/DisplayPort audio output by default
 - Fixed Xbox button not functioning on Xbox Series controllers connected via Bluetooth (Xbox One S controllers are still affected)
