@@ -48,7 +48,7 @@ Additionally, if a stable release misses a major regression of a feature you nee
 - Apply the update and then restart
 
 ## Switch using the CLI (Advanced users)
-From a terminal, run `sudo frzr-deploy chimeraos/chimeraos:<channel>` where channel is one of the above options, or a tagged version. E.g. `sudo frzr-deploy chimera-session chimeraos/chimeraos:44-1`
+From a terminal, run `sudo frzr-deploy chimeraos/chimeraos:<channel>` where channel is one of the above options, or a tagged version. E.g. `sudo frzr-deploy chimeraos/chimeraos:44-1`
 
 If forking your own build of ChimeraOS, you can switch to your own update channel by substituting the first two entries of the command with your github name and project name, e.g. `sudo frzr-deploy imadev/myfork:testing`
 
