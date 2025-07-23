@@ -1,6 +1,7 @@
 # ChimeraOS 49 (2025-07-22)
 
 Happy 6th Anniversary to ChimeraOS! :tada: 
+On this day 6 years ago, the very first version of ChimeraOS (then named GamerOS) was released.
 
 ## Changes
 - GTX 16 series and newer Nvidia GPUs are now officially supported (NOTE: Steam UI performance is still poor)
