@@ -1,3 +1,17 @@
+# ChimeraOS 49 (2025-07-22)
+
+## Changes
+- GTX 16 series and newer Nvidia GPUs are now officially supported (NOTE: Steam UI performance is still poor)
+- Added a comprehensive workaround for Steam resetting the selected audio device
+- Now using upstream gamescope instead of our custom fork
+- Fix gamescope not having realtime priority
+- Fix Wii games failing to launch on fresh installs
+- Switched from PCSX2 to LRPS2 PlayStation 2 emulation core
+- Improvements to ROM collection management artwork selection
+
+
+
+
 # ChimeraOS 48 (2025-03-25)
 
 ## Changes
