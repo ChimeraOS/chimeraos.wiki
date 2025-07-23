@@ -1,5 +1,7 @@
 # ChimeraOS 49 (2025-07-22)
 
+Happy 6th Anniversary to ChimeraOS! :tada: 
+
 ## Changes
 - GTX 16 series and newer Nvidia GPUs are now officially supported (NOTE: Steam UI performance is still poor)
 - Added a comprehensive workaround for Steam resetting the selected audio device
