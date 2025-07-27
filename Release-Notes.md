@@ -2,6 +2,7 @@
 
 ## Changes
 - Fixed a benign error during installation/update
+- Fixed controller inputs being duplicated sometimes
 
 
 # ChimeraOS 49 (2025-07-22)
