@@ -1,1 +1,0 @@
- I apreciate you taking the time to help me. You guys are leeps and bounds ahead of me in skill and knoledge - I really want to learn, and from the best.
