@@ -13,7 +13,6 @@ This is the ChimeraOS wiki.
 - [Community Guides](https://github.com/ChimeraOS/chimeraos/wiki/Community-Guides)
 
 ## General Info
-- [OS Comparison](https://github.com/ChimeraOS/chimeraos/wiki/OS-Comparison)
 - [OS Components and Feature Details](https://github.com/ChimeraOS/chimeraos/wiki/Feature-Details)
 - [Log File Locations](https://github.com/ChimeraOS/chimeraos/wiki/Log-file-locations)
 - [Website](https://chimeraos.org)
